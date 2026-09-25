@@ -1,4 +1,3 @@
-# Model evaluation: leakage replication, nested CV, transfer and calibration.
 import numpy as np
 import pandas as pd
 from sklearn.base import clone

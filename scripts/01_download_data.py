@@ -1,8 +1,3 @@
-# Download all datasets into data/ and verify them against checksums.csv.
-#
-# checksums.csv (tracked in the repository) holds the SHA-256 of every file
-# analysed in the paper. A mismatch means the source has changed since then,
-# for example a new upload to the Mendeley record, and results may differ.
 import csv
 import hashlib
 import urllib.request

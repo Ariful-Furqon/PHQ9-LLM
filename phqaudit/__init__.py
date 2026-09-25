@@ -1,4 +1,3 @@
-# phqaudit: audit questionnaire datasets for scoring-rule leakage and synthetic data.
 from .fidelity import fidelity_report
 from .leakage import audit_labels, scoring_rule, sum_threshold_accuracy
 

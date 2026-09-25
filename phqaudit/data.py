@@ -1,13 +1,3 @@
-# Loaders for the audited datasets.
-#
-# * Mendeley "PHQ-9 Student Depression Dataset" (Miraz, doi:10.17632/kkzjk253cy),
-#   versions 1-4. Versions 1-2 hold free-text answers; versions 3-4 hold the
-#   standard PHQ-9 frequency options.
-# * NHANES Depression Screener (DPQ) with demographics and sleep, ages 18-25.
-# * Two CC BY 4.0 student samples from Figshare (Mexico, Bangladesh), controls only.
-#
-# Every loader returns a frame with standard column names:
-# q1..q9 (0-3 item scores), age, female, plus dataset-specific extras.
 from pathlib import Path
 
 import numpy as np

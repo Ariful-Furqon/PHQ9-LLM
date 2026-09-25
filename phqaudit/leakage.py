@@ -1,9 +1,3 @@
-# Scoring-rule leakage and internal-consistency checks.
-#
-# A questionnaire severity label is usually a fixed function of the item sum.
-# Predicting it from the items is then tautological: the published scoring rule
-# is already 100% accurate. These checks detect that situation, and also the
-# opposite failure, where stored scores or labels do not follow from the answers.
 import numpy as np
 import pandas as pd
 from sklearn.linear_model import LinearRegression, LogisticRegression

@@ -1,21 +1,3 @@
-# RQ3: a screening task without scoring-rule leakage.
-#
-# Inputs are the two PHQ-2 items, age and sex. Two targets:
-#   primary      PHQ-9 >= 10 (includes the input items: part-whole overlap)
-#   sensitivity  items 3-9 sum >= 8 (excludes the inputs; cut-off chosen so the
-#                NHANES prevalence matches PHQ-9 >= 10)
-# Internal nested CV on each dataset, transfer from each Mendeley version to
-# real data (pooled and per NHANES cycle), the PHQ-2 sum as clinical baseline,
-# and calibration of transferred risk before and after intercept recalibration.
-#
-# Outputs
-#   results/table4_screening_internal.csv   nested CV per dataset and target
-#   results/table5_screening_transfer.csv   Mendeley -> NHANES, pooled and per cycle
-#   results/table6_phq2_rule.csv            PHQ-2 sum baseline per dataset and target
-#   results/table7_calibration.csv          unweighted LR risk calibration on NHANES
-#   results/tableS4_training_bootstrap.csv  transfer AUC over resampled training sets
-#                                           (Mendeley v4, sensitivity target)
-#   figures/fig5_transfer.png
 from functools import partial
 
 import numpy as np

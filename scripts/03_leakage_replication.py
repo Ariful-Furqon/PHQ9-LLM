@@ -1,9 +1,3 @@
-# RQ2: replicate the leaky five-class protocol on synthetic and real data.
-#
-# Outputs
-#   results/table3_leakage_replication.csv
-#   results/tableS1_linear_item_weights.csv
-#   figures/fig4_leakage.png
 import pandas as pd
 
 from _common import FIGURES, REAL, RESULTS, V3, V4, V5, load_all

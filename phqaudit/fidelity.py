@@ -1,18 +1,7 @@
-# Psychometric fidelity checks for Likert questionnaire data.
-#
-# Real responses to a unidimensional depression scale share a common factor, so
-# items correlate moderately and the scale is internally consistent. Data
-# generated item-by-item (e.g. independent random draws) lack that covariance.
-# Real items also differ in how easily they are endorsed: at the same overall
-# severity, some symptoms (PHQ-9 item 9, thoughts of death or self-harm) are
-# much rarer than others. The checks below quantify both properties.
 import numpy as np
 from scipy import optimize, stats
 
-# Flag thresholds. alpha, mean inter-item r and KMO follow conventional lower
-# bounds for a scale measuring one construct. endorsement_cv and
-# conditional_sensitive_ratio are heuristics calibrated against real and
-# simulated data (see scripts/05_controls.py).
+
 THRESHOLDS = {"alpha": 0.70, "mean_interitem_r": 0.15, "kmo": 0.60, "endorsement_cv": 0.10}
 CONDITIONAL_RATIO_MAX = 0.80
 REST_BANDS = (0, 5, 10, 15, 100)  # strata of the rest score (total minus the item)
@@ -23,9 +12,6 @@ def _as_array(x):
 
 
 def _ci(values, estimate=None, level=0.95):
-    # Percentile bootstrap interval; with `estimate`, bias-corrected (BC), which
-    # matters for statistics such as a coefficient of variation that resampling
-    # pushes away from the point estimate.
     values = np.asarray(values, dtype=float)
     values = values[~np.isnan(values)]
     tail = (1 - level) / 2

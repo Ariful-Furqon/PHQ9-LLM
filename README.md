@@ -57,22 +57,6 @@ audit_labels(items=df[items], labels=df["severity"], stored_score=df["total"])
 | Any linear rule of the items | `leakage.label_determinism` | linear-rule accuracy ≈ 1.0 |
 | Stored score vs answers | `leakage.response_score_consistency` | CV R² ≪ 1 |
 
-## Layout
-
-```
-phqaudit/        audit toolkit (data loaders, fidelity, leakage, modeling, plots)
-scripts/
-  01_download_data.py       Mendeley v1–v5, NHANES, Figshare controls, verified against checksums.csv
-  02_audit_datasets.py      fidelity and label audit tables, Figs 1–3
-  03_leakage_replication.py leaky five-class protocol, Fig 4
-  04_screening_transfer.py  screening with and without target-input overlap, transfer, calibration, Fig 5
-  05_controls.py            real (NHANES 2005-2023, Mexico, Bangladesh) and simulated controls
-tests/           unit tests
-run_all.py       runs scripts 01–05 in order
-```
-
-`data/`, `results/` and `figures/` are created by the pipeline and are not tracked.
-
 ## Data
 
 The datasets are **not redistributed** in this repository. `scripts/01_download_data.py`

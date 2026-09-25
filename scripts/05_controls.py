@@ -1,19 +1,3 @@
-# Positive and negative controls for the fidelity audit.
-#
-# Real data that should pass: every NHANES cycle 2005-2023 (ages 18-25) and a
-# genuinely high-severity real sample (PHQ-9 >= 10, all cycles pooled), plus
-# two openly licensed student samples from other countries (Mexico, face-to-face,
-# standard PHQ-9; Bangladesh, online, "in a semester" time frame).
-# Simulated data (n = 682, the size of Mendeley v5; 100 replicates each):
-#   uniform         items independent and uniform on 0-3
-#   independent     items independent, NHANES marginals
-#   flat factor     one latent factor (equicorrelation 0.5), identical item thresholds
-#   realistic       Gaussian copula with NHANES polychoric correlations and marginals
-#   realistic severe  as realistic, latent mean shifted by +1.5 SD
-# For each dataset: fidelity statistics and whether each group of checks flags it.
-#
-# Outputs
-#   results/table8_controls.csv
 import numpy as np
 import pandas as pd
 from scipy import stats

@@ -1,11 +1,3 @@
-# RQ1-RQ2: psychometric fidelity and label/score consistency of every dataset.
-#
-# Outputs
-#   results/table1_fidelity.csv       fidelity statistics and flags
-#   results/table2_label_audit.csv    scoring-rule leakage and internal consistency
-#   results/tableS2_item_endorsement.csv  share endorsing each item, per dataset
-#   results/tableS3_linear_rule_validation.csv  linear-rule check on known rules and random labels
-#   figures/fig1_fidelity.png, fig2_interitem_correlations.png, fig3_item_endorsement.png
 import numpy as np
 import pandas as pd
 

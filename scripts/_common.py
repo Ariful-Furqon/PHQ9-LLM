@@ -1,4 +1,3 @@
-# Shared paths and dataset names for the pipeline scripts.
 import os
 import sys
 import warnings
