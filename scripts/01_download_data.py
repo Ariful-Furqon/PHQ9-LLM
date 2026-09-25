@@ -25,6 +25,8 @@ SOURCES = {
                            ("2017", ["DPQ_J", "DEMO_J", "SLQ_J"]),
                            ("2021", ["DPQ_L", "DEMO_L", "SLQ_L"]))
        for name in names},
+    "figshare_mexico.csv": "https://ndownloader.figshare.com/files/12990629",
+    "figshare_bangladesh_depression.csv": "https://ndownloader.figshare.com/files/46172343",
 }
 
 

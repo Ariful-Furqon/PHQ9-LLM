@@ -4,6 +4,7 @@
 #   versions 1-4. Versions 1-2 hold free-text answers; versions 3-4 hold the
 #   standard PHQ-9 frequency options.
 # * NHANES Depression Screener (DPQ) with demographics and sleep, ages 18-25.
+# * Two CC BY 4.0 student samples from Figshare (Mexico, Bangladesh), controls only.
 #
 # Every loader returns a frame with standard column names:
 # q1..q9 (0-3 item scores), age, female, plus dataset-specific extras.
@@ -24,6 +25,9 @@ NHANES_CYCLES = {"2017-2018": "J", "2021-2023": "L"}
 # earlier cycles, used only as real-data controls for the audit (no sleep file needed)
 NHANES_EXTRA = {"2005-2006": "D", "2007-2008": "E", "2009-2010": "F",
                 "2011-2012": "G", "2013-2014": "H", "2015-2016": "I"}
+# openly licensed (CC BY 4.0) real student samples from other countries, used
+# only as real-data controls for the audit
+EXTERNAL_FILES = {"Mexico": "figshare_mexico.csv", "Bangladesh": "figshare_bangladesh_depression.csv"}
 
 
 def _read(path):
@@ -93,6 +97,25 @@ def load_nhanes(data_dir=DATA_DIR, age_range=(18, 25), cycles=NHANES_CYCLES, wit
         out["cycle"] = cycle
         frames.append(out)
     return pd.concat(frames, ignore_index=True)
+
+
+def load_external(name, data_dir=DATA_DIR):
+    # Mexico: medical students of a private university, 2014, standard PHQ-9
+    # (Lopez Tavera & Garcia, doi:10.6084/m9.figshare.1305817).
+    # Bangladesh: students of 15 universities, online survey with a "in a
+    # semester" time frame (Syeed et al., doi:10.6084/m9.figshare.25771164).
+    # Respondents with any missing item are dropped; age is not used.
+    raw = _read(Path(data_dir) / EXTERNAL_FILES[name])
+    if name == "Mexico":
+        items = raw[[f"phq{i}" for i in range(1, 10)]]
+        female = raw["gender"].astype(str).str.strip().str.lower() == "f"
+    else:
+        items = raw.iloc[:, 7:16]
+        female = raw["2. Gender"].astype(str).str.strip().str.lower() == "female"
+    keep = items.notna().all(axis=1)
+    out = items[keep].astype(int).set_axis(ITEMS, axis=1).reset_index(drop=True)
+    out["female"] = female[keep].astype(int).to_numpy()
+    return out
 
 
 def phq_total(df):

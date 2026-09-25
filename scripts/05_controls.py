@@ -1,7 +1,9 @@
 # Positive and negative controls for the fidelity audit.
 #
 # Real data that should pass: every NHANES cycle 2005-2023 (ages 18-25) and a
-# genuinely high-severity real sample (PHQ-9 >= 10, all cycles pooled).
+# genuinely high-severity real sample (PHQ-9 >= 10, all cycles pooled), plus
+# two openly licensed student samples from other countries (Mexico, face-to-face,
+# standard PHQ-9; Bangladesh, online, "in a semester" time frame).
 # Simulated data (n = 682, the size of Mendeley v5; 100 replicates each):
 #   uniform         items independent and uniform on 0-3
 #   independent     items independent, NHANES marginals
@@ -17,8 +19,10 @@ import pandas as pd
 from scipy import stats
 
 from _common import RESULTS
-from phqaudit.data import ITEMS, NHANES_CYCLES, NHANES_EXTRA, load_nhanes, phq_total
-from phqaudit.fidelity import THRESHOLDS, CONDITIONAL_RATIO_MAX, fidelity_report, polychoric_matrix
+from phqaudit.data import (EXTERNAL_FILES, ITEMS, NHANES_CYCLES, NHANES_EXTRA, load_external,
+                           load_nhanes, phq_total)
+from phqaudit.fidelity import (THRESHOLDS, CONDITIONAL_RATIO_MAX, conditional_endorsement,
+                               fidelity_report, polychoric_matrix)
 
 N_SIM, N_REP, SEED = 682, 100, 42
 
@@ -35,7 +39,14 @@ def audit(x):
     rep = fidelity_report(x, n_boot=0, sensitive_item=8, ordinal=False)
     keep = ["alpha", "mean_interitem_r", "kmo", "pa_factors", "endorsement_cv",
             "sensitive_relative", "conditional_sensitive_ratio"]
-    return {**{k: rep[k] for k in keep}, **checks(rep)}
+    return {**{k: rep[k] for k in keep}, "conditional_ratio_rest_15plus": rep.get("conditional_ratio_rest_15-99"),
+            **checks(rep)}
+
+
+def audit_ci(x):
+    # bootstrap interval of the conditional item-9 ratio for single real samples
+    c = conditional_endorsement(x, 8, n_boot=1000, seed=SEED)
+    return {k: c[k] for k in ("conditional_sensitive_ratio_lo", "conditional_sensitive_ratio_hi")}
 
 
 def copula(rng, corr, cuts, shift=0.0):
@@ -52,10 +63,18 @@ def main():
     rows = []
     for cycle, d in real.groupby("cycle"):
         rows.append({"group": "Real: NHANES cycle", "dataset": cycle, "n": len(d),
-                     "replicates": 1, **audit(d[ITEMS].to_numpy())})
+                     "replicates": 1, "phq_ge10_pct": (phq_total(d) >= 10).mean() * 100,
+                     **audit(d[ITEMS].to_numpy())})
     severe = real[phq_total(real) >= 10]
     rows.append({"group": "Real: high severity", "dataset": "NHANES 2005-2023, PHQ-9 >= 10",
-                 "n": len(severe), "replicates": 1, **audit(severe[ITEMS].to_numpy())})
+                 "n": len(severe), "replicates": 1, "phq_ge10_pct": 100.0,
+                 **audit(severe[ITEMS].to_numpy())})
+    for name in EXTERNAL_FILES:
+        d = load_external(name)
+        rows.append({"group": "Real: other country", "dataset": f"{name} students", "n": len(d),
+                     "replicates": 1, "phq_ge10_pct": (phq_total(d) >= 10).mean() * 100,
+                     **audit(d[ITEMS].to_numpy()),
+                     **audit_ci(d[ITEMS].to_numpy())})
 
     # generator parameters estimated from pooled real data
     corr = polychoric_matrix(x_real)

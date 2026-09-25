@@ -13,6 +13,8 @@
 #   results/table5_screening_transfer.csv   Mendeley -> NHANES, pooled and per cycle
 #   results/table6_phq2_rule.csv            PHQ-2 sum baseline per dataset and target
 #   results/table7_calibration.csv          unweighted LR risk calibration on NHANES
+#   results/tableS4_training_bootstrap.csv  transfer AUC over resampled training sets
+#                                           (Mendeley v4, sensitivity target)
 #   figures/fig5_transfer.png
 from functools import partial
 
@@ -20,11 +22,12 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import roc_auc_score
 
-from _common import FIGURES, REAL, RESULTS, SYNTHETIC, load_all
+from _common import FIGURES, REAL, RESULTS, SYNTHETIC, V4, load_all
 from phqaudit import plots
 from phqaudit.data import phq_binary, rest_binary
-from phqaudit.modeling import (bootstrap_auc_ci, calibration_stats, nested_cv, out_of_fold_risk,
-                               phq2_rule, transfer, transferred_risk)
+from phqaudit.modeling import (MODELS, bootstrap_auc_ci, calibration_stats, nested_cv,
+                               out_of_fold_risk, phq2_rule, training_bootstrap_auc, transfer,
+                               transferred_risk)
 
 REST_CUTOFF = 8
 TARGETS = {"PHQ-9 >= 10": phq_binary,
@@ -60,6 +63,13 @@ def main():
     t5.to_csv(RESULTS / "table5_screening_transfer.csv", index=False)
     t6 = pd.DataFrame(rules)
     t6.to_csv(RESULTS / "table6_phq2_rule.csv", index=False)
+
+    # v4 items carry no signal about each other, so a model trained on v4 ranks
+    # real respondents by noise; its single transfer AUC can land far from 0.5.
+    v4, rest = data[V4], TARGETS[f"Items 3-9 >= {REST_CUTOFF}"]
+    s4 = pd.DataFrame([{"train": V4, "target": f"Items 3-9 >= {REST_CUTOFF}", "model": m,
+                        **training_bootstrap_auc(v4, real, m, target=rest)} for m in MODELS])
+    s4.to_csv(RESULTS / "tableS4_training_bootstrap.csv", index=False)
 
     # calibration for the primary target; NHANES model evaluated out-of-fold
     y = phq_binary(real)

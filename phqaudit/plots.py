@@ -33,11 +33,12 @@ def _style(ax):
 
 
 def fidelity_panels(table, path):
-    # Dot plot of alpha (95% CI), mean inter-item r and KMO per dataset.
+    # Dot plot of the covariance checks per dataset: alpha (95% CI), mean
+    # inter-item r and KMO. Item-marginal checks are shown in endorsement_profiles.
     rows = table["dataset"].tolist()[::-1]
-    fig, axes = plt.subplots(1, 4, figsize=(7.4, 2.7), sharey=True, constrained_layout=True)
+    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.7), sharey=True, constrained_layout=True)
     specs = [("alpha", "Cronbach's α", (-0.1, 1)), ("mean_interitem_r", "Mean inter-item r", (0, 0.6)),
-             ("kmo", "KMO", (0.4, 1)), ("endorsement_cv", "Endorsement CV", (0, 0.7))]
+             ("kmo", "KMO", (0.4, 1))]
     for ax, (col, title, xlim) in zip(axes, specs):
         for y, name in enumerate(rows):
             rec = table.set_index("dataset").loc[name]

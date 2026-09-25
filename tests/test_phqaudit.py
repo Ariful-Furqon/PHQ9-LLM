@@ -85,6 +85,14 @@ def test_endorsement_profile_flags_uniform_items():
     x = (rng.random((2000, 9)) < rates).astype(float)
     graded = endorsement_profile(x, sensitive_item=8)
     assert graded["endorsement_cv"] > 0.3 and graded["sensitive_rank"] == 1
+    assert graded["endorsement_equal_p"] < 1e-10 and uniform["endorsement_equal_p"] > 1e-3
+
+
+def test_cochran_q_hand_computed():
+    from phqaudit.fidelity import cochran_q
+    # column totals 3, 2, 1; row totals 2, 1, 3, 0 -> Q = 2 * (3 * 14 - 36) / (18 - 14) = 3
+    q, df, _ = cochran_q(np.array([[1, 1, 0], [1, 0, 0], [1, 1, 1], [0, 0, 0]]))
+    assert q == pytest.approx(3.0) and df == 2
 
 
 def test_label_determinism_detects_weighted_rules():

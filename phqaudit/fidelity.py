@@ -153,10 +153,22 @@ def parallel_analysis(x, n_iter=500, seed=0, quantile=95):
 
 
 # ---------------------------------------------------------------- item marginals
+def cochran_q(endorsed):
+    # Cochran's Q test that k related binary variables (items endorsed or not by
+    # the same respondents) share one endorsement rate. Returns Q, df, p.
+    b = np.asarray(endorsed, dtype=float)
+    k = b.shape[1]
+    col, row = b.sum(axis=0), b.sum(axis=1)
+    denom = k * row.sum() - (row ** 2).sum()
+    q = (k - 1) * (k * (col ** 2).sum() - row.sum() ** 2) / denom if denom > 0 else 0.0
+    return q, k - 1, stats.chi2.sf(q, k - 1)
+
+
 def _endorsement(x, sensitive_item):
     rates = (x > 0).mean(axis=0)
     out = {"endorsement_cv": rates.std(ddof=0) / rates.mean(),
-           "endorsement_min": rates.min(), "endorsement_max": rates.max()}
+           "endorsement_min": rates.min(), "endorsement_max": rates.max(),
+           "endorsement_equal_p": cochran_q(x > 0)[2]}
     if sensitive_item is not None:
         out["sensitive_relative"] = rates[sensitive_item] / np.delete(rates, sensitive_item).mean()
         out["sensitive_rank"] = int((rates < rates[sensitive_item]).sum() + 1)
@@ -168,17 +180,18 @@ def endorsement_profile(x, sensitive_item=None, n_boot=0, seed=0):
     #
     # sensitive_item: column index of an item expected to be rarely endorsed
     # (PHQ-9 item 9); its rate is reported relative to the mean rate of the
-    # other items, with its rank (1 = least endorsed). n_boot > 0 adds
-    # percentile bootstrap intervals.
+    # other items, with its rank (1 = least endorsed). n_boot > 0 adds a
+    # bootstrap interval for that relative rate. The CV gets no interval: it is
+    # bounded at 0 and resampling inflates it when the rates are nearly equal,
+    # so bootstrap intervals can exclude the estimate. Cochran's Q p-value
+    # (endorsement_equal_p) tests equal rates instead.
     x = _as_array(x)
     out = _endorsement(x, sensitive_item)
-    if n_boot:
+    if n_boot and sensitive_item is not None:
         rng = np.random.default_rng(seed)
-        boots = [_endorsement(x[rng.integers(0, len(x), len(x))], sensitive_item)
+        boots = [_endorsement(x[rng.integers(0, len(x), len(x))], sensitive_item)["sensitive_relative"]
                  for _ in range(n_boot)]
-        for key in ("endorsement_cv", "sensitive_relative"):
-            if key in out:
-                out[f"{key}_lo"], out[f"{key}_hi"] = _ci([b[key] for b in boots], estimate=out[key])
+        out["sensitive_relative_lo"], out["sensitive_relative_hi"] = _ci(boots, estimate=out["sensitive_relative"])
     return out
 
 

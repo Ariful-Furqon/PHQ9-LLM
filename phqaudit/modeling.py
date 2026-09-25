@@ -106,6 +106,23 @@ def transfer(train_df, test_df, features=SCREEN_FEATURES, target=phq_binary):
     return pd.DataFrame(rows), probs
 
 
+def training_bootstrap_auc(train_df, test_df, model, features=SCREEN_FEATURES, target=phq_binary,
+                           n_boot=100, seed=SEED):
+    # Transfer AUC when the training set is resampled. The test-set bootstrap
+    # in `transfer` holds the fitted model fixed; this shows how much the AUC
+    # depends on which training sample the model happened to see.
+    rng = np.random.default_rng(seed)
+    est, grid = MODELS[model]
+    y_te, aucs = target(test_df), []
+    for _ in range(n_boot):
+        s = train_df.iloc[rng.integers(0, len(train_df), len(train_df))]
+        prob = _tuned(est, grid).fit(s[features], target(s)).predict_proba(test_df[features])[:, 1]
+        aucs.append(roc_auc_score(y_te, prob))
+    aucs = np.array(aucs)
+    return {"auc_median": np.median(aucs), "auc_p2.5": np.percentile(aucs, 2.5),
+            "auc_p97.5": np.percentile(aucs, 97.5), "share_below_0.5": (aucs < 0.5).mean()}
+
+
 def phq2_rule(df, cutoff=3, target=phq_binary):
     # Standard PHQ-2 screen (sum >= 3) against the target (default PHQ-9 >= 10).
     s, y = (df["q1"] + df["q2"]).to_numpy(), target(df)
