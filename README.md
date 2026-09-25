@@ -57,7 +57,7 @@ audit_labels(items=df[items], labels=df["severity"], stored_score=df["total"])
 ```
 phqaudit/        audit toolkit (data loaders, fidelity, leakage, modeling, plots)
 scripts/
-  01_download_data.py       Mendeley v1–v5 + NHANES, checksums in data/MANIFEST.csv
+  01_download_data.py       Mendeley v1–v5 + NHANES, verified against checksums.csv
   02_audit_datasets.py      fidelity and label audit tables, Figs 1–3
   03_leakage_replication.py leaky five-class protocol, Fig 4
   04_screening_transfer.py  non-leaky screening, transfer and calibration, Fig 5
@@ -70,7 +70,9 @@ run_all.py       runs scripts 01–04 in order
 ## Data
 
 The datasets are **not redistributed** in this repository. `scripts/01_download_data.py`
-fetches them from their original sources and records SHA-256 checksums.
+fetches them from their original sources and checks each file against the SHA-256
+values in `checksums.csv`, which identify the exact files analysed in the paper.
+A warning means the source has changed since then.
 
 - Miraz, M. A. I. A. (2025). *PHQ-9 Student Depression Dataset*, versions 1–6
   (version 6 re-uses the version 5 file). Mendeley Data.

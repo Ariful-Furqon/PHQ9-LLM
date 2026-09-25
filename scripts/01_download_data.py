@@ -1,4 +1,8 @@
-# Download all datasets into data/ and record SHA-256 checksums in data/MANIFEST.csv.
+# Download all datasets into data/ and verify them against checksums.csv.
+#
+# checksums.csv (tracked in the repository) holds the SHA-256 of every file
+# analysed in the paper. A mismatch means the source has changed since then,
+# for example a new upload to the Mendeley record, and results may differ.
 import csv
 import hashlib
 import urllib.request
@@ -24,7 +28,10 @@ SOURCES = {
 def main():
     data = ROOT / "data"
     data.mkdir(exist_ok=True)
-    rows = []
+    with open(ROOT / "checksums.csv", newline="") as f:
+        expected = {row["file"]: row["sha256"] for row in csv.DictReader(f)}
+
+    mismatched = []
     for name, url in SOURCES.items():
         path = data / name
         if not path.exists():
@@ -32,13 +39,13 @@ def main():
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(req, timeout=300) as r:
                 path.write_bytes(r.read())
-        rows.append({"file": name, "bytes": path.stat().st_size,
-                     "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "url": url})
-    with open(data / "MANIFEST.csv", "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=rows[0].keys())
-        w.writeheader()
-        w.writerows(rows)
-    print(f"{len(rows)} files ready in {data}")
+        if hashlib.sha256(path.read_bytes()).hexdigest() != expected.get(name):
+            mismatched.append(name)
+
+    if mismatched:
+        print("WARNING: checksum differs from the files analysed in the paper: "
+              + ", ".join(mismatched))
+    print(f"{len(SOURCES)} files ready in {data}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,12 @@
+file,bytes,sha256,url
+mendeley_v1.xlsx,24477,26eb787d2852cd0e155d4a15c4dae8d44548f8bebe1ee61104da6c1889ab9197,https://data.mendeley.com/public-files/datasets/kkzjk253cy/files/deb10e79-f809-43da-b0a0-fa3102ed2a02/file_downloaded
+mendeley_v2.csv,183615,2d4aa2f01f243484ab5ad52fbd3706cca67d25bcfd0194649305ec53ca0ce7a4,https://data.mendeley.com/public-files/datasets/kkzjk253cy/files/0022c513-b8a7-4b17-940a-69106bca32ea/file_downloaded
+mendeley_v3.csv,82081,7cb42cf09bf81c56ede5eb9c3d78456bcd74e948390427aee241f05a7388a861,https://data.mendeley.com/public-files/datasets/kkzjk253cy/files/2746a504-4019-4548-83e4-f7ee94a32946/file_downloaded
+mendeley_v4.csv,69259,0f53cdd5a910300568678025f4ca319ddb44d7c052a666b28c154510a687c15d,https://data.mendeley.com/public-files/datasets/kkzjk253cy/files/1f6d398b-1c17-4bef-85bd-237d73b4c891/file_downloaded
+mendeley_v5.csv,116438,7c0ae8143d9ee50946905f3b98f95eed29c97bb8d9bd33c06d324517ebbc985b,https://data.mendeley.com/public-files/datasets/kkzjk253cy/files/9cef8428-3ca8-41c8-93db-7bd4e8855add/file_downloaded
+DPQ_J.xpt,489280,1c075f332e79736bd2360b41b0c10ed526883417e0b5996c407b1c564b01ca24,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DPQ_J.xpt
+DEMO_J.xpt,3412720,c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.xpt
+SLQ_J.xpt,470560,5486e1c51d56a959c94106d131a11b2e58bdec8ff30917ad7748917c6fa09f3a,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SLQ_J.xpt
+DPQ_L.xpt,560000,25605a02685035fe997477b31a0991cca2776b0f72f24a8e61ac5b018456304b,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DPQ_L.xpt
+DEMO_L.xpt,2582160,ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DEMO_L.xpt
+SLQ_L.xpt,375840,918c3258b2f466ac1cae55ea45330c736dbdc573ee4dc72306e3d2b222764741,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/SLQ_L.xpt
