@@ -69,9 +69,10 @@ def binary_metrics(y, prob, threshold=0.5):
             "brier": brier_score_loss(y, prob)}
 
 
-def nested_cv(df, features=SCREEN_FEATURES, n_repeats=5):
+def nested_cv(df, features=SCREEN_FEATURES, n_repeats=5, target=phq_binary):
     # Outer repeated 5-fold, inner 3-fold grid search on AUC. Returns mean/sd per model.
-    y, X = phq_binary(df), df[features]
+    # target: function mapping a frame to the binary outcome (default PHQ-9 >= 10).
+    y, X = target(df), df[features]
     outer = RepeatedStratifiedKFold(n_splits=5, n_repeats=n_repeats, random_state=SEED)
     rows = []
     for name, (model, grid) in MODELS.items():
@@ -93,9 +94,9 @@ def bootstrap_auc_ci(y, prob, n_boot=1000, seed=SEED):
     return tuple(np.percentile(vals, [2.5, 97.5]))
 
 
-def transfer(train_df, test_df, features=SCREEN_FEATURES):
+def transfer(train_df, test_df, features=SCREEN_FEATURES, target=phq_binary):
     # Tune and fit on train_df, evaluate once on test_df (all models).
-    y_tr, y_te = phq_binary(train_df), phq_binary(test_df)
+    y_tr, y_te = target(train_df), target(test_df)
     rows, probs = [], {}
     for name, (model, grid) in MODELS.items():
         prob = _tuned(model, grid).fit(train_df[features], y_tr).predict_proba(test_df[features])[:, 1]
@@ -105,9 +106,9 @@ def transfer(train_df, test_df, features=SCREEN_FEATURES):
     return pd.DataFrame(rows), probs
 
 
-def phq2_rule(df, cutoff=3):
-    # Standard PHQ-2 screen (sum >= 3) against PHQ-9 >= 10.
-    s, y = (df["q1"] + df["q2"]).to_numpy(), phq_binary(df)
+def phq2_rule(df, cutoff=3, target=phq_binary):
+    # Standard PHQ-2 screen (sum >= 3) against the target (default PHQ-9 >= 10).
+    s, y = (df["q1"] + df["q2"]).to_numpy(), target(df)
     pred = (s >= cutoff).astype(int)
     return {"auc_phq2_sum": roc_auc_score(y, s),
             "sensitivity_phq2_ge3": ((pred == 1) & (y == 1)).sum() / y.sum(),
@@ -117,6 +118,11 @@ def phq2_rule(df, cutoff=3):
 # ---------------------------------------------------------------- calibration
 def calibration_stats(y, prob):
     # Calibration-in-the-large (intercept with slope fixed at 1) and calibration slope.
+    #
+    # A shift in outcome prevalence between training and test data moves only
+    # the intercept. After re-estimating the intercept on the test data
+    # ("recalibrated"), the remaining error reflects the risk gradient: a slope
+    # above 1 means predictions are too compressed, below 1 too extreme.
     p = np.clip(prob, 1e-6, 1 - 1e-6)
     logit = np.log(p / (1 - p))
     slope = LogisticRegression(C=1e6).fit(logit.reshape(-1, 1), y).coef_[0, 0]
@@ -124,9 +130,12 @@ def calibration_stats(y, prob):
     for _ in range(100):  # Newton steps for mean(sigmoid(a + logit)) = mean(y)
         q = 1 / (1 + np.exp(-(a + logit)))
         a -= (q.mean() - y.mean()) / max((q * (1 - q)).mean(), 1e-9)
+    recal = 1 / (1 + np.exp(-(a + logit)))
     return {"auc": roc_auc_score(y, prob), "brier": brier_score_loss(y, prob),
             "cal_intercept": a, "cal_slope": slope,
-            "mean_predicted": prob.mean(), "observed": y.mean()}
+            "mean_predicted": prob.mean(), "observed": y.mean(),
+            "expected_observed_ratio": prob.mean() / y.mean(),
+            "brier_recalibrated": brier_score_loss(y, recal)}
 
 
 def unweighted_lr():
@@ -134,11 +143,11 @@ def unweighted_lr():
     return make_pipeline(StandardScaler(), LogisticRegression(max_iter=5000))
 
 
-def out_of_fold_risk(df, features=SCREEN_FEATURES):
-    return cross_val_predict(unweighted_lr(), df[features], phq_binary(df), method="predict_proba",
+def out_of_fold_risk(df, features=SCREEN_FEATURES, target=phq_binary):
+    return cross_val_predict(unweighted_lr(), df[features], target(df), method="predict_proba",
                              cv=StratifiedKFold(5, shuffle=True, random_state=SEED))[:, 1]
 
 
-def transferred_risk(train_df, test_df, features=SCREEN_FEATURES):
-    return unweighted_lr().fit(train_df[features], phq_binary(train_df)).predict_proba(
+def transferred_risk(train_df, test_df, features=SCREEN_FEATURES, target=phq_binary):
+    return unweighted_lr().fit(train_df[features], target(train_df)).predict_proba(
         test_df[features])[:, 1]

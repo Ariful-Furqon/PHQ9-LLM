@@ -11,9 +11,10 @@ often report accuracies near 100%. This repository audits why:
    scoring rule is already 100% accurate.
 2. **Data validity.** A widely reused public dataset (Mendeley "PHQ-9 Student
    Depression Dataset", doi:10.17632/kkzjk253cy) describes itself as synthetic in
-   versions 1–4 and as a supervised survey from version 5. Every version with item
-   scores has near-identical endorsement rates across the nine items, unlike real
-   PHQ-9 data, and its content changed between versions under the same DOI.
+   versions 1–4 and as a supervised survey from version 5. In every version with
+   item scores, item 9 (thoughts of death or self-harm) is endorsed as often as the
+   other items at the same overall severity, which no real NHANES cycle shows, and the
+   record's content changed between versions under the same DOI.
 3. **Consequences on real data.** Using real PHQ-9 responses from NHANES
    (ages 18–25, n = 1,238), models trained on the public dataset misestimate
    screening performance and overestimate risk, and no model meaningfully beats
@@ -25,8 +26,8 @@ The `phqaudit` package works for any Likert questionnaire dataset
 ## Quick start
 
 ```bash
-pip install -r requirements.txt
-python run_all.py          # download data and run all analyses (~2 min)
+pip install -r requirements.txt   # or requirements-lock.txt for the exact versions used
+python run_all.py          # download data and run all analyses (~8 min)
 python -m pytest tests     # unit tests for the audit toolkit
 ```
 
@@ -48,8 +49,11 @@ audit_labels(items=df[items], labels=df["severity"], stored_score=df["total"])
 | Item covariance | `fidelity.interitem_correlations` | mean r < 0.15 |
 | Factorability | `fidelity.kmo`, `fidelity.bartlett_sphericity` | KMO < 0.60; Bartlett p > 0.05 |
 | Common factor | `fidelity.parallel_analysis` | 0 factors retained |
-| Item marginals | `fidelity.endorsement_profile` | endorsement CV < 0.10; rare item (e.g. PHQ-9 item 9) not rare |
+| Item marginals | `fidelity.endorsement_profile` | endorsement CV < 0.10 |
+| Hard item at equal severity | `fidelity.conditional_endorsement` | PHQ-9 item 9 endorsed ≥ 0.8 × other items within rest-score strata |
+| Ordinal structure | `fidelity.polychoric_matrix`, `fidelity.standardized_alpha` | polychoric r and ordinal α |
 | Scoring-rule leakage | `leakage.sum_threshold_accuracy`, `leakage.rule_agreement` | ≈ 1.0 |
+| Any linear rule of the items | `leakage.label_determinism` | linear-rule accuracy ≈ 1.0 |
 | Stored score vs answers | `leakage.response_score_consistency` | CV R² ≪ 1 |
 
 ## Layout
@@ -60,9 +64,10 @@ scripts/
   01_download_data.py       Mendeley v1–v5 + NHANES, verified against checksums.csv
   02_audit_datasets.py      fidelity and label audit tables, Figs 1–3
   03_leakage_replication.py leaky five-class protocol, Fig 4
-  04_screening_transfer.py  non-leaky screening, transfer and calibration, Fig 5
+  04_screening_transfer.py  screening with and without target-input overlap, transfer, calibration, Fig 5
+  05_controls.py            real (NHANES 2005-2023) and simulated controls for the audit
 tests/           unit tests
-run_all.py       runs scripts 01–04 in order
+run_all.py       runs scripts 01–05 in order
 ```
 
 `data/`, `results/` and `figures/` are created by the pipeline and are not tracked.
@@ -77,8 +82,8 @@ A warning means the source has changed since then.
 - Miraz, M. A. I. A. (2025). *PHQ-9 Student Depression Dataset*, versions 1–6
   (version 6 re-uses the version 5 file). Mendeley Data.
   https://doi.org/10.17632/kkzjk253cy
-- CDC/NCHS. *National Health and Nutrition Examination Survey*, cycles 2017–2018
-  (DPQ_J, DEMO_J, SLQ_J) and 2021–2023 (DPQ_L, DEMO_L, SLQ_L). Public domain.
+- CDC/NCHS. *National Health and Nutrition Examination Survey*: DPQ and DEMO files for
+  cycles 2005–2006 to 2021–2023, SLQ for 2017–2018 and 2021–2023. Public domain.
   https://wwwn.cdc.gov/nchs/nhanes/
 
 NHANES analyses are unweighted; they describe model behaviour on real responses,

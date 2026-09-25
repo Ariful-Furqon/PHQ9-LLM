@@ -21,6 +21,9 @@ FREQ = {"not at all": 0, "several days": 1,
 MENDELEY_FILES = {1: "mendeley_v1.xlsx", 2: "mendeley_v2.csv", 3: "mendeley_v3.csv",
                   4: "mendeley_v4.csv", 5: "mendeley_v5.csv"}  # v6 re-uses the v5 file
 NHANES_CYCLES = {"2017-2018": "J", "2021-2023": "L"}
+# earlier cycles, used only as real-data controls for the audit (no sleep file needed)
+NHANES_EXTRA = {"2005-2006": "D", "2007-2008": "E", "2009-2010": "F",
+                "2011-2012": "G", "2013-2014": "H", "2015-2016": "I"}
 
 
 def _read(path):
@@ -69,22 +72,24 @@ def load_mendeley(version, data_dir=DATA_DIR):
     return out
 
 
-def load_nhanes(data_dir=DATA_DIR, age_range=(18, 25)):
+def load_nhanes(data_dir=DATA_DIR, age_range=(18, 25), cycles=NHANES_CYCLES, with_sleep=True):
     frames = []
-    for cycle, suffix in NHANES_CYCLES.items():
+    for cycle, suffix in cycles.items():
         # read_sas returns 0 as 5.4e-79; rounding restores the integer codes
         dpq = pd.read_sas(Path(data_dir) / f"DPQ_{suffix}.xpt").round(6)
         demo = pd.read_sas(Path(data_dir) / f"DEMO_{suffix}.xpt").round(6)
-        slq = pd.read_sas(Path(data_dir) / f"SLQ_{suffix}.xpt").round(6)
-        d = (dpq.merge(demo[["SEQN", "RIDAGEYR", "RIAGENDR"]], on="SEQN")
-                .merge(slq[["SEQN", "SLD012"]], on="SEQN", how="left"))
+        d = dpq.merge(demo[["SEQN", "RIDAGEYR", "RIAGENDR"]], on="SEQN")
+        if with_sleep:
+            slq = pd.read_sas(Path(data_dir) / f"SLQ_{suffix}.xpt").round(6)
+            d = d.merge(slq[["SEQN", "SLD012"]], on="SEQN", how="left")
         codes = [f"DPQ0{i}0" for i in range(1, 10)]
         d = d[d[codes].isin([0, 1, 2, 3]).all(axis=1)]  # drop refused / don't know / missing
         d = d[d["RIDAGEYR"].between(*age_range)]
         out = d[codes].astype(int).set_axis(ITEMS, axis=1)
         out["age"] = d["RIDAGEYR"].astype(int)
         out["female"] = (d["RIAGENDR"] == 2).astype(int)
-        out["sleep_hours"] = d["SLD012"].fillna(d["SLD012"].median())
+        if with_sleep:
+            out["sleep_hours"] = d["SLD012"].fillna(d["SLD012"].median())
         out["cycle"] = cycle
         frames.append(out)
     return pd.concat(frames, ignore_index=True)
@@ -96,3 +101,9 @@ def phq_total(df):
 
 def phq_binary(df, cutoff=10):
     return (phq_total(df) >= cutoff).astype(int).to_numpy()
+
+
+def rest_binary(df, cutoff, items=ITEMS[2:]):
+    # Target built only from items that are not model inputs (items 3-9 when the
+    # inputs are the PHQ-2 items), avoiding part-whole overlap with the inputs.
+    return (df[list(items)].sum(axis=1) >= cutoff).astype(int).to_numpy()

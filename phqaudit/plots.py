@@ -57,44 +57,62 @@ def fidelity_panels(table, path):
     plt.close(fig)
 
 
-def endorsement_profiles(table, path):
-    # Share of respondents endorsing each item (answer > 0), one line per dataset.
-    fig, ax = plt.subplots(figsize=(6.4, 3.0), constrained_layout=True)
+def endorsement_profiles(table, conditional, path):
+    # A: share of respondents endorsing each item (answer > 0), one line per dataset.
+    # B: item-9 endorsement relative to the other items within rest-score strata.
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(7.4, 3.1), constrained_layout=True,
+                                 gridspec_kw={"width_ratios": [1.5, 1]})
     x = np.arange(1, 10)
     for name in table.columns:
         color, marker = STYLE[name]
         ls = "--" if "2021" in name else "-"
-        ax.plot(x, table[name].to_numpy(), color=color, marker=marker, linestyle=ls,
-                linewidth=2, markersize=5.5, label=name)
-    ax.set_xticks(x, [f"Q{i}" for i in x])
-    ax.set_ylabel("Endorsed (answer > 0), %", fontsize=8, color=INK2)
-    ax.set_ylim(0, 100)
-    ax.annotate("Q9: thoughts of death\nor self-harm", xy=(9, table.min(axis=1).iloc[-1]),
-                xytext=(7.55, 33), fontsize=7, color=INK2,
-                arrowprops={"arrowstyle": "-", "color": MUTED, "linewidth": 0.8})
-    _style(ax)
-    ax.legend(fontsize=7, frameon=False, loc="upper left", bbox_to_anchor=(1.0, 1.0))
+        a1.plot(x, table[name].to_numpy(), color=color, marker=marker, linestyle=ls,
+                linewidth=2, markersize=5, label=name)
+        c = conditional.loc[name].dropna()
+        a2.plot(range(len(c)), c.to_numpy(), color=color, marker=marker, linestyle=ls,
+                linewidth=2, markersize=5)
+    a1.set_xticks(x, [f"Q{i}" for i in x])
+    a1.set_ylabel("Endorsed (answer > 0), %", fontsize=8, color=INK2)
+    a1.set_ylim(0, 100)
+    a1.set_title("A  Item endorsement", fontsize=9, loc="left", color=INK)
+    fig.legend(*a1.get_legend_handles_labels(), fontsize=7, frameon=False, loc="outside lower center",
+               ncol=3)
+    strata = list(conditional.columns)
+    a2.set_xticks(range(len(strata)), [s.replace("-99", "+") for s in strata])
+    a2.axhline(1.0, color=MUTED, linewidth=0.8, linestyle=":")
+    a2.axhline(0.8, color=MUTED, linewidth=1, linestyle="--")
+    a2.set_xlabel("Rest score (total minus the item)", fontsize=8, color=INK2)
+    a2.set_ylabel("Q9 / mean of Q1-Q8 endorsement", fontsize=8, color=INK2)
+    a2.set_ylim(0, 1.4)
+    a2.set_title("B  Q9 at equal severity", fontsize=9, loc="left", color=INK)
+    for ax in (a1, a2):
+        _style(ax)
     fig.savefig(path, dpi=300)
     plt.close(fig)
 
 
 def correlation_heatmaps(mats, path):
-    fig, axes = plt.subplots(1, len(mats), figsize=(3.1 * len(mats) + 0.8, 3.2),
-                             constrained_layout=True)
+    # 2 x 2 grid so each matrix is large enough to print the coefficients
+    ncol = 2
+    nrow = int(np.ceil(len(mats) / ncol))
+    fig, axes = plt.subplots(nrow, ncol, figsize=(7.2, 3.5 * nrow), constrained_layout=True)
+    axes = np.atleast_1d(axes).ravel()
     labels = [f"Q{i}" for i in range(1, 10)]
     for ax, (title, r) in zip(axes, mats.items()):
         im = ax.imshow(np.where(np.eye(9, dtype=bool), np.nan, r), cmap="Blues", vmin=0, vmax=0.8)
-        ax.set_xticks(range(9), labels, fontsize=6.5, color=INK2)
-        ax.set_yticks(range(9), labels, fontsize=6.5, color=INK2)
-        ax.set_title(title, fontsize=8.5, color=INK, loc="left")
+        ax.set_xticks(range(9), labels, fontsize=8, color=INK2)
+        ax.set_yticks(range(9), labels, fontsize=8, color=INK2)
+        ax.set_title(title, fontsize=9.5, color=INK, loc="left")
         for i in range(9):
             for j in range(9):
                 if i != j:
                     ax.text(j, i, f"{r[i, j]:.2f}".replace("0.", ".", 1), ha="center", va="center",
-                            fontsize=5, color="white" if r[i, j] > 0.45 else INK2)
+                            fontsize=6.5, color="white" if r[i, j] > 0.45 else INK2)
         for s in ax.spines.values():
             s.set_visible(False)
-    cb = fig.colorbar(im, ax=axes, shrink=0.8, label="Pearson r")
+    for ax in axes[len(mats):]:
+        ax.set_visible(False)
+    cb = fig.colorbar(im, ax=axes.tolist(), shrink=0.6, label="Pearson r")
     cb.ax.tick_params(labelsize=7)
     fig.savefig(path, dpi=300)
     plt.close(fig)

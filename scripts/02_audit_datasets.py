@@ -4,6 +4,7 @@
 #   results/table1_fidelity.csv       fidelity statistics and flags
 #   results/table2_label_audit.csv    scoring-rule leakage and internal consistency
 #   results/tableS2_item_endorsement.csv  share endorsing each item, per dataset
+#   results/tableS3_linear_rule_validation.csv  linear-rule check on known rules and random labels
 #   figures/fig1_fidelity.png, fig2_interitem_correlations.png, fig3_item_endorsement.png
 import numpy as np
 import pandas as pd
@@ -12,7 +13,7 @@ from _common import FIGURES, REAL, REAL_CYCLES, RESULTS, V3, V4, V5, load_all
 from phqaudit import plots
 from phqaudit.data import ITEMS, TEXT_ITEMS, load_mendeley, phq_total
 from phqaudit.fidelity import fidelity_report
-from phqaudit.leakage import audit_labels, scoring_rule
+from phqaudit.leakage import audit_labels, label_determinism, scoring_rule
 
 
 def descriptives(df):
@@ -34,11 +35,15 @@ def main():
 
     rows = [{"dataset": name, **fidelity_report(df[ITEMS], sensitive_item=8), **descriptives(df)}
             for name, df in frames.items()]
-    endorse = pd.DataFrame({name: (df[ITEMS] > 0).mean() * 100 for name, df in frames.items()})
-    endorse.to_csv(RESULTS / "tableS2_item_endorsement.csv", index_label="item")
-    plots.endorsement_profiles(endorse.drop(columns=REAL), FIGURES / "fig3_item_endorsement.png")
     t1 = pd.DataFrame(rows)
     t1.to_csv(RESULTS / "table1_fidelity.csv", index=False)
+    endorse = pd.DataFrame({name: (df[ITEMS] > 0).mean() * 100 for name, df in frames.items()})
+    endorse.to_csv(RESULTS / "tableS2_item_endorsement.csv", index_label="item")
+    strata = sorted((c for c in t1.columns if c.startswith("conditional_ratio_rest_")),
+                    key=lambda c: int(c.split("_rest_")[1].split("-")[0]))
+    conditional = t1.set_index("dataset")[strata].rename(columns=lambda c: c.split("_rest_")[1])
+    plots.endorsement_profiles(endorse.drop(columns=REAL), conditional.drop(index=REAL),
+                               FIGURES / "fig3_item_endorsement.png")
     plots.fidelity_panels(t1[t1["dataset"] != REAL], FIGURES / "fig1_fidelity.png")
     plots.correlation_heatmaps(
         {f"{name.split(' (')[0]} (n={len(df)})": np.corrcoef(df[ITEMS].to_numpy(float), rowvar=False)
@@ -60,6 +65,17 @@ def main():
     audit.append({"dataset": REAL, "n": len(real), **audit_labels(items=real[ITEMS])})
     t2 = pd.DataFrame(audit)
     t2.to_csv(RESULTS / "table2_label_audit.csv", index=False)
+
+    # the linear-rule check must recover deterministic non-sum rules and reject random labels
+    rng = np.random.default_rng(1)
+    validation = []
+    for name in (V3, V4, V5, REAL):
+        x = frames[name][ITEMS].to_numpy()
+        rules = {"weighted sum": np.digitize(x @ np.array([2, 2, 1, 1, 1, 1, 1, 1, 3]), [6, 12, 18, 24]),
+                 "reverse-coded subscale": np.digitize(x[:, :4].sum(axis=1) - x[:, 8] + 3, [3, 6, 9]),
+                 "random": rng.integers(0, 5, len(x))}
+        validation += [{"dataset": name, "labels": k, **label_determinism(x, y)} for k, y in rules.items()]
+    pd.DataFrame(validation).to_csv(RESULTS / "tableS3_linear_rule_validation.csv", index=False)
 
     with pd.option_context("display.width", 220, "display.max_columns", 40, "display.precision", 3):
         print("=== Table 1: fidelity ===\n", t1.set_index("dataset").T)

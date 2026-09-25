@@ -6,7 +6,7 @@
 # opposite failure, where stored scores or labels do not follow from the answers.
 import numpy as np
 import pandas as pd
-from sklearn.linear_model import LinearRegression
+from sklearn.linear_model import LinearRegression, LogisticRegression
 from sklearn.model_selection import StratifiedKFold, cross_val_score, cross_val_predict
 from sklearn.tree import DecisionTreeClassifier
 
@@ -46,6 +46,32 @@ def sum_threshold_accuracy(items, y, seed=0):
     return float((cross_val_predict(tree, total, y, cv=cv) == y).mean())
 
 
+def label_determinism(items, y, seed=0):
+    # General check for labels produced by a deterministic rule of the items,
+    # beyond step functions of the unweighted sum:
+    # - duplicate_consistency: among respondents sharing an identical item
+    #   vector, the share whose label equals the majority label of that vector
+    #   (1 for any deterministic rule; needs duplicated vectors);
+    # - linear_rule_accuracy: CV accuracy of a nearly unregularised multinomial
+    #   logistic regression on the items. Any threshold rule on a weighted sum
+    #   (including reverse-coded items and subscales) is recovered almost
+    #   perfectly; labels carrying other information are not.
+    x = np.asarray(items, dtype=float)
+    y = np.asarray(y)
+    keys = pd.Series([row.tobytes() for row in x])
+    groups = pd.DataFrame({"key": keys, "y": y})
+    dup = groups[groups.duplicated("key", keep=False)]
+    if len(dup):
+        majority = dup.groupby("key")["y"].agg(lambda s: s.value_counts().iloc[0])
+        consistency = majority.sum() / len(dup)
+    else:
+        consistency = np.nan
+    cv = StratifiedKFold(5, shuffle=True, random_state=seed)
+    model = LogisticRegression(C=1e4, max_iter=20000)
+    return {"duplicate_rows": int(len(dup)), "duplicate_consistency": float(consistency),
+            "linear_rule_accuracy": float((cross_val_predict(model, x, y, cv=cv) == y).mean())}
+
+
 def response_score_consistency(responses, stored_score, seed=0):
     # Cross-validated R^2 of the stored total regressed on one-hot answers.
     #
@@ -73,6 +99,8 @@ def audit_labels(items=None, labels=None, stored_score=None, responses=None):
             out["stored_label_equals_rule"] = rule_agreement(labels, total)
             out["sum_threshold_accuracy_stored_labels"] = sum_threshold_accuracy(
                 items, encode_labels(labels))
+        target = encode_labels(labels) if labels is not None else scoring_rule(total)
+        out.update({f"determinism_{k}": v for k, v in label_determinism(items, target).items()})
     if responses is not None and stored_score is not None:
         out.update({f"response_score_{k}": v for k, v in
                     response_score_consistency(responses, stored_score).items()})

@@ -19,7 +19,10 @@ SOURCES = {
     "mendeley_v4.csv": MENDELEY.format("1f6d398b-1c17-4bef-85bd-237d73b4c891"),
     "mendeley_v5.csv": MENDELEY.format("9cef8428-3ca8-41c8-93db-7bd4e8855add"),
     **{f"{name}.xpt": NHANES.format(year, name)
-       for year, names in (("2017", ["DPQ_J", "DEMO_J", "SLQ_J"]),
+       for year, names in (("2005", ["DPQ_D", "DEMO_D"]), ("2007", ["DPQ_E", "DEMO_E"]),
+                           ("2009", ["DPQ_F", "DEMO_F"]), ("2011", ["DPQ_G", "DEMO_G"]),
+                           ("2013", ["DPQ_H", "DEMO_H"]), ("2015", ["DPQ_I", "DEMO_I"]),
+                           ("2017", ["DPQ_J", "DEMO_J", "SLQ_J"]),
                            ("2021", ["DPQ_L", "DEMO_L", "SLQ_L"]))
        for name in names},
 }

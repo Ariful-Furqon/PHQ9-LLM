@@ -85,3 +85,31 @@ def test_endorsement_profile_flags_uniform_items():
     x = (rng.random((2000, 9)) < rates).astype(float)
     graded = endorsement_profile(x, sensitive_item=8)
     assert graded["endorsement_cv"] > 0.3 and graded["sensitive_rank"] == 1
+
+
+def test_label_determinism_detects_weighted_rules():
+    from phqaudit.leakage import label_determinism
+    items = independent_likert(n=1000)
+    weighted = np.digitize(items @ np.array([2, 2, 1, 1, 1, 1, 1, 1, 3]), [6, 12, 18, 24])
+    random_labels = np.random.default_rng(5).integers(0, 5, size=len(items))
+    assert label_determinism(items, weighted)["linear_rule_accuracy"] > 0.95
+    assert label_determinism(items, random_labels)["linear_rule_accuracy"] < 0.4
+
+
+def test_conditional_ratio_separates_graded_from_flat_items():
+    from phqaudit.fidelity import conditional_endorsement
+    rng = np.random.default_rng(6)
+    z = rng.normal(size=(3000, 1)) + rng.normal(size=(3000, 9))
+    graded = np.digitize(z, [0.0, 1.0, 2.0]).astype(float)
+    graded[:, 8] = np.digitize(z[:, 8], [1.8, 2.5, 3.0])  # item 9 much harder to endorse
+    flat = np.digitize(z, [0.0, 1.0, 2.0]).astype(float)
+    assert conditional_endorsement(graded, 8)["conditional_sensitive_ratio"] < 0.5
+    assert 0.85 < conditional_endorsement(flat, 8)["conditional_sensitive_ratio"] < 1.15
+
+
+def test_polychoric_recovers_latent_correlation():
+    from phqaudit.fidelity import polychoric
+    rng = np.random.default_rng(7)
+    z = rng.multivariate_normal([0, 0], [[1, 0.5], [0.5, 1]], 5000)
+    a, b = np.digitize(z[:, 0], [-0.3, 0.5, 1.2]), np.digitize(z[:, 1], [0.0, 0.8, 1.5])
+    assert abs(polychoric(a, b) - 0.5) < 0.05
