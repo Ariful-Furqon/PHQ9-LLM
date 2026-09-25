@@ -1,0 +1,15 @@
+# Datasets are downloaded by scripts/01_download_data.py, never committed
+data/
+
+# Generated outputs
+results/
+figures/
+
+# Unpublished manuscript
+manuscript/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
