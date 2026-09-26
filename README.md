@@ -1,4 +1,4 @@
-# phqaudit
+# PHQ Audit
 
 Code for *Beyond accuracy: label leakage and data validity in machine-learning
 classification of PHQ-9 depression severity* (manuscript in preparation).
