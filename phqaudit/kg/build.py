@@ -5,6 +5,7 @@ import json
 import networkx as nx
 import numpy as np
 
+from .. import sequential
 from ..data import ITEMS, NHANES_EXTRA, load_nhanes
 from ..fidelity import polychoric_matrix
 
@@ -75,6 +76,9 @@ def quantitative_stats(source):
     for i in range(len(ITEMS)):
         for j in range(i + 1, len(ITEMS)):
             stats["polychoric"][f"{ITEMS[i]}-{ITEMS[j]}"] = float(r[i, j])
+    # P(item j | sum of earlier items) by sex, for sequential elicitation (arm A7)
+    stats["sequential"] = {sex: sequential.conditional_tables(x[source["female"].to_numpy() == f])
+                           for sex, f in (("female", 1), ("male", 0))}
     rest = total - x[:, 8]
     others = (x[:, :8] >= 1).mean(axis=1)  # share of items 1-8 endorsed
     for lo, hi in REST_BANDS:
@@ -147,4 +151,9 @@ def load(directory):
     from pathlib import Path
     data = json.loads((Path(directory) / "phq9_kg.jsonld").read_text(encoding="utf-8"))
     data.pop("@context", None)
-    return nx.node_link_graph(data, edges="edges", directed=True, multigraph=True)
+    g = nx.node_link_graph(data, edges="edges", directed=True, multigraph=True)
+    seq = g.graph.get("stats", {}).get("sequential")
+    if seq:  # JSON turned the band keys into strings
+        g.graph["stats"]["sequential"] = {sex: [{int(b): tuple(c) for b, c in item.items()} for item in tables]
+                                          for sex, tables in seq.items()}
+    return g

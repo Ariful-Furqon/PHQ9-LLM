@@ -86,6 +86,23 @@ class GradedResponseModel:
         return (u > np.cumsum(p, axis=2)[:, :, :-1]).sum(axis=2).T
 
 
+class PartialSumChain:
+    # B4: items drawn in order from P(item j | sum of items before j), the same tables arm A7 retrieves.
+    def __init__(self, x, levels=4):
+        from . import sequential
+        self.seq, self.tables, self.k = sequential, sequential.conditional_tables(x), np.asarray(x).shape[1]
+
+    def sample(self, n, seed=0):
+        rng = np.random.default_rng(seed)
+        out = np.zeros((n, self.k), dtype=int)
+        for i in range(n):
+            for j in range(self.k):
+                _, (p, _) = self.seq.lookup(self.tables, j, out[i, :j].sum())
+                out[i, j] = rng.choice(len(p), p=p)
+        return out
+
+
 BASELINES = {"B0": ("independent marginals", IndependentMarginals),
              "B1": ("Gaussian copula", GaussianCopula),
-             "B2": ("graded response model", GradedResponseModel)}
+             "B2": ("graded response model", GradedResponseModel),
+             "B4": ("partial-sum chain (A7 tables, no LLM)", PartialSumChain)}
