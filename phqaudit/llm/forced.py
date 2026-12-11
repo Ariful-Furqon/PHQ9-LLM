@@ -48,7 +48,7 @@ def load(base, adapter=None, load_4bit=False):
     tok.padding_side = "left"
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
-    kw = {"dtype": torch.bfloat16, "device_map": "cuda"}
+    kw = {"dtype": torch.bfloat16, "device_map": "cuda", "use_kernels": False}
     if load_4bit:
         from transformers import BitsAndBytesConfig
         kw["quantization_config"] = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",

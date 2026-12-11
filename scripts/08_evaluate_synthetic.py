@@ -19,8 +19,14 @@ def real_eval(population):
 
 
 def evaluate(name, x, real, kind, extra=None):
-    rep = fidelity_report(x, n_boot=0, sensitive_item=8)
-    out = {"sample": name, "kind": kind, **{c: rep.get(c) for c in FIDELITY_COLS},
+    # items with a single answer for everyone make correlations undefined; report them instead
+    constant = [ITEMS[j] for j in range(x.shape[1]) if len(np.unique(x[:, j])) == 1]
+    try:
+        rep = {} if constant else fidelity_report(x, n_boot=0, sensitive_item=8)
+    except np.linalg.LinAlgError:
+        rep = {}
+    out = {"sample": name, "kind": kind, "constant_items": " ".join(constant),
+           **{c: rep.get(c) for c in FIDELITY_COLS},
            "total_mean": x.sum(1).mean(), "phq_ge10": (x.sum(1) >= 10).mean(),
            "q9_endorsed": (x[:, 8] > 0).mean(), **distance.compare(real, x)}
     return {**out, **(extra or {})}
@@ -63,7 +69,7 @@ if __name__ == "__main__":
     out = pd.DataFrame(rows)
     path = RESULTS / f"llm_{args.run}_metrics.csv"
     out.to_csv(path, index=False)
-    show = ["sample", "n_syn", "invalid_first_attempt", "invalid_after_retry", "total_mean", "phq_ge10", "alpha",
+    show = ["sample", "n_syn", "constant_items", "invalid_first_attempt", "invalid_after_retry", "total_mean", "phq_ge10", "alpha",
             "conditional_sensitive_ratio", "c2st_auc", "matched_sep_auc", "variation_ratio",
             "residual_corr_similarity", "syn_endorse_all_1_8", "real_endorse_all_1_8", "answer_entropy_bits"]
     with pd.option_context("display.width", 250, "display.max_columns", 30, "display.float_format", "{:.3f}".format):

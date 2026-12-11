@@ -86,7 +86,7 @@ if __name__ == "__main__":
     if tok.pad_token is None:
         tok.pad_token = tok.eos_token
     forced.check_tokenization(tok)
-    kw = {"dtype": torch.bfloat16, "device_map": "cuda"}
+    kw = {"dtype": torch.bfloat16, "device_map": "cuda", "use_kernels": False}
     if args.load_4bit:
         from transformers import BitsAndBytesConfig
         kw["quantization_config"] = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4",
