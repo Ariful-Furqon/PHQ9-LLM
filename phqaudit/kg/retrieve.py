@@ -84,3 +84,75 @@ def context_for(g, persona, arm, shuffle_seed=0):
     else:
         raise ValueError(f"arm {arm} has no knowledge-graph context")
     return "\n".join(f"- {f}" for f in facts)
+
+
+# ------------------------------------------------------------------ arms A7 and A8: graph used item by item
+ANSWER_WORDS = ("not at all", "several days", "more than half the days", "nearly every day")
+
+
+def _sex(persona):
+    return "female" if persona.get("female") else "male"
+
+
+def _stratum(g, persona):
+    from .build import stratum_id
+    age = persona.get("age")
+    sleep = persona.get("sleep_hours")
+    sid = stratum_id(persona.get("female"), int(age) if age is not None else None,
+                     round(sleep) if sleep is not None else None)
+    return sid if sid in g else None
+
+
+def kg_prior(g, persona, answers):
+    # P(next item = 0..3 | sex, sum of earlier answers): the population-layer table used by A8 and B4.
+    from .. import sequential
+    j = len(answers)
+    _, (p, _) = sequential.lookup(g.graph["stats"]["sequential"][_sex(persona)], j, sum(answers))
+    return np.asarray(p, dtype=float)
+
+
+def sequential_facts(g, persona, answers):
+    # Facts retrieved for the next item, given the persona and the answers so far (arm A7).
+    from .. import sequential
+    j = len(answers)
+    q = ITEMS[j]
+    node = f"item:{q}"
+    who = "women" if persona.get("female") else "men"
+    facts = []
+    for _, b, e in g.out_edges(node, data=True):
+        if e["relation"] == "maps_to":
+            facts.append(f"{q} ({ITEM_LABELS[q]}) | corresponds to DSM-5 criterion | {g.nodes[b]['label']}")
+        elif e["relation"] == "belongs_to":
+            facts.append(f"{q} | belongs to | the {g.nodes[b]['label']}")
+    # population layer: the persona's stratum, then the conditional table given earlier answers
+    sid = _stratum(g, persona)
+    if sid:
+        w = next(e["weight"] for _, b, e in g.out_edges(sid, data=True) if b == node)
+        facts.append(f"among {g.nodes[sid]['label']} (n = {g.nodes[sid]['n']}) | {q} is answered "
+                     f"'several days' or more by | {w:.0%}")
+    s = int(sum(answers))
+    b, (p, n) = sequential.lookup(g.graph["stats"]["sequential"][_sex(persona)], j, s)
+    lo, hi = sequential.BANDS[b]
+    if j == 0:
+        facts.append(f"{who} | answer {q} | " + ", ".join(f"{w} {v:.0%}" for w, v in zip(ANSWER_WORDS, p)))
+    else:
+        facts.append(f"{who} whose answers to q1-{ITEMS[j - 1]} sum to {sequential.band_label(lo, hi)} "
+                     f"(n = {n}) | answer {q} | " + ", ".join(f"{w} {v:.0%}" for w, v in zip(ANSWER_WORDS, p)))
+    # psychometric layer: network neighbours among the items already answered
+    nbrs = []
+    for a, b, e in g.edges(data=True):
+        if e["relation"] == "conditionally_associated_with" and node in (a, b):
+            other = (b if a == node else a).split(":")[1]
+            if other in ITEMS[:j]:
+                nbrs.append((abs(e["weight"]), other, e["weight"]))
+    for _, other, w in sorted(nbrs, reverse=True)[:2]:
+        facts.append(f"{other} (your answer: {ANSWER_WORDS[answers[ITEMS.index(other)]]}) | is linked to {q} "
+                     f"in the symptom network | partial correlation {w:.2f}")
+    # qualitative rule edges that point from this item to answered items
+    for _, b, e in g.out_edges(node, data=True):
+        if e["relation"] == "rarely_without":
+            other = b.split(":")[1]
+            if other in ITEMS[:j]:
+                facts.append(f"{q} | is rarely present without | {other} (your answer: "
+                             f"{ANSWER_WORDS[answers[ITEMS.index(other)]]})")
+    return "\n".join(f"- {f}" for f in facts)

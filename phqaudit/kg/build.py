@@ -30,6 +30,18 @@ CRITERIA = {
 SOMATIC = ("q3", "q4", "q5")  # somatic cluster of two-factor PHQ-9 models
 COGNITIVE_AFFECTIVE = ("q1", "q2", "q6", "q7", "q9")
 SOURCE = "NHANES 2005-2016, ages 18-25 (United States general population)"
+# Ontology layer. DOID checked in EBI OLS (2026-12-11). LOINC item codes follow the member order
+# of the HL7 US Core PHQ-9 panel example (44249-1); only 44250-9 = q1 was confirmed by name.
+DOID = {"major depressive disorder": "DOID:1470", "depressive disorder": "DOID:1596"}
+LOINC_PANEL, LOINC_TOTAL = "44249-1", "44261-6"
+LOINC_ITEMS = {"q1": "44250-9", "q2": "44255-8", "q3": "44259-0", "q4": "44254-1", "q5": "44251-7",
+               "q6": "44258-2", "q7": "44252-5", "q8": "44253-3", "q9": "44260-8"}
+LOINC_VERIFIED = {"q1"}
+LOINC_ANSWERS = {0: ("LA6568-5", "Not at all"), 1: ("LA6569-3", "Several days"),
+                 2: ("LA6570-1", "More than half the days"), 3: ("LA6571-9", "Nearly every day")}
+AGE_GROUPS = ((18, 21), (22, 25))
+SLEEP_GROUPS = ((0, 6, "under 7 hours"), (7, 8, "7-8 hours"), (9, 24, "9 hours or more"))
+PCOR_MIN = 0.10  # partial correlations below this are not added as network edges
 BANDS = ((0, 4, "minimal (0-4)"), (5, 9, "mild (5-9)"), (10, 14, "moderate (10-14)"),
          (15, 27, "moderately severe or severe (15-27)"))
 REST_BANDS = ((0, 4), (5, 9), (10, 27))
@@ -100,12 +112,78 @@ def _add_quantitative(g, stats):
     g.graph["stats"] = stats
 
 
+def _add_ontology(g):
+    g.add_node(DOID["major depressive disorder"], kind="disorder", label="major depressive disorder", layer="ontology")
+    g.add_node(DOID["depressive disorder"], kind="disorder", label="depressive disorder", layer="ontology")
+    g.add_edge(DOID["major depressive disorder"], DOID["depressive disorder"], relation="is_a",
+               source="doid", layer="ontology")
+    g.add_node(f"loinc:{LOINC_PANEL}", kind="instrument", label="PHQ-9 quick depression assessment panel",
+               layer="ontology")
+    g.add_node(f"loinc:{LOINC_TOTAL}", kind="score", label="PHQ-9 total score", layer="ontology")
+    g.add_edge(f"loinc:{LOINC_PANEL}", f"loinc:{LOINC_TOTAL}", relation="has_member", source="loinc", layer="ontology")
+    g.add_edge(f"loinc:{LOINC_PANEL}", DOID["major depressive disorder"], relation="screens_for",
+               source="kroenke2001", layer="ontology")
+    for v, (code, text) in LOINC_ANSWERS.items():
+        g.add_node(f"loinc:{code}", kind="answer", label=text, score=v, layer="ontology")
+    for q in ITEMS:
+        g.nodes[f"item:{q}"].update(loinc=LOINC_ITEMS[q], loinc_verified=q in LOINC_VERIFIED)
+        g.add_edge(f"loinc:{LOINC_PANEL}", f"item:{q}", relation="has_member", source="hl7_us_core", layer="ontology")
+        code = CRITERIA[q][0]
+        g.add_edge(f"dsm:{code}", DOID["major depressive disorder"], relation="criterion_of",
+                   source="dsm5", layer="ontology")
+
+
+def _add_psychometric(g, source):
+    from ..baselines import GradedResponseModel
+    x = source[ITEMS].to_numpy()
+    grm = GradedResponseModel(x)
+    for j, q in enumerate(ITEMS):  # item parameters: discrimination a, thresholds b1..b3
+        g.nodes[f"item:{q}"].update(grm_a=float(grm.a[j]), grm_b=[float(b) for b in grm.b[j]])
+    prec = np.linalg.inv(polychoric_matrix(x))
+    d = np.sqrt(np.diag(prec))
+    pcor = -prec / np.outer(d, d)  # partial correlation given all other items (symptom network)
+    for i in range(len(ITEMS)):
+        for j in range(i + 1, len(ITEMS)):
+            if abs(pcor[i, j]) >= PCOR_MIN:
+                g.add_edge(f"item:{ITEMS[i]}", f"item:{ITEMS[j]}", relation="conditionally_associated_with",
+                           weight=float(pcor[i, j]), source="nhanes_source", n=int(len(x)), layer="psychometric")
+
+
+def stratum_id(female, age, sleep):
+    sex = "female" if female else "male"
+    a = next((f"{lo}-{hi}" for lo, hi in AGE_GROUPS if lo <= age <= hi), None) if age is not None else None
+    s = next((lab for lo, hi, lab in SLEEP_GROUPS if lo <= sleep <= hi), None) if sleep is not None else None
+    return "|".join(p for p in (f"stratum:{sex}", a, s) if p)
+
+
+def _add_population(g, source):
+    # Strata of sex x age group x sleep; each holds item endorsement rates and its n.
+    if not {"age", "sleep_hours"} <= set(source.columns):
+        return
+    src = source.dropna(subset=["sleep_hours"])
+    x = src[ITEMS].to_numpy()
+    ids = [stratum_id(f, a, round(s)) for f, a, s in zip(src["female"], src["age"], src["sleep_hours"])]
+    for sid in sorted(set(ids)):
+        m = np.array([i == sid for i in ids])
+        if m.sum() < sequential.MIN_N:
+            continue
+        g.add_node(sid, kind="stratum", label=sid.removeprefix("stratum:").replace("|", ", "), n=int(m.sum()),
+                   total_mean=float(x[m].sum(1).mean()), phq_ge10=float((x[m].sum(1) >= 10).mean()),
+                   layer="population")
+        for j, q in enumerate(ITEMS):
+            g.add_edge(sid, f"item:{q}", relation="endorses", weight=float((x[m, j] >= 1).mean()),
+                       source="nhanes_source", n=int(m.sum()), layer="population")
+
+
 def build_graph(source=None):
     if source is None:
-        source = load_nhanes(cycles=NHANES_EXTRA, with_sleep=False)
+        source = load_nhanes(cycles=NHANES_EXTRA, with_sleep=True)
     g = nx.MultiDiGraph(name="PHQ-9 knowledge graph", source=SOURCE)
     _add_qualitative(g)
     _add_quantitative(g, quantitative_stats(source))
+    _add_ontology(g)
+    _add_psychometric(g, source)
+    _add_population(g, source)
     return g
 
 

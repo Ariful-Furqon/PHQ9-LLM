@@ -7,7 +7,11 @@ from ..data import ITEMS
 from .prompts import SYSTEM, respondent_prompt
 
 DIGITS = ("0", "1", "2", "3")
-FORCED_ARMS = {"A1F": "persona, forced choice (base model)", "A6": "persona, forced choice (LoRA)"}
+FORCED_ARMS = {"A1F": "persona, forced choice (base model)",
+               "A4F": "persona + static KG context (as A4), forced choice",
+               "A6": "persona, forced choice (LoRA)",
+               "A7": "persona + KG facts retrieved item by item from earlier answers",
+               "A8": "persona, LLM probabilities fused with the KG prior (weight alpha)"}
 
 
 def answer_json(scores):
@@ -21,9 +25,18 @@ def _prefix(scores):
     return "{" + ", ".join(done + [f'"{ITEMS[len(scores)]}": '])
 
 
-def chat_text(tok, persona_text, assistant=""):
-    msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": respondent_prompt(persona_text)}]
+def chat_text(tok, persona_text, assistant="", context=None):
+    msgs = [{"role": "system", "content": SYSTEM},
+            {"role": "user", "content": respondent_prompt(persona_text, context)}]
     return tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True) + assistant
+
+
+def fuse(p_llm, p_kg, alpha):
+    # Product of experts on the four answers: p ~ p_llm^alpha * p_kg^(1-alpha).
+    # alpha = 1 is the LLM alone (A1F); alpha = 0 is the KG table alone (baseline B4).
+    logp = alpha * np.log(np.clip(p_llm, 1e-12, 1)) + (1 - alpha) * np.log(np.clip(p_kg, 1e-12, 1))
+    p = np.exp(logp - logp.max())
+    return p / p.sum()
 
 
 def digit_ids(tok):
@@ -62,15 +75,18 @@ def load(base, adapter=None, load_4bit=False):
     return model, tok
 
 
-def respond_batch(model, tok, persona_texts, rng, temperature=1.0):
+def respond_batch(model, tok, persona_texts, rng, temperature=1.0, context_fn=None, prior_fn=None, alpha=1.0):
     # Answers q1..q9 in order for a batch of personas; returns (scores, probs) per persona,
-    # probs[q] = P("0".."3") at that item given the earlier answers.
+    # probs[q] = P("0".."3") from the LLM at that item given the earlier answers.
+    # context_fn(i, answers) -> prompt context for persona i before its next item (A4F static, A7 dynamic).
+    # prior_fn(i, answers) -> KG P(0..3) for the next item, fused with weight alpha (A8).
     import torch
     ids = digit_ids(tok)
     scores = [[] for _ in persona_texts]
     probs = [{} for _ in persona_texts]
     for j, q in enumerate(ITEMS):
-        texts = [chat_text(tok, p, _prefix(s)) for p, s in zip(persona_texts, scores)]
+        texts = [chat_text(tok, p, _prefix(s), context_fn(i, s) if context_fn else None)
+                 for i, (p, s) in enumerate(zip(persona_texts, scores))]
         enc = tok(texts, return_tensors="pt", padding=True, add_special_tokens=False).to(model.device)
         with torch.no_grad():
             logits = model(**enc).logits[:, -1, :].float()
@@ -79,16 +95,18 @@ def respond_batch(model, tok, persona_texts, rng, temperature=1.0):
             p = np.exp(logp[i])
             p_t = np.exp(logp[i] / temperature)
             p_t /= p_t.sum()
+            if prior_fn is not None:
+                p_t = fuse(p_t, prior_fn(i, scores[i]), alpha)
             scores[i].append(int(rng.choice(4, p=p_t)))
             probs[i][q] = [float(v) for v in p]
     return scores, probs
 
 
-def cache_line(key, model_label, arm, population, persona, rep, scores, probs, seed):
+def cache_line(key, model_label, arm, population, persona, rep, scores, probs, seed, options=None):
     return {"key": key, "model": model_label, "arm": arm, "population": population,
             "persona_id": persona["persona_id"], "rep": rep, "persona": persona,
             "response": answer_json(scores), "item_probs": probs, "seed": seed,
-            "options": {"decoding": "forced choice over 0-3"}}
+            "options": {"decoding": "forced choice over 0-3", **(options or {})}}
 
 
 def dumps(line):
