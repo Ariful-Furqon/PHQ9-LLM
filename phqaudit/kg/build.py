@@ -198,7 +198,8 @@ def to_turtle(g):
     ns = Namespace("urn:phqkg:")
     rg = Graph()
     rg.bind("phq", ns)
-    node = lambda n: ns[n.replace(":", "/")]
+    from urllib.parse import quote
+    node = lambda n: ns[quote(n.replace(":", "/"), safe="/-.")]
     for n, attrs in g.nodes(data=True):
         rg.add((node(n), RDFS.label, Literal(attrs.get("label", n))))
         for k, v in attrs.items():

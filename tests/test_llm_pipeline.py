@@ -124,8 +124,71 @@ def test_shuffled_context_differs_but_same_shape(graph):
     assert all(k != v for k, v in m.items()) and sorted(m.values()) == ITEMS
 
 
+@pytest.fixture(scope="module")
+def full_graph():
+    # Same data with age and sleep, so the population layer is built.
+    x = one_factor_sample(2000, seed=3)
+    rng = np.random.default_rng(1)
+    df = pd.DataFrame(x, columns=ITEMS)
+    df["female"] = rng.integers(0, 2, len(df))
+    df["age"] = rng.integers(18, 26, len(df))
+    df["sleep_hours"] = rng.choice([5, 7.5, 9], len(df))
+    return build.build_graph(df)
+
+
+def test_graph_without_age_sleep_has_no_strata(graph):
+    assert not [n for n, d in graph.nodes(data=True) if d.get("kind") == "stratum"]
+    assert "grm_a" in graph.nodes["item:q1"]
+
+
+def test_graph_new_layers(full_graph, tmp_path):
+    rel = [e["relation"] for _, _, e in full_graph.edges(data=True)]
+    assert rel.count("endorses") > 0 and rel.count("conditionally_associated_with") > 0
+    strata = [n for n, d in full_graph.nodes(data=True) if d.get("kind") == "stratum"]
+    assert all(full_graph.nodes[n]["n"] >= 30 for n in strata)
+    assert build.stratum_id(1, 19, 5) == "stratum:female|18-21|under 7 hours"
+    h = build.save(full_graph, tmp_path)  # stratum ids with spaces must survive Turtle export
+    assert build.graph_hash(build.load(tmp_path)) == h
+
+
+def test_sequential_tables_and_lookup():
+    from phqaudit import sequential
+    x = one_factor_sample(3000, seed=4)
+    t = sequential.conditional_tables(x)
+    assert list(t[0]) == [0]  # item 1 has no preceding items
+    for j in range(9):
+        for p, n in t[j].values():
+            assert n >= sequential.MIN_N and sum(p) == pytest.approx(1)
+    # q9 endorsement rises with the preceding sum
+    lo, hi = sequential.lookup(t, 8, 0)[1][0], sequential.lookup(t, 8, 20)[1][0]
+    assert hi[0] < lo[0]
+    assert sequential.lookup({0: {}, 1: {2: ([1, 0, 0, 0], 50)}}, 1, 0)[0] == 2  # nearest-band fallback
+
+
+def test_fuse_endpoints():
+    from phqaudit.llm.forced import fuse
+    a, b = np.array([0.7, 0.2, 0.05, 0.05]), np.array([0.1, 0.2, 0.3, 0.4])
+    assert fuse(a, b, 1.0) == pytest.approx(a) and fuse(a, b, 0.0) == pytest.approx(b)
+    m = fuse(a, b, 0.5)
+    assert m.sum() == pytest.approx(1) and np.all(np.minimum(a, b) <= m + 0.2)
+    assert fuse(np.array([1, 0, 0, 0.]), b, 0.5)[0] == pytest.approx(1)  # a zero from either expert stays zero
+
+
+def test_kg_prior_and_sequential_facts(full_graph):
+    persona = {"female": 1, "age": 19, "sleep_hours": 5.2}
+    p0 = retrieve.kg_prior(full_graph, persona, [])
+    p9 = retrieve.kg_prior(full_graph, persona, [3] * 8)
+    assert p0.sum() == pytest.approx(1) and p9[0] < retrieve.kg_prior(full_graph, persona, [0] * 8)[0]
+    first = retrieve.sequential_facts(full_graph, persona, [])
+    assert "q1" in first and "among female, 18-21, under 7 hours" in first and "your answer" not in first
+    last = retrieve.sequential_facts(full_graph, persona, [1, 0, 2, 2, 0, 1, 0, 0])
+    assert "q9" in last and "your answer" in last
+    no_stratum = retrieve.sequential_facts(full_graph, {"female": 0}, [])
+    assert "among" not in no_stratum and "men" in no_stratum
+
+
 # ------------------------------------------------------------------ baselines
-@pytest.mark.parametrize("name", ["B0", "B1", "B2"])
+@pytest.mark.parametrize("name", ["B0", "B1", "B2", "B4"])
 def test_baselines_shape_and_range(name):
     x = one_factor_sample(1500, seed=2)
     gen = baselines.BASELINES[name][1](x)
