@@ -44,8 +44,11 @@ def test_parse_items_ok_partial_invalid():
 
 
 def test_parse_rows():
-    text = '{"rows": [' + ",".join(['{' + ", ".join(f'"{k}": 1' for k in ITEMS) + '}'] * 3) + ', {"q1": 9}]}'
+    row = '{' + ", ".join(f'"{k}": 1' for k in ITEMS) + '}'
+    text = '{"rows": [' + ",".join([row] * 3) + ', {"q1": 9}]}'
     assert len(parse.parse_rows(text)) == 3
+    truncated = '{"rows": [' + ",".join([row] * 2) + ', {"q1": 0, "q2'  # output cut off
+    assert len(parse.parse_rows(truncated)) == 2
 
 
 def test_item_distributions_reads_value_not_key():

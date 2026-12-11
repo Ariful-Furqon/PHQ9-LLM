@@ -23,7 +23,9 @@ def build_requests(model, arms, population, n, reps, graph, retriever, options):
                 rows = min(A0_BATCH, n - b * A0_BATCH)
                 reqs.append({"key": f"{model}|A0|{population}|batch{b:03d}|r{rep}", "model": model,
                              "prompt": prompts.batch_prompt(rows, prompts.POPULATION_DESC[population]),
-                             "seed": providers.stable_seed("A0", population, b, rep), "options": options,
+                             "seed": providers.stable_seed("A0", population, b, rep),
+                             # a whole batch needs ~45 tokens per row; the per-respondent cap would cut it
+                             "options": {**options, "num_predict": 80 * rows + 200},
                              "meta": {"arm": "A0", "population": population, "batch": b, "rows": rows, "rep": rep}})
         for _, p in people.iterrows():
             p = p.to_dict()

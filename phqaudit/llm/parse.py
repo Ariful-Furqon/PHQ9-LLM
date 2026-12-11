@@ -48,8 +48,26 @@ def parse_items(text):
     return {k: None for k in ITEMS}, "invalid"
 
 
+def _complete_row_objects(text):
+    # Innermost {...} blocks, so complete rows survive a truncated outer object.
+    out = []
+    for m in re.finditer(r"\{[^{}]*\}", text or ""):
+        try:
+            obj = json.loads(m.group(0))
+        except json.JSONDecodeError:
+            continue
+        if isinstance(obj, dict):
+            s = {k: _coerce(obj.get(k)) for k in ITEMS}
+            if all(v is not None for v in s.values()):
+                out.append(s)
+    return out
+
+
 def parse_rows(text):
-    # Arm A0: {"rows": [{q1..q9}, ...]} -> list of complete score dicts.
+    # Arm A0: {"rows": [{q1..q9}, ...]} -> list of complete score dicts (complete rows only
+    # if the output was cut off).
+    if not any(True for _ in _json_objects(text or "")):
+        return _complete_row_objects(text)
     for block in _json_objects(text or ""):
         try:
             obj = json.loads(block)
