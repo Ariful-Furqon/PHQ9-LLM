@@ -1,5 +1,6 @@
 import numpy as np
 import pandas as pd
+from scipy import optimize, special
 from sklearn.base import clone
 from sklearn.ensemble import HistGradientBoostingClassifier, RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
@@ -142,11 +143,11 @@ def calibration_stats(y, prob):
     p = np.clip(prob, 1e-6, 1 - 1e-6)
     logit = np.log(p / (1 - p))
     slope = LogisticRegression(C=1e6).fit(logit.reshape(-1, 1), y).coef_[0, 0]
-    a = 0.0
-    for _ in range(100):  # Newton steps for mean(sigmoid(a + logit)) = mean(y)
-        q = 1 / (1 + np.exp(-(a + logit)))
-        a -= (q.mean() - y.mean()) / max((q * (1 - q)).mean(), 1e-9)
-    recal = 1 / (1 + np.exp(-(a + logit)))
+    # intercept a solving mean(sigmoid(a + logit)) = mean(y); bracketed, so extreme
+    # miscalibration cannot make it diverge (the mean is monotone in a)
+    gap = lambda a: special.expit(a + logit).mean() - y.mean()
+    a = optimize.brentq(gap, -60, 60) if gap(-60) < 0 < gap(60) else np.nan
+    recal = special.expit(a + logit)
     return {"auc": roc_auc_score(y, prob), "brier": brier_score_loss(y, prob),
             "cal_intercept": a, "cal_slope": slope,
             "mean_predicted": prob.mean(), "observed": y.mean(),

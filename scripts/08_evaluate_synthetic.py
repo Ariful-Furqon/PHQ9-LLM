@@ -1,6 +1,5 @@
 # Compare LLM samples, baselines and Mendeley anchors with real data. Usage: 08_evaluate_synthetic.py --run pilot
 import argparse
-from collections import Counter
 
 import numpy as np
 import pandas as pd
@@ -9,7 +8,7 @@ from _common import RESULTS
 from phqaudit import baselines, distance
 from phqaudit.data import ITEMS, NHANES_EXTRA, load_external, load_mendeley, load_nhanes
 from phqaudit.fidelity import fidelity_report
-from phqaudit.llm import parse, providers
+from phqaudit.llm import samples
 
 FIDELITY_COLS = ["alpha", "mean_interitem_r", "poly_mean_r", "pa_factors", "endorsement_cv",
                  "sensitive_relative", "conditional_sensitive_ratio"]
@@ -17,32 +16,6 @@ FIDELITY_COLS = ["alpha", "mean_interitem_r", "poly_mean_r", "pa_factors", "endo
 
 def real_eval(population):
     return load_nhanes() if population == "NHANES" else load_external(population)
-
-
-def parse_cache(lines):
-    rows, status = [], Counter()
-    for line in lines:
-        meta = {"model": line["model"], "arm": line["arm"], "population": line["population"], "rep": line["rep"]}
-        if line.get("error"):
-            status[(meta["model"], meta["arm"], meta["population"], "error")] += 1
-            continue
-        if line["arm"] == "A0":
-            got = parse.parse_rows(line["response"])
-            status[(meta["model"], meta["arm"], meta["population"], "rows_returned")] += len(got)
-            status[(meta["model"], meta["arm"], meta["population"], "rows_requested")] += line["rows"]
-            rows += [{**meta, **s, "status": "ok"} for s in got]
-            continue
-        scores, st = parse.parse_items(line["response"])
-        status[(meta["model"], meta["arm"], meta["population"], st)] += 1
-        dist = parse.item_distributions(line.get("logprobs"))
-        q9 = dist.get("q9", {})
-        rows.append({**meta, **scores, "status": st, "persona_id": line["persona_id"],
-                     "attempt": line.get("attempt", 1),
-                     "female": line["persona"]["female"], "q9_digit_mass": q9.get("digit_mass"),
-                     "q9_p0": q9["p"][0] if q9 else None,
-                     "entropy_mean": np.mean([-(np.array(d["p"]) * np.log2(np.clip(d["p"], 1e-12, 1))).sum()
-                                              for d in dist.values()]) if dist else None})
-    return pd.DataFrame(rows), status
 
 
 def evaluate(name, x, real, kind, extra=None):
@@ -57,9 +30,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)
     args = ap.parse_args()
-    raw_dir = RESULTS / "llm_raw" / args.run
-    lines = [l for f in sorted(raw_dir.glob("*.jsonl")) for l in providers.read_cache(f)]
-    df, status = parse_cache(lines)
+    df, status = samples.load_run(RESULTS / "llm_raw" / args.run)
 
     rows = []
     source = load_nhanes(cycles=NHANES_EXTRA, with_sleep=False)[ITEMS].to_numpy()
@@ -74,16 +45,7 @@ if __name__ == "__main__":
         for v in (3, 4):
             m = load_mendeley(v)[ITEMS].to_numpy()
             rows.append(evaluate(f"Mendeley v{v} (synthetic anchor)", m, real, "anchor"))
-        for (model, arm, rep), g in df[df.population == pop].groupby(["model", "arm", "rep"]):
-            if arm == "A0":
-                first = final = g
-                n_req = status[(model, arm, pop, "rows_requested")]
-            else:
-                first = g[g.attempt == 1]
-                # final answer per persona: the first attempt if complete, else the retry
-                final = (g.assign(_bad=g.status != "ok").sort_values(["persona_id", "_bad", "attempt"])
-                         .drop_duplicates("persona_id"))
-                n_req = len(first)
+        for model, arm, _, rep, first, final, n_req in samples.groups(df[df.population == pop], status):
             ok = final[final.status == "ok"]
             extra = {"population": pop, "model": model, "arm": arm, "rep": rep,
                      "n_requested": n_req, "n_valid": len(ok),

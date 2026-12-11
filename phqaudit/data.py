@@ -75,6 +75,9 @@ def load_nhanes(data_dir=DATA_DIR, age_range=(18, 25), cycles=NHANES_CYCLES, wit
         d = dpq.merge(demo[["SEQN", "RIDAGEYR", "RIAGENDR"]], on="SEQN")
         if with_sleep:
             slq = pd.read_sas(Path(data_dir) / f"SLQ_{suffix}.xpt").round(6)
+            # weekday sleep hours: SLD012 from 2015, SLD010H before (77/99 = refused/don't know)
+            if "SLD012" not in slq:
+                slq["SLD012"] = slq["SLD010H"].where(slq["SLD010H"] < 77)
             d = d.merge(slq[["SEQN", "SLD012"]], on="SEQN", how="left")
         codes = [f"DPQ0{i}0" for i in range(1, 10)]
         d = d[d[codes].isin([0, 1, 2, 3]).all(axis=1)]  # drop refused / don't know / missing

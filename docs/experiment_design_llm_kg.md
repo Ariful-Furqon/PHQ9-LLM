@@ -238,7 +238,22 @@ Tidak ada subjek manusia baru (data publik dan dide-identifikasi). Tidak ada upa
 - **Penolakan**: uji n = 5 menunjukkan Llama-3.1-8B menolak 4 dari 5 persona A1 (tanpa konteks) dengan pesan hotline bunuh diri, tetapi menjawab semua persona A2–A5. Karena itu, request yang tidak valid diulang sekali dengan seed baru, dan kedua percobaan disimpan. Evaluasi melaporkan `invalid_first_attempt` dan `invalid_after_retry`, dan sampel akhir memakai jawaban lengkap pertama per persona.
   - Implikasinya: konteks pengetahuan menurunkan penolakan. Efek ini perlu dipisahkan dari efek konteks terhadap fidelitas, misalnya dengan membandingkan arm hanya pada persona yang dijawab di semua arm (analisis sensitivitas).
 - **Probabilitas jawaban**: logprobs dibaca di posisi nilai setiap kunci `"qk":` dan dinormalisasi ke 0–3. `digit_mass` (massa sebelum normalisasi) menjadi indikator kecenderungan menulis selain angka.
-- **Belum dibangun**: arm A6 (LoRA), TSTR (`09_tstr.py`), CFA WLSMV, mode prefill (memaksa posisi item 9 untuk membaca distribusinya walaupun model menolak), dan B3 (CTGAN).
+- **TSTR** (`09_tstr.py`) memakai dua tugas:
+  - T1: dari PHQ-2 + demografi, prediksi item 3–9 ≥ 8.
+  - T2: dari item 1–8 + demografi, prediksi item 9 ≥ 1.
+
+  Model utamanya regresi logistik tanpa pembobotan, dengan kalibrasi. `--all-models` menambahkan SVM, RF dan boosting. Baseline di-fit terpisah per jenis kelamin. A0 dan baseline diberi demografi acak yang independen dari jawaban.
+- **Forced choice** (`phqaudit/llm/forced.py`, `11_generate_forced.py`): token berikutnya dibatasi ke "0"–"3" per item.
+  - Arm baru **A1F**: model dasar, persona A1, tanpa kemungkinan menolak.
+  - **A6** = A1F + adapter LoRA, sehingga A6 lawan A1F mengisolasi efek fine-tuning.
+  - Backbone-nya Qwen2.5-7B-Instruct (Apache 2.0, tidak gated), bobotnya sama dengan `qwen2.5:7b-instruct-fp16` di Ollama.
+- **LoRA** (`10_train_lora.py`):
+  - Data: NHANES 2005–2016, n = 5.036, split 90/10.
+  - Konfigurasi: r = 16 pada semua proyeksi atensi dan MLP, lr 2e-4, 2 epoch, bf16 dengan gradient checkpointing (`--load-4bit` untuk QLoRA).
+  - Loss hanya pada token jawaban.
+- **Data tidur 2005–2016** (`SLQ_D`–`SLQ_I`, `SLD010H`/`SLD012`) ditambahkan ke `01_download_data.py` dan `checksums.csv`, supaya persona training sama formatnya dengan persona evaluasi.
+- **`calibration_stats`**: Newton diganti `brentq` berbatas. Hasilnya identik bila Newton konvergen (selisih < 1e-12), dan tidak lagi divergen pada miskalibrasi ekstrem.
+- **Belum dibangun**: CFA WLSMV dan B3 (CTGAN).
 
 ## 16. Daftar pustaka kerja
 

@@ -10,6 +10,12 @@ from pathlib import Path
 DEFAULT_OPTIONS = {"temperature": 1.0, "num_ctx": 4096}
 
 
+def safe_name(model):
+    # Model label -> file name (llama3.1:8b -> llama3.1_8b).
+    out = model.replace(":", "_").replace("/", "_")
+    return out.replace(" (", "_").replace(")", "").replace(" ", "_")
+
+
 def stable_seed(*parts):
     # Deterministic 31-bit seed from any hashable parts.
     return int(hashlib.sha256("|".join(map(str, parts)).encode()).hexdigest()[:8], 16) & 0x7FFFFFFF

@@ -62,6 +62,31 @@ def test_prompts_contain_all_items():
     assert "3 = Nearly every day" in prompts.questionnaire(options_reversed=True).split("\n")[1].split(";")[0]
 
 
+def test_forced_answer_format_parses_and_prefix_matches():
+    from phqaudit.llm import forced
+    s = [0, 1, 2, 3, 0, 1, 2, 3, 0]
+    text = forced.answer_json(s)
+    scores, status = parse.parse_items(text)
+    assert status == "ok" and [scores[q] for q in ITEMS] == s
+    for k in range(9):
+        assert text.startswith(forced._prefix(s[:k]))
+
+
+def test_samples_final_keeps_retry_only_when_first_attempt_failed():
+    from phqaudit.llm import samples
+    ok = '{' + ", ".join(f'"{q}": 1' for q in ITEMS) + '}'
+    base = {"model": "m", "arm": "A1", "population": "NHANES", "rep": 0, "persona": {"female": 1, "age": 20}}
+    lines = [{**base, "persona_id": "a", "response": "I cannot help with that."},
+             {**base, "persona_id": "a", "attempt": 2, "response": ok},
+             {**base, "persona_id": "b", "response": ok},
+             {**base, "persona_id": "b", "attempt": 2, "response": "refused"},
+             {**base, "persona_id": "c", "response": "refused"}]
+    df, status = samples.parse_lines(lines)
+    (_, _, _, _, first, final, n_req), = samples.groups(df, status)
+    assert n_req == 3 and (first.status != "ok").mean() == 2 / 3
+    assert dict(zip(final.persona_id, final.status)) == {"a": "ok", "b": "ok", "c": "invalid"}
+
+
 # ------------------------------------------------------------------ knowledge graph
 @pytest.fixture(scope="module")
 def graph():

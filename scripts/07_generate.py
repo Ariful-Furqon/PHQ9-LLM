@@ -14,10 +14,6 @@ A0_BATCH = 25  # rows requested per call in the naive batch arm
 PROMPT_VERSION = "v1"
 
 
-def safe(model):
-    return model.replace(":", "_").replace("/", "_")
-
-
 def build_requests(model, arms, population, n, reps, graph, retriever, options):
     people = P.sample_personas(population, n, seed=0)  # the same personas for every arm and rep
     reqs = []
@@ -100,7 +96,7 @@ if __name__ == "__main__":
     (out_dir / f"manifest_{datetime.now():%Y%m%d_%H%M%S}.json").write_text(json.dumps(manifest, indent=1))
 
     for model in args.models:
-        cache = out_dir / f"{safe(model)}.jsonl"
+        cache = out_dir / f"{providers.safe_name(model)}.jsonl"
         for pop in args.populations:
             reqs = build_requests(model, args.arms, pop, args.n, args.reps, graph, retriever, options)
             print(f"{model} / {pop}: {len(reqs)} requests", flush=True)
