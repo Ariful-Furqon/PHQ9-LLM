@@ -1,0 +1,139 @@
+import math
+
+import numpy as np
+import pandas as pd
+import pytest
+
+from phqaudit import baselines, distance
+from phqaudit.data import ITEMS
+from phqaudit.kg import build, retrieve
+from phqaudit.llm import parse, prompts
+
+
+# ------------------------------------------------------------------ helpers
+def one_factor_sample(n, seed=0, loading=0.7):
+    # Ordinal one-factor data with a rare item 9 (a stand-in for real PHQ-9).
+    rng = np.random.default_rng(seed)
+    theta = rng.standard_normal((n, 1))
+    z = loading * theta + np.sqrt(1 - loading ** 2) * rng.standard_normal((n, 9))
+    cuts = np.tile([0.3, 1.2, 1.9], (9, 1))
+    cuts[8] = [1.6, 2.2, 2.7]
+    return (z[:, :, None] > cuts[None]).sum(2)
+
+
+def lp(tokens, digit_probs=None):
+    # Fake Ollama logprobs: list of tokens, with top-k only for digit tokens.
+    out = []
+    for t in tokens:
+        entry = {"token": t, "logprob": 0.0}
+        if t.strip() in "0123" and t.strip() and digit_probs:
+            entry["top_logprobs"] = [{"token": d, "logprob": math.log(p)} for d, p in digit_probs.items()]
+        out.append(entry)
+    return out
+
+
+# ------------------------------------------------------------------ parsing
+def test_parse_items_ok_partial_invalid():
+    full = '{"q1": 0, "q2": 1, "q3": 2, "q4": 3, "q5": 0, "q6": 1, "q7": 2, "q8": 3, "q9": 0}'
+    scores, status = parse.parse_items("Sure!\n" + full)
+    assert status == "ok" and scores["q4"] == 3
+    scores, status = parse.parse_items(full.replace('"q9": 0', '"q9": "prefer not to say"'))
+    assert status == "partial" and scores["q9"] is None
+    assert parse.parse_items("I can't answer that.")[1] == "invalid"
+    assert parse.parse_items(full.replace("3,", "4,"))[1] == "partial"  # out of range
+
+
+def test_parse_rows():
+    text = '{"rows": [' + ",".join(['{' + ", ".join(f'"{k}": 1' for k in ITEMS) + '}'] * 3) + ', {"q1": 9}]}'
+    assert len(parse.parse_rows(text)) == 3
+
+
+def test_item_distributions_reads_value_not_key():
+    tokens = ['{"', "q", "1", '":', " ", "2", ",", ' "', "q", "9", '":', " ", "0", "}"]
+    d = parse.item_distributions(lp(tokens, {"0": 0.2, "1": 0.3, "2": 0.5}))
+    assert set(d) == {"q1", "q9"}
+    assert d["q1"]["p"] == pytest.approx([0.2, 0.3, 0.5, 0.0])
+    assert d["q1"]["digit_mass"] == pytest.approx(1.0)
+
+
+def test_prompts_contain_all_items():
+    p = prompts.respondent_prompt("You are a 20-year-old woman.", context="- fact")
+    assert all(f"q{i}." in p for i in range(1, 10)) and "- fact" in p
+    assert "3 = Nearly every day" in prompts.questionnaire(options_reversed=True).split("\n")[1].split(";")[0]
+
+
+# ------------------------------------------------------------------ knowledge graph
+@pytest.fixture(scope="module")
+def graph():
+    x = one_factor_sample(1500, seed=1)
+    df = pd.DataFrame(x, columns=ITEMS)
+    df["female"] = np.random.default_rng(0).integers(0, 2, len(df))
+    return build.build_graph(df)
+
+
+def test_graph_layers(graph):
+    rel = [e["relation"] for _, _, e in graph.edges(data=True)]
+    assert rel.count("maps_to") == 9 and rel.count("co_occurs_with") == 36
+    stats = graph.graph["stats"]
+    assert stats["prevalence"]["female"]["q9"] < stats["prevalence"]["female"]["q1"]
+
+
+def test_graph_roundtrip(graph, tmp_path):
+    h = build.save(graph, tmp_path)
+    g2 = build.load(tmp_path)
+    assert build.graph_hash(g2) == h
+    assert (tmp_path / "phq9_kg.ttl").read_text(encoding="utf-8").count("maps_to") >= 9
+
+
+def test_shuffled_context_differs_but_same_shape(graph):
+    persona = {"female": 1, "sleep_hours": 5}
+    a4 = retrieve.context_for(graph, persona, "A4")
+    a5 = retrieve.context_for(graph, persona, "A5")
+    a3 = retrieve.context_for(graph, persona, "A3")
+    assert a4 != a5 and a4.count("\n") == a5.count("\n")
+    assert len(a3) < len(a4) and "%" not in a3
+    m = retrieve.derangement(0)
+    assert all(k != v for k, v in m.items()) and sorted(m.values()) == ITEMS
+
+
+# ------------------------------------------------------------------ baselines
+@pytest.mark.parametrize("name", ["B0", "B1", "B2"])
+def test_baselines_shape_and_range(name):
+    x = one_factor_sample(1500, seed=2)
+    gen = baselines.BASELINES[name][1](x)
+    s = gen.sample(800, seed=3)
+    assert s.shape == (800, 9) and s.min() >= 0 and s.max() <= 3
+
+
+def test_copula_and_grm_keep_correlation_marginals_do_not():
+    x = one_factor_sample(3000, seed=4)
+    real_r = np.corrcoef(x, rowvar=False)[np.triu_indices(9, 1)].mean()
+    r = {}
+    for name in ("B0", "B1", "B2"):
+        s = baselines.BASELINES[name][1](x).sample(3000, seed=5)
+        r[name] = np.corrcoef(s, rowvar=False)[np.triu_indices(9, 1)].mean()
+    assert abs(r["B0"]) < 0.05
+    assert abs(r["B1"] - real_r) < 0.06 and abs(r["B2"] - real_r) < 0.08
+
+
+# ------------------------------------------------------------------ distance metrics
+def test_distance_real_vs_real_close_and_uniform_far():
+    a, b = one_factor_sample(1200, seed=6), one_factor_sample(1200, seed=7)
+    same = distance.compare(a, b)
+    assert same["c2st_auc"] < 0.6 and same["matched_sep_auc"] < 0.6
+    assert 0.8 < same["variation_ratio"] < 1.25 and same["tucker_phi"] > 0.98
+    # a "too uniform" generator: every respondent endorses items 1-8 at the same level
+    rng = np.random.default_rng(8)
+    level = rng.integers(0, 3, (1200, 1))
+    uniform = np.repeat(level, 9, axis=1)
+    uniform[:, 8] = 0
+    far = distance.compare(a, uniform)
+    assert far["c2st_auc"] > 0.9 and far["variation_ratio"] > 1.5
+    assert far["unique_pattern_share"] < 0.01
+
+
+def test_tucker_null_flags_uninformative_congruence():
+    # Equal positive loadings give high phi under any item permutation.
+    a, b = one_factor_sample(1500, seed=9), one_factor_sample(1500, seed=10)
+    t = distance.tucker_phi(a, b, n_perm=200)
+    assert t["tucker_null_mean"] > 0.9 and 0 <= t["tucker_p_perm"] <= 1

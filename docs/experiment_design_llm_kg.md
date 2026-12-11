@@ -222,7 +222,25 @@ Tidak ada subjek manusia baru (data publik dan dide-identifikasi). Tidak ada upa
 - **Cadangan (subscription):** *Journal of Biomedical Informatics* atau *Artificial Intelligence in Medicine* (Elsevier), bila framing digeser ke informatika kesehatan.
 - **Diamond OA:** *Meta-Psychology* atau *DMLR*.
 
-## 15. Daftar pustaka kerja
+## 15. Catatan implementasi (pilot, 2026-12-11)
+
+**Kode**
+- `phqaudit/llm/`: `personas.py`, `prompts.py`, `parse.py`, `providers.py`.
+- `phqaudit/kg/`: `build.py`, `retrieve.py`, `rag.py`.
+- `phqaudit/baselines.py` (B0–B2) dan `phqaudit/distance.py`.
+- Skrip `06_build_kg.py`, `07_generate.py`, `08_evaluate_synthetic.py`, dengan test di `tests/test_llm_pipeline.py`.
+
+**Keputusan teknis**
+- **Persona** diambil ulang (resampling) dari baris demografi nyata populasi target: usia, jenis kelamin, durasi tidur (NHANES), dan tahun studi (Meksiko, Bangladesh). Jawaban item tidak pernah dipakai. Persona NHANES tidak disebut "mahasiswa", karena NHANES tidak mencatat status itu.
+- **A2 (RAG teks)**: teks DSM-5 berhak cipta, jadi korpusnya adalah parafrase prosa dari pengetahuan kualitatif yang sama dengan A3, ditambah 4 paragraf pengecoh. Retrieval memakai `bge-m3` dengan top-4. Dengan begitu A2 dan A3 hanya berbeda format (prosa lawan triple). Korpus dari dokumen publik (misalnya halaman NIMH yang berdomain publik) bisa ditambahkan nanti sebagai variasi.
+- **A5 (KG acak)**: identitas item dipermutasi dengan derangement tetap untuk seluruh run, dan urutan pita severity diacak. Panjang dan format prompt sama dengan A4.
+- **Kode ontologi** (DOID, SNOMED CT) belum dimasukkan ke KG sampai setiap ID diverifikasi.
+- **Penolakan**: uji n = 5 menunjukkan Llama-3.1-8B menolak 4 dari 5 persona A1 (tanpa konteks) dengan pesan hotline bunuh diri, tetapi menjawab semua persona A2–A5. Karena itu, request yang tidak valid diulang sekali dengan seed baru, dan kedua percobaan disimpan. Evaluasi melaporkan `invalid_first_attempt` dan `invalid_after_retry`, dan sampel akhir memakai jawaban lengkap pertama per persona.
+  - Implikasinya: konteks pengetahuan menurunkan penolakan. Efek ini perlu dipisahkan dari efek konteks terhadap fidelitas, misalnya dengan membandingkan arm hanya pada persona yang dijawab di semua arm (analisis sensitivitas).
+- **Probabilitas jawaban**: logprobs dibaca di posisi nilai setiap kunci `"qk":` dan dinormalisasi ke 0–3. `digit_mass` (massa sebelum normalisasi) menjadi indikator kecenderungan menulis selain angka.
+- **Belum dibangun**: arm A6 (LoRA), TSTR (`09_tstr.py`), CFA WLSMV, mode prefill (memaksa posisi item 9 untuk membaca distribusinya walaupun model menolak), dan B3 (CTGAN).
+
+## 16. Daftar pustaka kerja
 
 Semua yang ditandai "preprint" belum ditinjau sejawat. Venue dan angka perlu diverifikasi ke teks lengkap sebelum dikutip.
 
