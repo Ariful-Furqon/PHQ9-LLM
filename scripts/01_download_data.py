@@ -28,6 +28,9 @@ SOURCES = {
     "ibge_pns2019.zip": "https://ftp.ibge.gov.br/PNS/2019/Microdados/Dados/PNS_2019_20220525.zip",
 }
 
+# Dryad needs a (free) login, so this file is fetched by hand and only checked here.
+MANUAL = {"dryad_kenya.csv": "Repository_dataset_limited.csv from https://doi.org/10.5061/dryad.6q573n6b9"}
+
 
 def main():
     data = ROOT / "data"
@@ -44,6 +47,12 @@ def main():
             with urllib.request.urlopen(req, timeout=300) as r:
                 path.write_bytes(r.read())
         if hashlib.sha256(path.read_bytes()).hexdigest() != expected.get(name):
+            mismatched.append(name)
+
+    for name, source in MANUAL.items():
+        if not (data / name).exists():
+            print(f"optional file missing: save {source} as data/{name}")
+        elif hashlib.sha256((data / name).read_bytes()).hexdigest() != expected.get(name):
             mismatched.append(name)
 
     if mismatched:

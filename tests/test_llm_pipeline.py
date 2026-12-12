@@ -286,3 +286,9 @@ def test_country_swap_changes_only_the_country():
         country = __import__("phqaudit.llm.personas", fromlist=["x"])._COUNTRY[c]
         assert t.swap_text(person, c) == us.replace("the United States", country)
     assert t.swap_text(person, "sleep5").startswith(us) and "5 hours" in t.swap_text(person, "sleep5")
+
+
+def test_kenya_items_are_reordered_to_phq9():
+    from phqaudit.data import KENYA_ITEMS
+    assert KENYA_ITEMS[:5] == ("phq_2", "phq_1", "phq_3", "phq_5", "phq_4")  # interest, mood, sleep, tired, appetite
+    assert KENYA_ITEMS[5:] == ("phq_6", "phq_7", "phq_8", "phq_9")

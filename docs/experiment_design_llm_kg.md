@@ -179,7 +179,7 @@ Hasil pilot sampel kecil Bangladesh (Bagian 15) sudah mendukung H6: copula C2ST 
 | Lithuania | PLOS ONE 2022, 0263027, S1 Dataset | 1.285 (18–30) dari 1.358 | Mahasiswa, 2020–2021 | 9,9 | 30% | ya / ya (18–57) | CC BY 4.0 (PLOS) | dipakai |
 | Bangladesh (1) | Syeed et al.; figshare 25771164 | 2.028 | Mahasiswa 15 universitas, kerangka waktu "dalam satu semester" | 14,4 | 62% | ya / kelompok usia | CC BY 4.0 | dipakai |
 | Bangladesh (2) | PLOS ONE 2022, 0269634, S1 Dataset | 677 | Mahasiswa, 2020–2021 (COVID) | 10,7 | 37% | ya / ya (18–29) | CC BY 4.0 (PLOS) | dipakai |
-| Kenya | Dryad 10.5061/dryad.6q573n6b9 | 300 | Perempuan muda 18–24 (studi PrEP) | belum | belum | semua perempuan / hanya "di bawah 21" | CC0 (kebijakan Dryad); unduh perlu login | perlu diunduh manual |
+| Kenya | Dryad 10.5061/dryad.6q573n6b9 | 300 | Perempuan muda 18–24 di Kenya barat, studi HIV/PrEP, 2023–2024 | 5,0 | 16% | semua perempuan / 18–20 atau 21–24 | CC0; unduh perlu login | sampel tambahan saja; **versi remaja, item 1↔2 dan 4↔5 tertukar dari PHQ-9** |
 
 **Tidak dipakai:**
 - Jepang (Ito et al. 2015): hanya skor total.

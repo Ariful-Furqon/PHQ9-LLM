@@ -26,10 +26,14 @@ NHANES_VAL = {"2015-2016": "I"}
 EXTERNAL_FILES = {"Mexico": "figshare_mexico.csv", "Bangladesh": "figshare_bangladesh_depression.csv"}
 # further real samples, used only by the cross-national LLM study (not by the audit controls)
 SAMPLE_FILES = {"Brazil": "ibge_pns2019.zip", "UK": "figshare_uk.xlsx",
-                "Lithuania": "plos_lithuania.sav", "Bangladesh2": "plos_bangladesh2.dta"}
+                "Lithuania": "plos_lithuania.sav", "Bangladesh2": "plos_bangladesh2.dta",
+                "Kenya": "dryad_kenya.csv"}
 SAMPLES = ("NHANES", "Brazil", "Mexico", "UK", "Lithuania", "Bangladesh", "Bangladesh2")
+EXTRA_SAMPLES = ("Kenya",)  # supplementary only: women 18-24 recruited in an HIV-prevention (PrEP) study
 # PNS 2019 asks the PHQ-9 in another order: these are items 1..9 (checked against the IBGE dictionary)
 PNS_ITEMS = ("N012", "N016", "N010", "N011", "N014", "N017", "N013", "N015", "N018")
+# the Kenyan file follows the adolescent version, with items 1/2 and 4/5 swapped (see its README)
+KENYA_ITEMS = ("phq_2", "phq_1", "phq_3", "phq_5", "phq_4", "phq_6", "phq_7", "phq_8", "phq_9")
 
 
 def _read(path):
@@ -142,6 +146,10 @@ def load_sample(name, data_dir=DATA_DIR):
     if name in EXTERNAL_FILES:
         return load_external(name, data_dir)
     path = Path(data_dir) / SAMPLE_FILES[name]
+    if name == "Kenya":  # all women; age is only known as under 21 or not
+        raw = pd.read_csv(path)
+        out = raw[list(KENYA_ITEMS)].astype(int).set_axis(ITEMS, axis=1)
+        return out.assign(female=1, age_band=raw["under21"].map({True: "18-20", False: "21-24"}))
     if name == "Brazil":
         raw = _read_pns(path)
         items, female, age, hi = raw[list(PNS_ITEMS)] - 1, raw["C006"].map({1: 0, 2: 1}), raw["C008"], 25

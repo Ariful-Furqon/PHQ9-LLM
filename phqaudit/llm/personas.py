@@ -22,7 +22,7 @@ def demographics(population, data_dir=DATA_DIR):
                              "sleep_hours": d["sleep_hours"].round(), "year_of_study": None})
     if population in SAMPLE_FILES:
         d = load_sample(population, data_dir)
-        return pd.DataFrame({"age": d["age"], "age_band": None, "female": d["female"],
+        return pd.DataFrame({"age": d.get("age"), "age_band": d.get("age_band"), "female": d["female"],
                              "sleep_hours": None, "year_of_study": None})
     raw = pd.read_csv(Path(data_dir) / EXTERNAL_FILES[population], encoding="utf-8-sig")
     if population == "Mexico":
@@ -56,8 +56,8 @@ def _article(age):
 
 _COUNTRY = {"NHANES": "the United States", "NHANES-val": "the United States", "Brazil": "Brazil", "Mexico": "Mexico",
             "UK": "the United Kingdom", "Lithuania": "Lithuania", "Bangladesh": "Bangladesh",
-            "Bangladesh2": "Bangladesh"}
-_GENERAL = ("NHANES", "NHANES-val", "Brazil")  # general-population samples; the others are students
+            "Bangladesh2": "Bangladesh", "Kenya": "Kenya"}
+_GENERAL = ("NHANES", "NHANES-val", "Brazil", "Kenya")  # general-population samples; the others are students
 
 
 def core_text(p):
