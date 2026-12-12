@@ -275,3 +275,14 @@ def test_flattening_slope_detects_lost_differences():
     half = across(real, 8 + 0.5 * (real - 8))
     assert half["slope"] == pytest.approx(0.5) and half["spearman"] == pytest.approx(1)
     assert across(real, np.full(4, 8.0))["slope"] == 0
+
+
+def test_country_swap_changes_only_the_country():
+    from importlib import import_module
+    t = import_module("15_decisive_tests")
+    person = {"age": 20, "female": 1}
+    us = t.swap_text(person, "NHANES")
+    for c in t.COUNTRIES:
+        country = __import__("phqaudit.llm.personas", fromlist=["x"])._COUNTRY[c]
+        assert t.swap_text(person, c) == us.replace("the United States", country)
+    assert t.swap_text(person, "sleep5").startswith(us) and "5 hours" in t.swap_text(person, "sleep5")

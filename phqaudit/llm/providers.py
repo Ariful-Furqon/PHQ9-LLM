@@ -44,14 +44,15 @@ def _done_keys(path):
     return done
 
 
-def call(model, prompt, system=None, seed=0, options=None, logprobs=True, top_logprobs=5, retries=3):
+def call(model, prompt, system=None, seed=0, options=None, logprobs=True, top_logprobs=5, retries=3,
+         format=None, think=None):
     import ollama
     opts = {**DEFAULT_OPTIONS, **(options or {}), "seed": int(seed)}
     for attempt in range(retries):
         try:
             t0 = time.time()
             r = ollama.generate(model=model, prompt=prompt, system=system, options=opts,
-                                logprobs=logprobs, top_logprobs=top_logprobs if logprobs else None)
+                                logprobs=logprobs, top_logprobs=top_logprobs if logprobs else None, format=format, think=think)
             r = r.model_dump() if hasattr(r, "model_dump") else dict(r)
             return {"response": r.get("response", ""), "thinking": r.get("thinking"),
                     "logprobs": r.get("logprobs"), "eval_count": r.get("eval_count"),
@@ -73,7 +74,8 @@ def run_requests(requests, cache_path, workers=4, keep_logprobs=True, progress_e
 
     def work(req):
         out = call(req["model"], req["prompt"], system=req.get("system"),
-                   seed=req.get("seed", 0), options=req.get("options"))
+                   seed=req.get("seed", 0), options=req.get("options"),
+                   logprobs=keep_logprobs, format=req.get("format"), think=req.get("think"))
         if not keep_logprobs:
             out.pop("logprobs", None)
         return {"key": req["key"], "model": req["model"], **(req.get("meta") or {}),
