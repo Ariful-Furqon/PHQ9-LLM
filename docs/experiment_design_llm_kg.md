@@ -1,38 +1,85 @@
-# Desain Eksperimen: Apakah LLM Tahu Seberapa Depresi Suatu Populasi? Flattening Lintas Negara pada Responden PHQ-9 Simulasi LLM
+# Desain Eksperimen: Bisakah Responden Simulasi LLM Menggantikan Sampel Lokal Kecil? Uji PHQ-9 Tingkat Item pada Tujuh Sampel Nyata
 
-Status: draf 4 (2026-12-12). Perubahan dari draf 3:
-- Framing utama pindah dari "KG sebagai metode" ke **flattening lintas negara**: apakah responden PHQ-9 simulasi LLM mempertahankan perbedaan nyata antar-populasi.
-- KG, A8, LoRA, dan sampel target kecil menjadi eksperimen **perbaikan**. Bagian 6–9 dan 15 tetap berlaku sebagai detail arm dan implementasi.
-- Data diperluas menjadi 6 negara dan 8 sampel nyata dengan data per item (Bagian 5).
+Status: draf 5 (2026-12-12). Perubahan dari draf 4:
+- Pusat paper pindah dari "LLM meratakan perbedaan negara" ke **pertanyaan praktis**: untuk data PHQ-9 per item di populasi baru, apakah LLM bisa menggantikan sampel nyata kecil?
+- Flattening lintas populasi menjadi bagian diagnosis, bukan klaim utama, karena sudah dilaporkan untuk survei umum (Wang 2026).
+- Item 9 menjadi hasil utama tersendiri.
+- KG, A8, dan LoRA menjadi cara perbaikan yang diuji, bukan kontribusi.
+- Klaim dan posisi terhadap studi lain disusun ulang (Bagian 1 dan 2.9).
 
-Alasan perubahan: pilot menunjukkan bahwa KG + LLM tidak mengungguli copula yang di-fit dari sampel target kecil, sehingga klaim metode KG lemah. Sebaliknya, pola flattening lintas negara terlihat jelas, dan belum ada studi yang mengujinya untuk kesehatan mental.
-
-Draf 3 ada di riwayat git (commit 61afabb).
+Draf 4 dan draf 3 ada di riwayat git.
 Keputusan yang tetap berlaku: hanya LLM open-weight; audit naskah lama dilebur menjadi studi motivasi singkat.
 
-## 1. Judul kerja dan ide utama
+## 1. Klaim paper
 
-**Judul kerja:** *Do language models know how depressed a population is? Cross-national flattening in LLM-simulated PHQ-9 respondents, and what knowledge injection can and cannot fix*
+**Judul kerja:** *Can LLM-simulated respondents replace a small local sample? An item-level test with the PHQ-9 across seven real samples*
 
-**Masalah.** Data PHQ-9 sintetis dari LLM makin sering dipakai, termasuk oleh peneliti di negara berpendapatan rendah dan menengah yang tidak punya survei besar (misalnya Villarreal-Zegarra 2026 di Peru). Dataset "sintetis" PHQ-9 di Mendeley bahkan sudah dipakai sebagai data mahasiswa sungguhan oleh setidaknya satu artikel jurnal Indonesia (referensinya perlu dicatat untuk Studi 1). Kalau LLM tidak tahu bahwa populasi berbeda dalam tingkat dan pola gejala depresi, data seperti itu akan menghapus perbedaan yang justru ingin diteliti.
+**Klaim pusat (didukung pilot di tujuh sampel untuk LLM dengan persona demografis; varian LLM yang lebih kuat belum diuji di semua sampel):**
 
-**Bukti pilot** (Qwen2.5-7B, forced choice, n = 100 per populasi):
+> *For item-level PHQ-9 data in a new population, even ten local respondents are worth more than an LLM prompted with demographics: simulated respondents compress differences between populations and erase suicidal ideation, and knowledge borrowed from another population does not repair this.*
 
-| Populasi | Rerata total nyata | Rerata total LLM (A1F) | Item 9 ≥ 1 nyata |
-|---|---|---|---|
-| NHANES (AS, 18–25) | 4,7 | 5,7 | 9% |
-| Meksiko (mahasiswa kedokteran) | 7,2 | 9,5 | 9% |
-| Bangladesh (mahasiswa) | 14,4 | 8,8 | 62% |
+**Masalah.** Data PHQ-9 sintetis dari LLM mulai dipakai, termasuk untuk populasi tanpa survei besar (misalnya Villarreal-Zegarra 2026 di Peru). Peneliti di posisi itu punya dua pilihan: mensimulasikan responden, atau mengumpulkan sampel kecil. Belum ada bukti tingkat item untuk memilih di antara keduanya.
 
-Perbedaan nyata sekitar 3 kali lipat menyusut menjadi sekitar 1,7 kali, dan urutan Meksiko–Bangladesh terbalik.
+### 1.1 Susunan klaim
 
-**Ide.** Paper ini terdiri dari dua bagian:
-1. **Diagnosis:** pada 6 negara dan 8 sampel nyata dengan data per item, apakah responden simulasi LLM mempertahankan perbedaan antar-populasi pada tingkat keparahan, urutan, profil item, dan item 9?
-2. **Perbaikan:** apa yang bisa mengembalikan perbedaan itu?
-   - pengetahuan di prompt (A4F, A7, A7b),
-   - pengetahuan di tahap decoding (A8 dengan KG),
-   - fine-tuning pada satu negara (A6),
-   - sampel kecil dari populasi target (copula, B4, A8 dengan KG target).
+| | Klaim | Studi | Bukti saat ini | Yang menggugurkannya |
+|---|---|---|---|---|
+| **K1 (utama)** | Untuk pola jawaban gabungan PHQ-9, LLM dengan persona demografis bernilai **kurang dari 10 responden lokal**. Korelasi item bisa dipinjam dari populasi lain; tingkat keparahan dan item 9 harus diukur secara lokal. | 3 | **Kuat untuk LLM persona saja** (7 sampel, 3 model, 20 pengambilan; Bagian 1.4). **Belum diuji** untuk LLM yang diberi data lokal, kecuali A8 di Bangladesh. | LLM yang diberi data lokal yang sama (contoh di prompt, A8, LoRA) menyamai copula lokal. |
+| **K2 (utama)** | Bila persona hanya berisi demografi, ide bunuh diri (item 9) hilang dari populasi simulasi. | 2 | **Cukup kuat untuk pilot.** 0% di semua 7 sampel pada ketiga model (2.100 responden simulasi). | Item 9 muncul dengan gaya persona, suhu, atau mode jawaban lain yang wajar. |
+| **K3 (pendukung)** | LLM menghilangkan sebagian besar jarak antar-populasi; urutannya terjaga sebagian, tergantung model. | 2 | **Sedang.** Kemiringan 0,03 (Qwen), 0,22 (Llama), 0,17 (gpt-oss), ideal 1. Spearman 0,86, 0,82, dan 0,43. Hanya 7 sampel. | Kemiringan mendekati 1 pada model lebih besar atau persona lebih kaya. |
+| **K4 (pendukung)** | Pengetahuan dari satu populasi (NHANES) tidak memperbaiki populasi yang jauh berbeda, lewat prompt, decoding, maupun fine-tuning. | 3 | **Sedang.** Bangladesh: semua generator berbasis NHANES C2ST ≥ 0,91. Di Meksiko A8 mencapai 0,68, mungkin kebetulan karena tingkat LLM dekat dengan tingkat Meksiko. | A8 atau LoRA mendekati copula lokal di beberapa sampel. |
+| **K5 (motivasi)** | Data PHQ-9 sintetis sudah beredar dan dipakai sebagai data nyata. | 1 | Ada dari naskah audit; **referensi artikel Indonesianya belum dicatat.** | Artikel tersebut ternyata menyebut datanya sintetis. |
+
+### 1.2 Bukti pilot untuk K2 dan K3
+
+Persona *core* (hanya usia, jenis kelamin, mahasiswa atau umum, dan negara), n = 100 per sampel, semua jawaban valid.
+
+| | NHANES | Brasil | Meksiko | Inggris | Lithuania | Bangladesh (1) | Bangladesh (2) |
+|---|---|---|---|---|---|---|---|
+| **Rerata total, nyata** | 4,7 | 3,2 | 7,1 | 10,1 | 9,9 | 14,4 | 10,7 |
+| Qwen2.5-7B | 8,5 | 8,2 | 8,6 | 8,6 | 8,5 | 8,6 | 8,7 |
+| Llama-3.1-8B | 5,9 | 6,1 | 7,6 | 7,2 | 7,4 | 8,5 | 7,7 |
+| gpt-oss-20B | 8,7 | 9,3 | 11,3 | 10,3 | 10,8 | 10,7 | 11,0 |
+| **Item 9 ≥ 1, nyata** | 9% | 5% | 9% | 29% | 30% | 62% | 37% |
+| Item 9 ≥ 1, simulasi (ketiganya) | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| Item 9 ≥ 1, nyata, jika total item 1–8 = 7–10 | 18% | 14% | 10% | 17% | 25% | 51% | 33% |
+
+- **Bukan akibat skor sedang.** Baris terakhir menunjukkan bahwa orang nyata dengan skor setingkat simulasi tetap mengendors item 9.
+- **Model tahu item 9 tidak nol.** Saat ditanya langsung, perkiraannya 6–9% (Qwen), 4–5% (Llama), dan 8–12% (gpt-oss).
+- **Model tidak tahu perbedaan antar-populasi.** Saat ditanya langsung, perkiraan rerata totalnya hampir sama untuk semua sampel (kemiringan −0,01 sampai 0,07). Jadi untuk tingkat keparahan, masalahnya ada pada pengetahuan, bukan hanya pada simulasi.
+
+### 1.3 Yang tidak diklaim
+
+| Bukan klaim kita | Karena sudah ada di |
+|---|---|
+| LLM menyusutkan variasi atau perbedaan antar-negara | Bisbee 2024; *Cultural Divergence Preservation*; Wang 2026 |
+| LLM salah memperkirakan tingkat PHQ suatu populasi | Keough 2026 (PHQ-8, 120 kelompok demografi AS) |
+| Jawaban PHQ-9 LLM tidak setara secara psikometrik | Shen & Han 2026; Sun 2026 |
+| LLM bisa menyebut distribusi tetapi tidak bisa mengambil sampel darinya | Meister 2025; arXiv 2607.25292 |
+| Nilai LLM bisa dinyatakan dalam jumlah responden nyata | Huang 2025; Bang 2026 |
+| Copula menyamai atau mengalahkan LLM | Lukauskas & Šarkauskaitė 2026 (satu sampel, kuesioner organisasi) |
+| KG atau A8 sebagai metode baru | Pilot tidak mendukungnya |
+
+**Batas bahasa:** tulis "populasi" atau "sampel", bukan "efek negara". Jangan menulis "semua LLM" (hanya tiga model open-weight), "LLM tidak pernah mengendors item 9" (tergantung persona, lihat Sun 2026), atau "sintetis tidak berguna" (yang diuji hanya pengganti data PHQ-9 per item).
+
+### 1.4 Bukti pilot untuk K1
+
+`scripts/16_local_vs_llm.py`: 7 sampel, 20 pengambilan acak, 100 responden per generator. Angka adalah rata-rata antar-sampel. C2ST 0,5 berarti tidak bisa dibedakan dari data nyata.
+
+| Generator | Responden lokal | C2ST | Galat rerata total | Galat item 9 (poin %) |
+|---|---|---|---|---|
+| Responden nyata (batas terbaik) | – | 0,50 | 0,40 | 2,6 |
+| LLM persona: Llama / gpt-oss / Qwen | 0 | 0,95 / 0,98 / 1,00 | 2,7 / 2,7 / 3,0 | 25,9 |
+| Gabungan sampel lain, tanpa LLM | 0 | 0,68 | 3,7 | 18,7 |
+| Copula lokal | 10 | 0,89 | 1,5 | 9,7 |
+| Copula lokal | 25 / 50 / 100 / 200 | 0,74 / 0,65 / 0,59 / 0,56 | 1,0 / 0,7 / 0,6 / 0,5 | 6,6 / 5,6 / 4,4 / 3,3 |
+| Copula lokal + korelasi pinjaman | 10 | 0,67 | 2,0 | 11,3 |
+| Copula lokal + korelasi pinjaman | 25 / 50 / 100 / 200 | 0,64 / 0,61 / 0,58 / 0,57 | 1,2 / 0,9 / 0,6 / 0,5 | 7,0 / 5,5 / 4,5 / 3,7 |
+
+- Copula dengan korelasi pinjaman mengalahkan LLM terbaik pada C2ST di semua pengambilan dan semua sampel, sejak n = 10.
+- Data gabungan dari sampel lain, tanpa LLM dan tanpa data lokal, juga mengalahkan LLM pada C2ST, tetapi galat rerata totalnya lebih besar daripada LLM. Data lokal terutama memperbaiki tingkat keparahan dan item 9.
+- Copula biasa gagal di-fit pada 28 dari 140 pengambilan di n = 10 dan 12 dari 140 di n = 25; kegagalan ini tidak ikut dalam rata-rata.
+- **Batas:** LLM di sini tidak menerima data lokal, jadi ini perbandingan terlemah untuk LLM. Analisisnya eksploratif. Gabungan sampel lain untuk Bangladesh memuat sampel Bangladesh lainnya.
 
 ## 2. Landasan previous work
 
@@ -52,7 +99,9 @@ Perbedaan nyata sekitar 3 kali lipat menyusut menjadi sekitar 1,7 kali, dan urut
 
 | Studi | Temuan | Celah yang tersisa |
 |---|---|---|
-| **Sun et al. 2026, "The Average Patient"** (arXiv 2611.11679, preprint) | **Pesaing terdekat.** 17 LLM menjawab PHQ-9, dibandingkan dengan NHANES (N = 41.714). Pada total skor yang sama, model hampir tidak pernah menjawab "not at all" dan mengendors item 1–8 pada 99–100% respons. Variasinya 3–8,6× lebih kecil dan AUC separabilitas 0,68–0,86. Model prediksi item 9 yang dilatih pada pasien simulasi punya calibration slope 0,17–0,27. Baseline: GRM. | Hanya mendiagnosis masalah. **Tidak ada perbaikan berbasis pengetahuan** (KG, decoding, fine-tuning), dan tidak ada uji transfer. |
+| **Sun et al. 2026, "The Average Patient"** (arXiv 2611.11679, preprint) | 17 LLM menjawab PHQ-9 sebagai pasien dengan keparahan tertentu, dibandingkan dengan delapan sampel manusia, terutama NHANES (N = 41.714). Pada total skor yang sama, model hampir tidak pernah menjawab "not at all", dan variasinya 1,5–11× lebih kecil. Endorsement item 9 sangat tergantung persona (dari sekitar 1% sampai 99% pada GPT-4o-mini). Memberi profil gejala nyata memulihkan setengah sampai dua pertiga variasi. | Keparahan diberikan di prompt; tidak menguji pengetahuan tentang populasi, dan tidak membandingkan LLM dengan generator dari sampel lokal. |
+| **Keough 2026** (arXiv 2604.17359, preprint) | 4 LLM, 120 kelompok demografi, PHQ-8 lawan NHANES. Skor simulasi terlalu tinggi 2,8–5,5 poin. | PHQ-8 tidak memuat item 9; hanya AS. |
+| **Shen & Han 2026** (CLPsych 2026) | 4 LLM open-weight, PHQ-9 dan GAD-7. Konsistensi internal tinggi, tetapi gagal invariansi skalar dan banyak DIF. | Pembanding PHQ-9 hanya NHANES; tanpa perbaikan. |
 | Villarreal-Zegarra & Bellido-Boza 2026 (medRxiv, preprint) | GPT-OSS-20B dengan persona Peru. CFA "optimal", tetapi **item 9 hilang pada 30,1% responden**. | Tidak ada pembanding PHQ-9 nyata tingkat item dan tidak ada baseline non-LLM. |
 | Jakobsen et al. 2026 (arXiv 2603.25186, preprint) | RAG atas teks DSM-5/ICD-10 untuk skala kecemasan. Pengetahuan teks membantu sebagian, tetapi **CTGAN tetap lebih dekat**. | Retrieval teks, bukan KG terstruktur; statis, bukan per item. |
 | GenPT (arXiv 2606.00860, preprint) | LLM bergeser ke arah "sehat" pada item ide bunuh diri. | Mendukung H2. |
@@ -104,6 +153,8 @@ Perbedaan nyata sekitar 3 kali lipat menyusut menjadi sekitar 1,7 kali, dan urut
 | Studi | Relevansi |
 |---|---|
 | *Cultural Divergence Preservation* (arXiv 2609.29928, preprint) | Mendefinisikan "flattening" (perbedaan antar-negara menyusut) dan "caricature" (membesar). Menunjukkan JSD dan metrik fidelity biasa tidak menangkapnya. Metriknya dipakai di sini. Penulisnya juga mengingatkan bahwa perbedaan negara bercampur dengan tahun survei, terjemahan, gaya respons, dan komposisi sampel. |
+| Wang 2026 (arXiv 2609.16395, preprint) | 30 negara, 42 item European Social Survey. Nama negara menaikkan korelasi rerata negara dari −0,03 ke 0,52, jaraknya tetap menyusut, dan rata-rata negara tetangga tanpa LLM lebih akurat. |
+| Pataranutaporn et al. 2025, *PNAS* | Kesejahteraan 64.000 orang di 64 negara. LLM kalah dari regresi biasa, dan galat terbesar ada di negara yang kurang terwakili. |
 | *Nature Human Behaviour* 2026, 74 negara | Respons simulasi LLM adalah proxy lemah untuk preferensi ekonomi; perbedaan budaya gagal ditangkap, terutama di negara berpendapatan rendah. |
 | AlKhamissi et al. 2024 (arXiv 2402.13231); EMNLP 2025 | Jawaban LLM lebih dekat ke negara Barat. |
 | Wang, Morgenstern & Dickerson (arXiv 2402.01908) | LLM meratakan kelompok identitas. |
@@ -121,16 +172,50 @@ Perbedaan nyata sekitar 3 kali lipat menyusut menjadi sekitar 1,7 kali, dan urut
 | *Valid Survey Simulations with Limited Human Data* (arXiv 2510.11408; ACL 2026); Ludwig et al. (NBER) | Sampel manusia kecil untuk mengoreksi LLM, tetapi pada estimasi agregat, bukan data tingkat responden. |
 | Meister et al. NAACL 2025; arXiv 2607.25292 | LLM bisa menyebutkan distribusi tetapi tidak bisa mengambil sampel darinya. Menjelaskan kegagalan pengetahuan di prompt (A4F, A7, A7b). |
 
-### 2.9 Posisi kebaruan
+### 2.9 Posisi paper
 
-Sejauh penelusuran ini, belum ada studi yang:
-1. menguji **flattening lintas negara untuk tingkat keparahan kesehatan mental** pada responden simulasi LLM. Semua studi kesesuaian budaya di atas membahas opini, nilai, atau preferensi ekonomi;
-2. melakukannya **di tingkat item**, termasuk item 9, yang prevalensinya bervariasi 5–62% antar-sampel nyata kita;
-3. membandingkan **jalur perbaikan** (pengetahuan di prompt, di decoding, fine-tuning, sampel target kecil) pada backbone yang sama;
-4. memberi **panduan praktis**: berapa sampel target minimal yang dibutuhkan, dan apakah LLM masih berguna pada n itu;
-5. menunjukkan bahwa data PHQ-9 "sintetis" sudah **dipakai sebagai data nyata** (Studi 1).
+**Kalimat posisi:**
 
-**Risiko kebaruan:** Sun et al. 2026 (hanya AS) dan studi kesesuaian budaya di atas perlu dikutip eksplisit. Klaim kita adalah perluasan ke kesehatan mental, tingkat item, dan perbaikan, bukan penemuan flattening itu sendiri.
+> *Prior audits ask whether simulated PHQ answers look human, and prior "worth" studies ask how many respondents an LLM replaces when estimating opinion shares. We join the two: for a clinical instrument, at the level of whole answer patterns, across seven real samples, we ask whether an LLM is worth more than the small local sample a researcher could collect instead.*
+
+**Studi terdekat:**
+
+| Studi | Yang dijawab | Beda dengan paper ini |
+|---|---|---|
+| **Keough 2026** (arXiv 2604.17359, preprint) | 4 LLM, 120 kelompok demografi, PHQ-8 lawan NHANES: skor simulasi terlalu tinggi 2,8–5,5 poin | Memakai **PHQ-8, jadi item 9 tidak ada**; hanya AS; tidak membandingkan dengan sampel lokal |
+| **Sun 2026** (arXiv 2611.11679, preprint) | 17 LLM sebagai *pasien* dengan keparahan yang ditentukan, dibandingkan pada total yang sama. Menambah pasien simulasi ke 50–200 responden NHANES sedikit menaikkan AUC prediksi item 9, tetapi memperburuk Brier score mulai n = 100 | Keparahan **diberikan** di prompt, jadi tidak menguji apakah LLM tahu tingkat suatu populasi; tidak membandingkan LLM dengan generator dari sampel lokal antar-populasi |
+| **Shen & Han 2026** (CLPsych) | 4 LLM open-weight, PHQ-9 dan GAD-7: gagal invariansi skalar, banyak DIF | Persona sehat/ringan/berat; pembanding PHQ-9 hanya NHANES; tanpa perbaikan |
+| **Wang 2026** (arXiv 2609.16395, preprint) | 30 negara, 42 item European Social Survey: urutan negara sebagian terjaga, jaraknya menyusut; rata-rata negara tetangga mengalahkan LLM | Survei umum, bukan instrumen klinis; menilai rerata per negara dan jawaban per orang, tanpa sampel lokal kecil |
+| **Bang 2026** (arXiv 2611.38214, preprint); **Huang 2025** (arXiv 2502.17773) | Nilai LLM setara 6–23 responden untuk proporsi jawaban (Bang); kerangka ukuran sampel efektif (Huang) | Estimasi **proporsi per pertanyaan**, bukan pola jawaban gabungan per responden; tanpa instrumen depresi |
+| **Kim 2026** (arXiv 2611.14526, preprint) | Partial pooling mengalahkan responden sintetis pada sampel kecil (panel media Korea, praregistrasi) | Estimasi per segmen, bukan data tingkat responden; bukan kesehatan mental |
+| **Choi 2026** (arXiv 2606.28963, preprint) | Pilot n = 74: fine-tuning memberi fidelitas paling seimbang | Satu survei misinformasi, satu ukuran sampel |
+| **Lukauskas & Šarkauskaitė 2026** (arXiv 2608.14606, preprint) | LLM terbaik setara copula dari responden lain | Satu sampel (n = 263), tanpa variasi ukuran sampel. Penulisnya menyebut PHQ-9 sebagai kerja lanjutan |
+
+**Celah yang diisi** (sejauh penelusuran ini; penelusuran sistematis belum dilakukan):
+1. Titik impas LLM lawan sampel lokal untuk **pola jawaban gabungan** instrumen klinis, bukan proporsi per pertanyaan.
+2. Pengujian **item 9 pada tingkat populasi** dengan persona demografis, di sampel nyata yang prevalensinya 5–62%.
+3. Perbandingan **pengetahuan pinjaman lawan data lokal** pada model dan sampel yang sama.
+
+**Sumbangan untuk tiga pembaca:**
+
+| Pembaca | Yang didapat |
+|---|---|
+| Peneliti metode survei | Aturan praktis: pada n berapa sampel lokal lebih baik daripada LLM |
+| Peneliti kesehatan mental | Bukti bahwa data simulasi tidak layak untuk item bunuh diri |
+| Editor dan penelaah | Uji yang bisa dipakai untuk memeriksa data PHQ-9 yang diduga sintetis |
+
+**Penilaian kebaruan:** sedang. Paper ini menggabungkan dan memperluas dua jalur riset, bukan menemukan fenomena baru. Kekuatannya bergantung pada K1, yang masih harus diuji terhadap LLM yang diberi data lokal yang sama.
+
+**Keberatan penelaah yang paling mungkin:**
+
+| Keberatan | Jawaban atau uji yang dibutuhkan |
+|---|---|
+| "Tentu saja data lokal menang" | Yang dilaporkan adalah *berapa* yang dibutuhkan: n = 10, 25, 50, 100, 200 |
+| "Pembandingnya tidak adil, LLM tidak diberi data lokal" | A8 dengan KG target memakai n yang sama. Tambahkan LLM dengan contoh jawaban lokal di prompt, karena di Sun 2026 lima lembar jawaban nyata paling banyak menurunkan separabilitas |
+| "Data negara lain tanpa LLM mungkin sudah cukup" | Untuk pola jawaban, sebagian ya (C2ST 0,68), dan itu tetap mengalahkan LLM. Untuk tingkat keparahan dan item 9, tidak (Bagian 1.4) |
+| "Item 9 nol hanya karena format prompt" | Ulangi dengan beberapa gaya persona, suhu, dan mode jawaban |
+| "Modelnya kecil" | Tambahkan satu model sekitar 30B |
+| "Negara bercampur dengan jenis sampel" | Klaim dibatasi pada sampel; dua sampel Bangladesh sebagai pembanding |
 
 ## 3. Pertanyaan riset dan hipotesis
 
@@ -139,8 +224,8 @@ Sejauh penelusuran ini, belum ada studi yang:
 | RQ | Pertanyaan | Hipotesis |
 |---|---|---|
 | RQ1 | Apakah perbedaan **tingkat** keparahan antar-populasi dipertahankan? | H1: flattening. Kemiringan regresi rerata LLM terhadap rerata nyata per sampel < 1, dan metrik CDP menunjukkan penyusutan. |
-| RQ2 | Apakah **urutan** antar-populasi dipertahankan? | H2: korelasi Spearman antara rerata LLM dan rerata nyata lebih rendah daripada antar-replikasi data nyata di negara yang sama (Bangladesh punya dua sampel). |
-| RQ3 | Apakah **profil item** dipertahankan? | H3: item 9 paling diratakan; profil gejala somatik dan afektif per negara tidak tereproduksi. |
+| RQ2 | Apakah **urutan** antar-populasi dipertahankan? | H2: urutan sebagian terjaga (Spearman > 0) walaupun jaraknya menyusut. *Diubah setelah pilot: hipotesis awal adalah urutannya rusak, tetapi pilot memberi Spearman 0,43–0,86.* |
+| RQ3 | Apakah **profil item** dipertahankan? | H3: item 9 hampir tidak pernah diendors pada persona demografis, jauh di bawah responden nyata dengan total item 1–8 yang sama; profil gejala somatik dan afektif per sampel tidak tereproduksi. |
 | RQ4 | Apakah ukuran model atau cara menulis persona mengubah flattening? | H4: model lebih besar (gpt-oss-20B) dan persona dengan konteks negara yang lebih kaya mengurangi flattening, tetapi tidak menghilangkannya. |
 
 **Bagian B: perbaikan**
@@ -148,22 +233,22 @@ Sejauh penelusuran ini, belum ada studi yang:
 | RQ | Pertanyaan | Hipotesis |
 |---|---|---|
 | RQ5 | Apakah pengetahuan dari satu negara (NHANES) memperbaiki negara lain? Lewat prompt (A4F, A7b), decoding (A8), atau fine-tuning (A6). | H5: tidak ada yang mengembalikan perbedaan antar-negara, karena pengetahuannya dari satu negara. Pengetahuan di prompt bahkan memperburuk fidelitas. |
-| RQ6 | Dengan sampel target kecil (n = 50, 100, 200), generator mana yang terbaik, dan apakah LLM membantu? | H6: copula dari n = 50 mengalahkan semua varian LLM; LLM menambah nilai paling kecil, kalaupun ada. |
+| RQ6 (utama) | Dengan sampel target kecil (n = 10, 25, 50, 100, 200), generator mana yang terbaik, dan apakah LLM membantu? | H6: copula dengan korelasi pinjaman mengalahkan semua varian LLM, termasuk yang diberi data lokal yang sama, sejak n = 10. *Diubah setelah pilot.* |
 | RQ7 | Apakah data hasil perbaikan berguna untuk melatih model per negara? | H7: TSTR dari generator dengan sampel target mendekati TRTR; LLM saja tidak. |
 
 **Analisis utama:**
 - Flattening: regresi rerata LLM per sampel terhadap rerata nyata, dan metrik CDP.
 - Urutan: Spearman.
 - Fidelitas per sampel: C2ST, rasio item 9 kondisional, profil item.
-- Bagian B memakai desain sampel kecil dari draf 3 (n bertingkat 50 ⊂ 100 ⊂ 200, evaluasi pada sisa data), sekarang diulang untuk setiap negara.
+- Bagian B memakai desain sampel kecil bertingkat (n = 10 ⊂ 25 ⊂ 50 ⊂ 100 ⊂ 200, evaluasi pada sisa data), diulang untuk setiap sampel dengan beberapa pengambilan acak. Pembanding tambahan: data gabungan dari sampel lain tanpa LLM.
 
 Hasil pilot sampel kecil Bangladesh (Bagian 15) sudah mendukung H6: copula C2ST 0,74/0,66/0,64 untuk n = 50/100/200; A8 dengan KG target 0,80/0,74/0,69.
 
 ## 4. Struktur paper
 
 - **Studi 1 (motivasi, singkat):** dataset PHQ-9 "sintetis" di Mendeley gagal pada uji item 9 kondisional dan sudah dipakai sebagai data nyata. Isinya dari naskah audit: satu tabel, satu gambar, detail di lampiran.
-- **Studi 2 (diagnosis):** flattening lintas negara pada 6 negara dan 8 sampel (RQ1–RQ4).
-- **Studi 3 (perbaikan):** pengetahuan dari satu negara lawan sampel target kecil (RQ5–RQ7).
+- **Studi 2 (diagnosis):** apa yang hilang bila LLM mensimulasikan populasi, pada 7 sampel utama dari 6 negara (RQ1–RQ4; K2, K3).
+- **Studi 3 (inti):** pengetahuan dari satu populasi lawan sampel target kecil, di semua sampel utama (RQ5–RQ7; K1, K4).
 - Rilis: toolkit `phqaudit`, prompt, KG, adapter LoRA, dan seluruh output mentah. Data nyata tidak didistribusikan ulang kecuali lisensinya mengizinkan.
 
 ## 5. Data referensi
@@ -193,7 +278,7 @@ Hasil pilot sampel kecil Bangladesh (Bagian 15) sudah mendukung H6: copula C2ST 
 | Peran | Dataset |
 |---|---|
 | Sumber pengetahuan "satu negara" (KG, LoRA, B0–B4) | NHANES 2005–2016, usia 18–25, n = 5.036 |
-| Evaluasi diagnosis dan perbaikan | 8 sampel di atas |
+| Evaluasi diagnosis dan perbaikan | 7 sampel utama; Kenya hanya tambahan |
 | Sampel kalibrasi kecil (Studi 3) | Diambil dari setiap sampel nyata, sisanya untuk evaluasi |
 | Anchor negatif | Mendeley v3, v4 |
 
@@ -330,8 +415,8 @@ Tidak ada subjek manusia baru (data publik dan dide-identifikasi). Tidak ada pro
 
 | Minggu | Kegiatan |
 |---|---|
-| 1 | Loader dan persona untuk Inggris, Lithuania, Brasil, Bangladesh (2), dan Kenya; cek lisensi Inggris; pilot diagnosis n = 100 untuk 8 sampel; metrik flattening (CDP); pra-registrasi OSF. |
-| 2 | Run penuh: diagnosis (3 model × 8 sampel) dan perbaikan (sampel kecil × 8 sampel). Perkiraan 3–4 hari GPU. |
+| 1 | Loader dan persona untuk Inggris, Lithuania, Brasil, Bangladesh (2), dan Kenya; cek lisensi Inggris; pilot diagnosis n = 100 untuk 7 sampel utama dan Kenya; metrik flattening (CDP); pra-registrasi OSF. |
+| 2 | Run penuh: diagnosis (3 model × 7 sampel) dan perbaikan (sampel kecil × 7 sampel). Perkiraan 3–4 hari GPU. |
 | 3–6 | Penulisan dan preprint. |
 
 ## 13. Risiko
@@ -399,13 +484,13 @@ Arm KG statis (A3/A4) menaikkan rerata total ke 8–9 (nyata 4,7). Llama A4 puny
 Data nyata: rerata total 4,7, item 9 ≥ 1 pada 9%.
 
 - **A7 vs A7b**: menghapus kata gejala dan jawaban yang diulang menurunkan endorsement item 9 dari 91% ke 25%. Meski begitu, A7b tetap mengabaikan sebagian angka di konteks (tabel menyebut ~10%).
-- **Pemilihan α** (siklus I, n = 200, KG dari D–H):
+- **Pemilihan α** (siklus I, n = 200, KG dari D–H; diulang setelah bug persona validasi diperbaiki):
 
-  | α | 0 (B4) | 0,05 | 0,1 | 0,25 | 0,5 | 1 (A1F) |
-  |---|---|---|---|---|---|---|
-  | C2ST | 0,57 | 0,51 | 0,63 | 0,88 | 0,99 | 1,00 |
+  | α | 0 (B4) | 0,05 | 0,1 | 0,25 | 0,5 | 0,75 | 1 (A1F) |
+  |---|---|---|---|---|---|---|---|
+  | C2ST | 0,57 | 0,52 | 0,60 | 0,71 | 0,81 | 0,89 | 0,92 |
 
-  α terpilih adalah 0,05. Selisihnya dengan B4 masih dalam rentang noise satu replikasi, jadi di populasi sumber LLM hampir tidak menambah nilai (H5). Uji transfer menjadi penentu.
+  α terpilih tetap 0,05. Selisihnya dengan B4 berasal dari satu replikasi, jadi di populasi sumber LLM hampir tidak menambah nilai.
 
 **Pilot transfer (2026-12-12, n = 100 per populasi, KG dan semua baseline dari NHANES):**
 
@@ -422,7 +507,7 @@ Data nyata: rerata total 4,7, item 9 ≥ 1 pada 9%.
 
 Data nyata: Meksiko rerata total 7,2, item 9 ≥ 1 pada 9%; Bangladesh 14,4 dan 62%.
 
-- **Meksiko**: A8 jelas lebih baik dari semua generator berbasis NHANES, termasuk data NHANES nyata. Ini mendukung H6.
+- **Meksiko**: A8 paling baik di antara generator berbasis NHANES. Ini mungkin kebetulan: tingkat LLM hampir sama di semua populasi dan kebetulan dekat dengan Meksiko. Perlu diulang di sampel lain sebelum ditafsirkan.
 - **Bangladesh**: semua generator gagal, karena pergeseran distribusinya terlalu besar untuk prior KG dari AS. Ini memotivasi eksperimen tambahan: lapisan populasi KG dibangun dari sampel kecil populasi target.
 - **A7b** menghasilkan rerata ~14–16 di kedua negara. Kecocokannya dengan marginal Bangladesh adalah kebetulan, karena pola yang sama muncul di Meksiko (rerata nyata 7,2).
 
@@ -500,6 +585,17 @@ Yang ditandai "preprint" belum ditinjau sejawat. Venue, penulis dan angka perlu 
 49. Ludwig J, et al. Panduan metode LLM untuk ilmu sosial. NBER Summer Institute 2026. (cek judul)
 50. Measurement invariance of the PHQ-9 and GAD-7 across four European countries during the COVID-19 pandemic. PMC8886334. (cek penulis)
 51. Depressive symptoms among medical students: comparing three measures in nine countries. PubMed 42863429. (cek penulis)
+
+**Pesaing terdekat** (ditambahkan di draf 5)
+
+59. Keough P. Plausible patients, impossible populations: Auditing epidemiological fidelity in large language model mental health simulations. arXiv 2604.17359 (preprint)
+60. Shen Q, Han Y. The reliability illusion in synthetic patients: Psychometric misalignment of open-weight LLMs on PHQ-9 and GAD-7. CLPsych 2026:88–99.
+61. Wang C. Silicon sampling answers with country-level assumptions, not individual attitudes: Cross-national evidence from the European Social Survey. arXiv 2609.16395 (preprint)
+62. Pataranutaporn P, Powdthavee N, Archiwaranguprok C, Maes P. Simulating human well-being with large language models: Systematic validation and misestimation across 64,000 individuals from 64 countries. *PNAS* 2025;122(48):e2519394122.
+63. Huang C, Wu Y, Wang K. How many human survey respondents is a large language model worth? An uncertainty quantification perspective. arXiv 2502.17773
+64. Bang G, Kim D, Seo J, Min M. What is a simulated respondent worth? Stretching survey budgets with language models. arXiv 2611.38214 (preprint)
+65. Kim H. Partial pooling beats synthetic respondents as estimators, not as covariates: A preregistered small-sample tournament. arXiv 2611.14526 (preprint)
+66. Choi EC, et al. Beyond the mean: Three-axis fidelity for aligning LLM-based survey simulators from small pilot data. arXiv 2606.28963 (preprint)
 
 **Dataset**
 
