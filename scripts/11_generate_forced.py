@@ -44,6 +44,7 @@ if __name__ == "__main__":
     ap.add_argument("--batch", type=int, default=16)
     ap.add_argument("--temperature", type=float, default=1.0)
     ap.add_argument("--load-4bit", action="store_true")
+    ap.add_argument("--persona", default="full", choices=["full", "core"], help="core = same wording for every sample")
     ap.add_argument("--kg", default="kg", help="KG folder under results/ (kg_dev for alpha selection)")
     args = ap.parse_args()
     if ("A6" in args.arms) != bool(args.adapter) or (args.adapter and args.arms != ["A6"]):
@@ -72,10 +73,10 @@ if __name__ == "__main__":
                         seed = providers.stable_seed(label, name, pop, rep, s)
                         context_fn, prior_fn = hooks(arm, graph, chunk, alpha)
                         scores, probs = forced.respond_batch(
-                            model, tok, [P.persona_text(p) for p in chunk], np.random.default_rng(seed),
+                            model, tok, [P.persona_text(p, args.persona) for p in chunk], np.random.default_rng(seed),
                             args.temperature, context_fn=context_fn, prior_fn=prior_fn,
                             alpha=alpha if alpha is not None else 1.0)
-                        opts = {"kg_hash": kg_hash, **({"alpha": alpha} if alpha is not None else {})}
+                        opts = {"kg_hash": kg_hash, "persona_style": args.persona, **({"alpha": alpha} if alpha is not None else {})}
                         for p, sc, pr in zip(chunk, scores, probs):
                             f.write(forced.dumps(forced.cache_line(key(p), label, name, pop, p, rep, sc, pr,
                                                                    seed, opts)) + "\n")

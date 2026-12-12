@@ -7,7 +7,7 @@ Status: draf 4 (2026-12-12). Perubahan dari draf 3:
 
 Alasan perubahan: pilot menunjukkan bahwa KG + LLM tidak mengungguli copula yang di-fit dari sampel target kecil, sehingga klaim metode KG lemah. Sebaliknya, pola flattening lintas negara terlihat jelas, dan belum ada studi yang mengujinya untuk kesehatan mental.
 
-Draf 3 belum pernah di-commit. Salinannya ada di scratchpad sesi (`design_draft3_backup.md`), yang bisa terhapus saat pembersihan.
+Draf 3 ada di riwayat git (commit 61afabb).
 Keputusan yang tetap berlaku: hanya LLM open-weight; audit naskah lama dilebur menjadi studi motivasi singkat.
 
 ## 1. Judul kerja dan ide utama
@@ -173,12 +173,12 @@ Hasil pilot sampel kecil Bangladesh (Bagian 15) sudah mendukung H6: copula C2ST 
 | Negara | Sumber | n | Populasi | Rerata total | Item 9 ≥ 1 | Jenis kelamin / usia | Lisensi / akses | Status |
 |---|---|---|---|---|---|---|---|---|
 | AS | NHANES 2017–2023 (J, L) | 1.238 (18–25) | Dewasa muda, populasi umum | 4,7 | 9% | ya / ya | domain publik | dipakai |
-| Brasil | PNS 2019 (IBGE), N010–N018 | 9.516 (18–25) dari 90.846 | Dewasa muda, survei rumah tangga | 3,2 | 5% | C006 / C008 | data publik IBGE, unduh bebas | sudah diunduh dan dicek |
+| Brasil | PNS 2019 (IBGE), N010–N018 | 9.516 (18–25) dari 90.846 | Dewasa muda, survei rumah tangga | 3,2 | 5% | C006 / C008 | data publik IBGE, unduh bebas | dipakai; **urutan item PNS berbeda dari PHQ-9** (item 1–9 = N012, N016, N010, N011, N014, N017, N013, N015, N018), dan opsi kedua berbunyi "kurang dari separuh hari" |
 | Meksiko | figshare 1305817 | 771 | Mahasiswa kedokteran swasta, 2014 | 7,2 | 9% | ya / ya | CC BY 4.0 | dipakai |
-| Inggris | Akram et al. 2023, *Sci Data*; figshare 24052236 | 1.408 | Mahasiswa | 10,2 | 29% | ya / ya (18–56) | **lisensi tidak tercantum di API figshare, perlu dicek** | sudah diunduh dan dicek |
-| Lithuania | PLOS ONE 2022, 0263027, S1 Dataset | 1.358 | Mahasiswa, 2020–2021 | 9,8 | 30% | ya / ya (18–57) | CC BY 4.0 (PLOS) | sudah diunduh dan dicek |
+| Inggris | Akram et al. 2023, *Sci Data*; figshare 24052236 | 1.346 (18–30) dari 1.408 | Mahasiswa, 2018–2019 (sebelum COVID) | 10,1 | 29% | ya / ya (18–56) | artikel CC BY 4.0 dan menyatakan data tersedia untuk peneliti lain; API figshare tidak mencantumkan lisensi, jadi tidak didistribusikan ulang | dipakai |
+| Lithuania | PLOS ONE 2022, 0263027, S1 Dataset | 1.285 (18–30) dari 1.358 | Mahasiswa, 2020–2021 | 9,9 | 30% | ya / ya (18–57) | CC BY 4.0 (PLOS) | dipakai |
 | Bangladesh (1) | Syeed et al.; figshare 25771164 | 2.028 | Mahasiswa 15 universitas, kerangka waktu "dalam satu semester" | 14,4 | 62% | ya / kelompok usia | CC BY 4.0 | dipakai |
-| Bangladesh (2) | PLOS ONE 2022, 0269634, S1 Dataset | 677 | Mahasiswa, 2020–2021 (COVID) | 10,7 | 37% | ya / ya (18–29) | CC BY 4.0 (PLOS) | sudah diunduh dan dicek |
+| Bangladesh (2) | PLOS ONE 2022, 0269634, S1 Dataset | 677 | Mahasiswa, 2020–2021 (COVID) | 10,7 | 37% | ya / ya (18–29) | CC BY 4.0 (PLOS) | dipakai |
 | Kenya | Dryad 10.5061/dryad.6q573n6b9 | 300 | Perempuan muda 18–24 (studi PrEP) | belum | belum | semua perempuan / hanya "di bawah 21" | CC0 (kebijakan Dryad); unduh perlu login | perlu diunduh manual |
 
 **Tidak dipakai:**
@@ -198,7 +198,7 @@ Hasil pilot sampel kecil Bangladesh (Bagian 15) sudah mendukung H6: copula C2ST 
 | Anchor negatif | Mendeley v3, v4 |
 
 **Confound penting:** negara bercampur dengan jenis populasi (mahasiswa lawan umum), tahun (sebagian saat COVID), kerangka waktu item, dan bahasa instrumen. Mitigasinya:
-- Persona memuat informasi yang sama dengan yang diketahui tentang sampelnya: negara, mahasiswa atau bukan, tahun, dan bila relevan masa COVID. Jadi LLM dan data nyata dibandingkan pada deskripsi yang sama.
+- Persona *core* memakai kalimat yang sama untuk semua sampel: usia, jenis kelamin, mahasiswa atau populasi umum, dan negara (`--persona core`). Varian *context* yang menambah tahun survei dan masa COVID masih rencana, untuk RQ4.
 - Ada dua sampel Bangladesh sebagai replikasi dalam negara.
 - Ada kontras mahasiswa lawan populasi umum (AS dan Brasil umum; Inggris, Lithuania, dan Bangladesh mahasiswa).
 - Klaimnya dibatasi pada "sampel", bukan "negara".

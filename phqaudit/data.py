@@ -1,3 +1,6 @@
+import io
+import zipfile
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -21,6 +24,12 @@ NHANES_VAL = {"2015-2016": "I"}
 # openly licensed (CC BY 4.0) real student samples from other countries, used
 # only as real-data controls for the audit
 EXTERNAL_FILES = {"Mexico": "figshare_mexico.csv", "Bangladesh": "figshare_bangladesh_depression.csv"}
+# further real samples, used only by the cross-national LLM study (not by the audit controls)
+SAMPLE_FILES = {"Brazil": "ibge_pns2019.zip", "UK": "figshare_uk.xlsx",
+                "Lithuania": "plos_lithuania.sav", "Bangladesh2": "plos_bangladesh2.dta"}
+SAMPLES = ("NHANES", "Brazil", "Mexico", "UK", "Lithuania", "Bangladesh", "Bangladesh2")
+# PNS 2019 asks the PHQ-9 in another order: these are items 1..9 (checked against the IBGE dictionary)
+PNS_ITEMS = ("N012", "N016", "N010", "N011", "N014", "N017", "N013", "N015", "N018")
 
 
 def _read(path):
@@ -112,6 +121,43 @@ def load_external(name, data_dir=DATA_DIR):
     out = items[keep].astype(int).set_axis(ITEMS, axis=1).reset_index(drop=True)
     out["female"] = female[keep].astype(int).to_numpy()
     return out
+
+
+@lru_cache(maxsize=None)
+def _read_pns(path):
+    # Fixed-width microdata; N010..N018 are adjacent columns 564-572, coded 1-4 (9 = ignored).
+    cols = {"C006": (107, 108), "C008": (116, 119), **{f"N0{i}": (553 + i, 554 + i) for i in range(10, 19)}}
+    with zipfile.ZipFile(path) as z:
+        name = next(n for n in z.namelist() if n.lower().endswith(".txt"))
+        with z.open(name) as f:
+            rows = [[line[a:b] for a, b in cols.values()] for line in io.TextIOWrapper(f, "latin-1")
+                    if line[563:572].strip()]
+    return pd.DataFrame(rows, columns=list(cols)).apply(pd.to_numeric, errors="coerce")
+
+
+def load_sample(name, data_dir=DATA_DIR):
+    # Any real sample as ITEMS + female (+ age). Brazil: adults 18-25; UK, Lithuania, Bangladesh2: students 18-30.
+    if name == "NHANES":
+        return load_nhanes(data_dir)
+    if name in EXTERNAL_FILES:
+        return load_external(name, data_dir)
+    path = Path(data_dir) / SAMPLE_FILES[name]
+    if name == "Brazil":
+        raw = _read_pns(path)
+        items, female, age, hi = raw[list(PNS_ITEMS)] - 1, raw["C006"].map({1: 0, 2: 1}), raw["C008"], 25
+    elif name == "UK":
+        raw = pd.read_excel(path)  # sex at birth: 1 male, 2 female
+        items, female, age, hi = raw[[f"PHQ_{i}" for i in range(1, 10)]], raw["Sex"].map({1: 0, 2: 1}), raw["Age"], 30
+    elif name == "Lithuania":
+        raw = pd.read_spss(path, convert_categoricals=False)
+        items, age, hi = raw[[f"PHQ9_{i}" for i in range(1, 10)]], raw["age"], 30
+        female = raw["qgender"].map({0: 0, 1: 1})
+    else:
+        raw = pd.read_stata(path, convert_categoricals=False)  # 0 female, 1 male
+        items, female, age, hi = raw[[f"PHQ_{i}" for i in range(1, 10)]], raw["Gender"].map({0: 1, 1: 0}), raw["Age"], 30
+    keep = items.isin(range(4)).all(axis=1) & female.notna() & age.between(18, hi)
+    out = items[keep].astype(int).set_axis(ITEMS, axis=1)
+    return out.assign(female=female[keep].astype(int), age=age[keep].astype(int)).reset_index(drop=True)
 
 
 def phq_total(df):

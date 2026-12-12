@@ -244,3 +244,34 @@ def test_tucker_null_flags_uninformative_congruence():
     a, b = one_factor_sample(1500, seed=9), one_factor_sample(1500, seed=10)
     t = distance.tucker_phi(a, b, n_perm=200)
     assert t["tucker_null_mean"] > 0.9 and 0 <= t["tucker_p_perm"] <= 1
+
+
+# ------------------------------------------------------------------ personas and cross-national samples
+def test_every_population_names_its_own_country():
+    from phqaudit.llm import personas as P
+    base = {"age": 20, "age_band": "18-22", "female": 1, "sleep_hours": None, "year_of_study": None}
+    for pop in P.POPULATIONS:
+        for style in ("full", "core"):
+            text = P.persona_text({**base, "population": pop}, style)
+            assert P._COUNTRY[pop].removeprefix("the ") in text and "None" not in text
+    with pytest.raises((KeyError, ValueError)):
+        P.persona_text({**base, "population": "Atlantis"})
+
+
+def test_pns_items_are_reordered_to_phq9():
+    from phqaudit.data import PNS_ITEMS
+    assert sorted(PNS_ITEMS) == [f"N0{i}" for i in range(10, 19)]
+    assert PNS_ITEMS[2] == "N010" and PNS_ITEMS[0] == "N012" and PNS_ITEMS[8] == "N018"  # sleep, interest, item 9
+
+
+def test_flattening_slope_detects_lost_differences():
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+    from importlib import import_module
+    across = import_module("14_flattening").across
+    real = np.array([3.0, 5.0, 10.0, 14.0])
+    assert across(real, real)["slope"] == pytest.approx(1)
+    half = across(real, 8 + 0.5 * (real - 8))
+    assert half["slope"] == pytest.approx(0.5) and half["spearman"] == pytest.approx(1)
+    assert across(real, np.full(4, 8.0))["slope"] == 0

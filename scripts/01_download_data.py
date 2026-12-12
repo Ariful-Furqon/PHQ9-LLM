@@ -22,6 +22,10 @@ SOURCES = {
        for name in names},
     "figshare_mexico.csv": "https://ndownloader.figshare.com/files/12990629",
     "figshare_bangladesh_depression.csv": "https://ndownloader.figshare.com/files/46172343",
+    "figshare_uk.xlsx": "https://ndownloader.figshare.com/files/42177492",
+    "plos_lithuania.sav": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0263027.s001",
+    "plos_bangladesh2.dta": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0269634.s006",
+    "ibge_pns2019.zip": "https://ftp.ibge.gov.br/PNS/2019/Microdados/Dados/PNS_2019_20220525.zip",
 }
 
 

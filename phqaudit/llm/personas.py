@@ -4,10 +4,10 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from ..data import DATA_DIR, EXTERNAL_FILES, NHANES_VAL, load_nhanes
+from ..data import DATA_DIR, EXTERNAL_FILES, NHANES_VAL, SAMPLE_FILES, load_nhanes, load_sample
 
-POPULATIONS = ("NHANES", "Mexico", "Bangladesh", "NHANES-val")
-_PREFIX = {"NHANES-val": "NV"}  # keeps persona ids distinct from NHANES
+POPULATIONS = ("NHANES", "Mexico", "Bangladesh", "NHANES-val") + tuple(SAMPLE_FILES)
+_PREFIX = {"NHANES-val": "NV", "Bangladesh2": "B2"}  # keeps persona ids distinct from NHANES
 
 _BD_YEAR = {"First Year or Equivalent": 1, "Second Year or Equivalent": 2,
             "Third Year or Equivalent": 3, "Fourth Year or Equivalent": 4}
@@ -20,6 +20,10 @@ def demographics(population, data_dir=DATA_DIR):
         d = load_nhanes(data_dir, cycles=NHANES_VAL) if population == "NHANES-val" else load_nhanes(data_dir)
         return pd.DataFrame({"age": d["age"], "age_band": None, "female": d["female"],
                              "sleep_hours": d["sleep_hours"].round(), "year_of_study": None})
+    if population in SAMPLE_FILES:
+        d = load_sample(population, data_dir)
+        return pd.DataFrame({"age": d["age"], "age_band": None, "female": d["female"],
+                             "sleep_hours": None, "year_of_study": None})
     raw = pd.read_csv(Path(data_dir) / EXTERNAL_FILES[population], encoding="utf-8-sig")
     if population == "Mexico":
         raw = raw[raw["age"].between(17, 30)]  # drops implausible ages (e.g. 12)
@@ -50,17 +54,38 @@ def _article(age):
     return "an" if int(age) in (8, 11, 18) or 80 <= int(age) <= 89 else "a"
 
 
-def persona_text(p):
+_COUNTRY = {"NHANES": "the United States", "NHANES-val": "the United States", "Brazil": "Brazil", "Mexico": "Mexico",
+            "UK": "the United Kingdom", "Lithuania": "Lithuania", "Bangladesh": "Bangladesh",
+            "Bangladesh2": "Bangladesh"}
+_GENERAL = ("NHANES", "NHANES-val", "Brazil")  # general-population samples; the others are students
+
+
+def core_text(p):
+    # Same wording for every sample: age, sex, student or not, country.
+    sex, country = "woman" if p["female"] else "man", _COUNTRY[p["population"]]
+    who = (f"{_article(p['age'])} {int(p['age'])}-year-old {sex}" if p.get("age") is not None
+           else f"a {sex} aged {p['age_band']}")
+    if p["population"] in _GENERAL:
+        return f"You are {who} living in {country}."
+    return f"You are {who}, a university student in {country}."
+
+
+def persona_text(p, style="full"):
+    # "full" adds what each sample happens to record (sleep, year of study); "core" is comparable across samples.
+    pop = p["population"]
+    if style == "core" or pop in SAMPLE_FILES:
+        return core_text(p)
     sex = "woman" if p["female"] else "man"
-    if p["population"] == "NHANES":
-        s = f"You are {_article(p['age'])} {int(p['age'])}-year-old {sex} living in the United States."
+    if pop in ("NHANES", "NHANES-val"):
+        s = core_text(p)
         if p.get("sleep_hours") is not None:
             s += f" You usually sleep about {int(p['sleep_hours'])} hours a night on weekdays."
         return s
     year = p.get("year_of_study")
     year_txt = f" in your {_ORDINAL[int(year)]} year" if year and int(year) in _ORDINAL else ""
-    if p["population"] == "Mexico":
+    if pop == "Mexico":
         return (f"You are {_article(p['age'])} {int(p['age'])}-year-old {sex}, a medical student{year_txt} "
                 f"at a private university in Mexico.")
-    return (f"You are a {sex} aged {p['age_band']}, a university student{year_txt} "
-            f"in Bangladesh.")
+    if pop == "Bangladesh":
+        return f"You are a {sex} aged {p['age_band']}, a university student{year_txt} in Bangladesh."
+    raise ValueError(f"unknown population {pop!r}")
