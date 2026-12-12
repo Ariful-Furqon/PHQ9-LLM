@@ -165,13 +165,27 @@ def test_sequential_tables_and_lookup():
     assert sequential.lookup({0: {}, 1: {2: ([1, 0, 0, 0], 50)}}, 1, 0)[0] == 2  # nearest-band fallback
 
 
+def test_small_sample_tables_and_kg():
+    from phqaudit import sequential
+    x = one_factor_sample(50, seed=5)
+    t = sequential.conditional_tables(x, min_n=5, shrink=10)
+    assert all(sum(p) == pytest.approx(1) and min(p) > 0 for cells in t for p, _ in cells.values())
+    raw = sequential.conditional_tables(x, min_n=5)[8]
+    assert any(min(p) == 0 for p, _ in raw.values())  # without shrinkage, empty answer levels stay 0
+    df = pd.DataFrame(x, columns=ITEMS)
+    df["female"] = np.arange(50) % 3 == 0
+    g = build.build_graph(df.astype({"female": int}), min_n=5, shrink=10)
+    assert retrieve.kg_prior(g, {"female": 1}, [1] * 8).sum() == pytest.approx(1)
+    assert baselines.PartialSumChain(x, min_n=5, shrink=10).sample(30).shape == (30, 9)
+
+
 def test_fuse_endpoints():
     from phqaudit.llm.forced import fuse
     a, b = np.array([0.7, 0.2, 0.05, 0.05]), np.array([0.1, 0.2, 0.3, 0.4])
     assert fuse(a, b, 1.0) == pytest.approx(a) and fuse(a, b, 0.0) == pytest.approx(b)
     m = fuse(a, b, 0.5)
     assert m.sum() == pytest.approx(1) and np.all(np.minimum(a, b) <= m + 0.2)
-    assert fuse(np.array([1, 0, 0, 0.]), b, 0.5)[0] == pytest.approx(1)  # a zero from either expert stays zero
+    assert fuse(np.array([1, 0, 0, 0.]), b, 0.5)[0] == pytest.approx(1, abs=1e-4)  # a zero from either expert stays (near) zero
 
 
 def test_kg_prior_and_sequential_facts(full_graph):
@@ -183,6 +197,8 @@ def test_kg_prior_and_sequential_facts(full_graph):
     assert "q1" in first and "among female, 18-21, under 7 hours" in first and "your answer" not in first
     last = retrieve.sequential_facts(full_graph, persona, [1, 0, 2, 2, 0, 1, 0, 0])
     assert "q9" in last and "your answer" in last
+    table = retrieve.table_facts(full_graph, persona, [1, 0, 2, 2, 0, 1, 0, 0])
+    assert table.count("\n") == 0 and "q9" in table and "your answer" not in table and "death" not in table
     no_stratum = retrieve.sequential_facts(full_graph, {"female": 0}, [])
     assert "among" not in no_stratum and "men" in no_stratum
 

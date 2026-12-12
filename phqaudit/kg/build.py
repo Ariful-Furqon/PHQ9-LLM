@@ -73,7 +73,7 @@ def _add_qualitative(g):
         g.add_edge("factor:short_sleep", f"item:{q}", relation="associated_with_more", source="sleep_literature")
 
 
-def quantitative_stats(source):
+def quantitative_stats(source, min_n=sequential.MIN_N, shrink=0.0):
     # Statistics of the source sample used as edge and node weights.
     x = source[ITEMS].to_numpy()
     total = x.sum(axis=1)
@@ -84,13 +84,17 @@ def quantitative_stats(source):
         stats["prevalence_ge2"][sex] = {q: float((x[mask, j] >= 2).mean()) for j, q in enumerate(ITEMS)}
         stats["bands"][sex] = {label: float(((total[mask] >= lo) & (total[mask] <= hi)).mean())
                                for lo, hi, label in BANDS}
-    r = polychoric_matrix(x)
-    for i in range(len(ITEMS)):
+    try:
+        r = polychoric_matrix(x)
+    except (np.linalg.LinAlgError, ValueError):  # degenerate small sample (e.g. a constant item)
+        r = None
+    for i in range(len(ITEMS) if r is not None else 0):
         for j in range(i + 1, len(ITEMS)):
             stats["polychoric"][f"{ITEMS[i]}-{ITEMS[j]}"] = float(r[i, j])
     # P(item j | sum of earlier items) by sex, for sequential elicitation (arm A7)
-    stats["sequential"] = {sex: sequential.conditional_tables(x[source["female"].to_numpy() == f])
+    stats["sequential"] = {sex: sequential.conditional_tables(x[source["female"].to_numpy() == f], min_n, shrink)
                            for sex, f in (("female", 1), ("male", 0))}
+    stats["sequential_settings"] = {"min_n": min_n, "shrink": shrink}
     rest = total - x[:, 8]
     others = (x[:, :8] >= 1).mean(axis=1)  # share of items 1-8 endorsed
     for lo, hi in REST_BANDS:
@@ -136,10 +140,13 @@ def _add_ontology(g):
 def _add_psychometric(g, source):
     from ..baselines import GradedResponseModel
     x = source[ITEMS].to_numpy()
-    grm = GradedResponseModel(x)
+    try:
+        grm = GradedResponseModel(x)
+        prec = np.linalg.inv(polychoric_matrix(x))
+    except (np.linalg.LinAlgError, ValueError):  # degenerate small sample: skip this layer
+        return
     for j, q in enumerate(ITEMS):  # item parameters: discrimination a, thresholds b1..b3
         g.nodes[f"item:{q}"].update(grm_a=float(grm.a[j]), grm_b=[float(b) for b in grm.b[j]])
-    prec = np.linalg.inv(polychoric_matrix(x))
     d = np.sqrt(np.diag(prec))
     pcor = -prec / np.outer(d, d)  # partial correlation given all other items (symptom network)
     for i in range(len(ITEMS)):
@@ -175,12 +182,12 @@ def _add_population(g, source):
                        source="nhanes_source", n=int(m.sum()), layer="population")
 
 
-def build_graph(source=None):
+def build_graph(source=None, cycles=NHANES_EXTRA, min_n=sequential.MIN_N, shrink=0.0):
     if source is None:
-        source = load_nhanes(cycles=NHANES_EXTRA, with_sleep=True)
+        source = load_nhanes(cycles=cycles, with_sleep=True)
     g = nx.MultiDiGraph(name="PHQ-9 knowledge graph", source=SOURCE)
     _add_qualitative(g)
-    _add_quantitative(g, quantitative_stats(source))
+    _add_quantitative(g, quantitative_stats(source, min_n, shrink))
     _add_ontology(g)
     _add_psychometric(g, source)
     _add_population(g, source)

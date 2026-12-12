@@ -6,7 +6,7 @@ import pandas as pd
 from _common import RESULTS
 
 from phqaudit import baselines, distance
-from phqaudit.data import ITEMS, NHANES_EXTRA, load_external, load_mendeley, load_nhanes
+from phqaudit.data import ITEMS, NHANES_EXTRA, NHANES_VAL, load_external, load_mendeley, load_nhanes
 from phqaudit.fidelity import fidelity_report
 from phqaudit.llm import samples
 
@@ -15,6 +15,8 @@ FIDELITY_COLS = ["alpha", "mean_interitem_r", "poly_mean_r", "pa_factors", "endo
 
 
 def real_eval(population):
+    if population == "NHANES-val":
+        return load_nhanes(cycles=NHANES_VAL)
     return load_nhanes() if population == "NHANES" else load_external(population)
 
 

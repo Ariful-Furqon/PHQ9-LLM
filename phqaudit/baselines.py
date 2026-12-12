@@ -88,9 +88,10 @@ class GradedResponseModel:
 
 class PartialSumChain:
     # B4: items drawn in order from P(item j | sum of items before j), the same tables arm A7 retrieves.
-    def __init__(self, x, levels=4):
+    def __init__(self, x, levels=4, min_n=None, shrink=0.0):
         from . import sequential
-        self.seq, self.tables, self.k = sequential, sequential.conditional_tables(x), np.asarray(x).shape[1]
+        self.seq, self.k = sequential, np.asarray(x).shape[1]
+        self.tables = sequential.conditional_tables(x, sequential.MIN_N if min_n is None else min_n, shrink)
 
     def sample(self, n, seed=0):
         rng = np.random.default_rng(seed)

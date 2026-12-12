@@ -126,6 +126,7 @@ if __name__ == "__main__":
                           f"({(time.time() - t0) / step:.2f} s/step)", flush=True)
         log["val_loss"].append(mean_loss(model, val_enc, args.micro_batch * 2))
         print(f"epoch {epoch + 1}: val loss {log['val_loss'][-1]:.4f}", flush=True)
+        model.save_pretrained(out_dir / f"epoch{epoch + 1}")  # keep a usable adapter if the run is cut off
 
     model.save_pretrained(out_dir)
     log["minutes"] = round((time.time() - t0) / 60, 1)

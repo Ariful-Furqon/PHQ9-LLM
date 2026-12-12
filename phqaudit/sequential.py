@@ -14,17 +14,20 @@ def band_of(s):
     return next(i for i, (lo, hi) in enumerate(BANDS) if lo <= s <= hi)
 
 
-def conditional_tables(x, min_n=MIN_N):
+def conditional_tables(x, min_n=MIN_N, shrink=0.0):
     # tables[j][b] = (P(0..3), n) for item j among respondents whose items before j sum into band b.
+    # shrink > 0 adds that many pseudo-counts from the (add-one) item marginal, for small samples.
     x = np.asarray(x, dtype=int)
     tables = []
     for j in range(x.shape[1]):
         pre = x[:, :j].sum(1)
+        marg = (np.bincount(x[:, j], minlength=LEVELS) + 1) / (len(x) + LEVELS)  # add-one: no level is ruled out
         cells = {}
         for b, (lo, hi) in enumerate(BANDS):
             m = (pre >= lo) & (pre <= hi)
             if m.sum() >= min_n:
-                cells[b] = ((np.bincount(x[m, j], minlength=LEVELS) / m.sum()).tolist(), int(m.sum()))
+                c = np.bincount(x[m, j], minlength=LEVELS) + shrink * marg
+                cells[b] = ((c / c.sum()).tolist(), int(m.sum()))
         tables.append(cells)
     return tables
 

@@ -1,14 +1,19 @@
 # Build the PHQ-9 knowledge graph from the NHANES source cycles (2005-2016, ages 18-25).
+# --dev builds it from 2005-2014 only (results/kg_dev), for choosing alpha on 2015-2016.
+import argparse
 import json
 
 from _common import RESULTS
 
+from phqaudit.data import NHANES_DEV, NHANES_EXTRA
 from phqaudit.kg import build
 
-KG_DIR = RESULTS / "kg"
-
 if __name__ == "__main__":
-    g = build.build_graph()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dev", action="store_true")
+    args = ap.parse_args()
+    KG_DIR = RESULTS / ("kg_dev" if args.dev else "kg")
+    g = build.build_graph(cycles=NHANES_DEV if args.dev else NHANES_EXTRA)
     h = build.save(g, KG_DIR)
     s = g.graph["stats"]
     print(f"KG saved to {KG_DIR} (hash {h}): {g.number_of_nodes()} nodes, {g.number_of_edges()} edges, "

@@ -24,6 +24,8 @@ def hooks(arm, graph, people, alpha):
         return (lambda i, s: static[i]), None
     if arm == "A7":
         return (lambda i, s: retrieve.sequential_facts(graph, people[i], s)), None
+    if arm == "A7b":
+        return (lambda i, s: retrieve.table_facts(graph, people[i], s)), None
     if arm == "A8":
         return None, (lambda i, s: retrieve.kg_prior(graph, people[i], s))
     return None, None
@@ -42,6 +44,7 @@ if __name__ == "__main__":
     ap.add_argument("--batch", type=int, default=16)
     ap.add_argument("--temperature", type=float, default=1.0)
     ap.add_argument("--load-4bit", action="store_true")
+    ap.add_argument("--kg", default="kg", help="KG folder under results/ (kg_dev for alpha selection)")
     args = ap.parse_args()
     if ("A6" in args.arms) != bool(args.adapter) or (args.adapter and args.arms != ["A6"]):
         raise SystemExit("A6 runs alone and needs --adapter; the other arms run without one.")
@@ -50,8 +53,8 @@ if __name__ == "__main__":
     cache = RESULTS / "llm_raw" / args.run / f"{providers.safe_name(label)}.jsonl"
     cache.parent.mkdir(parents=True, exist_ok=True)
     done = providers._done_keys(cache)
-    graph = build.load(RESULTS / "kg")
-    kg_hash = (RESULTS / "kg" / "phq9_kg.sha").read_text().strip()
+    graph = build.load(RESULTS / args.kg)
+    kg_hash = (RESULTS / args.kg / "phq9_kg.sha").read_text().strip()
     model, tok = forced.load(args.base, args.adapter, args.load_4bit)
 
     runs = [(arm, a) for arm in args.arms for a in (args.alphas if arm == "A8" else [None])]

@@ -15,6 +15,9 @@ NHANES_CYCLES = {"2017-2018": "J", "2021-2023": "L"}
 # earlier cycles, used only as real-data controls for the audit (no sleep file needed)
 NHANES_EXTRA = {"2005-2006": "D", "2007-2008": "E", "2009-2010": "F",
                 "2011-2012": "G", "2013-2014": "H", "2015-2016": "I"}
+# alpha selection for arm A8: the KG is rebuilt from D-H and alpha is chosen on cycle I
+NHANES_DEV = {k: v for k, v in NHANES_EXTRA.items() if v != "I"}
+NHANES_VAL = {"2015-2016": "I"}
 # openly licensed (CC BY 4.0) real student samples from other countries, used
 # only as real-data controls for the audit
 EXTERNAL_FILES = {"Mexico": "figshare_mexico.csv", "Bangladesh": "figshare_bangladesh_depression.csv"}

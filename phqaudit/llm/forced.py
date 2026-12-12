@@ -11,6 +11,7 @@ FORCED_ARMS = {"A1F": "persona, forced choice (base model)",
                "A4F": "persona + static KG context (as A4), forced choice",
                "A6": "persona, forced choice (LoRA)",
                "A7": "persona + KG facts retrieved item by item from earlier answers",
+               "A7b": "as A7, but only the numeric KG table for the next item (no symptom words, no echoed answers)",
                "A8": "persona, LLM probabilities fused with the KG prior (weight alpha)"}
 
 

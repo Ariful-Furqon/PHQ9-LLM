@@ -156,3 +156,13 @@ def sequential_facts(g, persona, answers):
                 facts.append(f"{q} | is rarely present without | {other} (your answer: "
                              f"{ANSWER_WORDS[answers[ITEMS.index(other)]]})")
     return "\n".join(f"- {f}" for f in facts)
+
+
+def table_facts(g, persona, answers):
+    # A7b: the same table as kg_prior, as one neutral line (isolates wording effects of A7).
+    from .. import sequential
+    j = len(answers)
+    _, (p, n) = sequential.lookup(g.graph["stats"]["sequential"][_sex(persona)], j, int(sum(answers)))
+    who = "women" if persona.get("female") else "men"
+    return (f"- among {who} similar to you (n = {n}), answers to {ITEMS[j]} were: "
+            + ", ".join(f"{k} = {v:.0%}" for k, v in enumerate(p)))
