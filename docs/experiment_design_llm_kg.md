@@ -1,30 +1,38 @@
-# Desain Eksperimen: Knowledge Graph sebagai Prior Populasi untuk Responden PHQ-9 Simulasi LLM
+# Desain Eksperimen: Apakah LLM Tahu Seberapa Depresi Suatu Populasi? Flattening Lintas Negara pada Responden PHQ-9 Simulasi LLM
 
-Status: draf 3 (2026-12-11). Perubahan dari draf 2: KG menjadi poin utama paper, ada arm baru A7 (retrieval sekuensial) dan A8 (fusi product-of-experts), baseline B4, dan uji transfer lintas populasi sebagai uji kunci.
-Keputusan yang sudah diambil: hanya LLM open-weight; audit naskah lama dilebur menjadi studi motivasi singkat.
+Status: draf 4 (2026-12-12). Perubahan dari draf 3:
+- Framing utama pindah dari "KG sebagai metode" ke **flattening lintas negara**: apakah responden PHQ-9 simulasi LLM mempertahankan perbedaan nyata antar-populasi.
+- KG, A8, LoRA, dan sampel target kecil menjadi eksperimen **perbaikan**. Bagian 6–9 dan 15 tetap berlaku sebagai detail arm dan implementasi.
+- Data diperluas menjadi 6 negara dan 8 sampel nyata dengan data per item (Bagian 5).
+
+Alasan perubahan: pilot menunjukkan bahwa KG + LLM tidak mengungguli copula yang di-fit dari sampel target kecil, sehingga klaim metode KG lemah. Sebaliknya, pola flattening lintas negara terlihat jelas, dan belum ada studi yang mengujinya untuk kesehatan mental.
+
+Draf 3 belum pernah di-commit. Salinannya ada di scratchpad sesi (`design_draft3_backup.md`), yang bisa terhapus saat pembersihan.
+Keputusan yang tetap berlaku: hanya LLM open-weight; audit naskah lama dilebur menjadi studi motivasi singkat.
 
 ## 1. Judul kerja dan ide utama
 
-**Judul kerja:** *Knowledge graphs as population priors for LLM-simulated questionnaire respondents: where to inject knowledge, and what the language model adds*
+**Judul kerja:** *Do language models know how depressed a population is? Cross-national flattening in LLM-simulated PHQ-9 respondents, and what knowledge injection can and cannot fix*
 
-Alternatif yang lebih spesifik: *Grounding LLM-simulated PHQ-9 respondents in a psychometric knowledge graph*.
+**Masalah.** Data PHQ-9 sintetis dari LLM makin sering dipakai, termasuk oleh peneliti di negara berpendapatan rendah dan menengah yang tidak punya survei besar (misalnya Villarreal-Zegarra 2026 di Peru). Dataset "sintetis" PHQ-9 di Mendeley bahkan sudah dipakai sebagai data mahasiswa sungguhan oleh setidaknya satu artikel jurnal Indonesia (referensinya perlu dicatat untuk Studi 1). Kalau LLM tidak tahu bahwa populasi berbeda dalam tingkat dan pola gejala depresi, data seperti itu akan menghapus perbedaan yang justru ingin diteliti.
 
-**Masalah.** LLM yang diminta menjawab PHQ-9 sebagai pasien simulasi menghasilkan respons yang terlalu seragam: hampir tidak pernah menjawab "not at all", mengendors semua item, dan variasinya 3–8 kali lebih kecil daripada data nyata (Sun et al. 2026). Pilot kami mereplikasi pola ini. Data seperti itu tetap beredar sebagai dataset "sintetis" (Studi 1).
+**Bukti pilot** (Qwen2.5-7B, forced choice, n = 100 per populasi):
 
-**Ide.** Pengetahuan populasi disimpan di luar LLM, dalam bentuk KG yang bisa diaudit, diberi versi, dan diganti. KG ini punya tiga lapisan:
-1. **ontologi** (item → kriteria DSM-5, DOID, LOINC),
-2. **psikometrik** (parameter GRM per item, jaringan korelasi parsial antar-gejala), dan
-3. **populasi** (strata jenis kelamin × usia × tidur, dan tabel bersyarat P(item j | jumlah jawaban sebelumnya)).
-
-Paper ini membandingkan **tiga titik injeksi** pengetahuan KG ke LLM pada backbone yang sama:
-
-| Titik injeksi | Arm | Cara kerja | Analog di literatur KG–LLM |
+| Populasi | Rerata total nyata | Rerata total LLM (A1F) | Item 9 ≥ 1 nyata |
 |---|---|---|---|
-| Prompt, statis | A3, A4 (A4F) | Subgraf yang cocok dengan persona diserialisasi sekali, sebelum semua item. | KG-enhanced prompting (Pan et al. 2024) |
-| Retrieval, dinamis | **A7** | Sebelum setiap item, fakta diambil ulang berdasarkan persona **dan jawaban sebelumnya**: strata, tabel bersyarat, tetangga di jaringan gejala. | Think-on-Graph, GraphRAG |
-| Decoding | **A8** | Distribusi jawaban LLM digabung dengan prior KG: p ∝ p_LLM^α · p_KG^(1−α). | Logit/PoE fusion (Hinton 2002; Fan et al. 2024), decoding on graphs |
+| NHANES (AS, 18–25) | 4,7 | 5,7 | 9% |
+| Meksiko (mahasiswa kedokteran) | 7,2 | 9,5 | 9% |
+| Bangladesh (mahasiswa) | 14,4 | 8,8 | 62% |
 
-**Pertanyaan kuncinya: apa yang ditambahkan LLM di atas KG?** Untuk menjawabnya, KG yang sama juga dipakai tanpa LLM sebagai baseline **B4** (rantai jumlah parsial). Pada A8, α = 0 identik dengan B4 dan α = 1 identik dengan A1F (LLM saja), jadi kurva α menunjukkan kontribusi masing-masing. **Uji transfer** menjadi uji kunci: KG dibangun dari NHANES (AS), lalu dievaluasi pada mahasiswa Meksiko dan Bangladesh. Di sana tabel KG bisa salah, dan LLM, yang tahu konteks negara dari persona, berpeluang menambah nilai.
+Perbedaan nyata sekitar 3 kali lipat menyusut menjadi sekitar 1,7 kali, dan urutan Meksiko–Bangladesh terbalik.
+
+**Ide.** Paper ini terdiri dari dua bagian:
+1. **Diagnosis:** pada 6 negara dan 8 sampel nyata dengan data per item, apakah responden simulasi LLM mempertahankan perbedaan antar-populasi pada tingkat keparahan, urutan, profil item, dan item 9?
+2. **Perbaikan:** apa yang bisa mengembalikan perbedaan itu?
+   - pengetahuan di prompt (A4F, A7, A7b),
+   - pengetahuan di tahap decoding (A8 dengan KG),
+   - fine-tuning pada satu negara (A6),
+   - sampel kecil dari populasi target (copula, B4, A8 dengan KG target).
 
 ## 2. Landasan previous work
 
@@ -91,73 +99,109 @@ Paper ini membandingkan **tiga titik injeksi** pengetahuan KG ke LLM pada backbo
 | Lopez-Paz & Oquab 2017, ICLR | C2ST. |
 | Tinjauan sistematis evaluasi data tabular sintetis (arXiv 2504.18544) | Taksonomi fidelity, utility, privacy. |
 
-### 2.7 Posisi kebaruan
+### 2.7 Kesesuaian budaya dan flattening pada LLM
+
+| Studi | Relevansi |
+|---|---|
+| *Cultural Divergence Preservation* (arXiv 2609.29928, preprint) | Mendefinisikan "flattening" (perbedaan antar-negara menyusut) dan "caricature" (membesar). Menunjukkan JSD dan metrik fidelity biasa tidak menangkapnya. Metriknya dipakai di sini. Penulisnya juga mengingatkan bahwa perbedaan negara bercampur dengan tahun survei, terjemahan, gaya respons, dan komposisi sampel. |
+| *Nature Human Behaviour* 2026, 74 negara | Respons simulasi LLM adalah proxy lemah untuk preferensi ekonomi; perbedaan budaya gagal ditangkap, terutama di negara berpendapatan rendah. |
+| AlKhamissi et al. 2024 (arXiv 2402.13231); EMNLP 2025 | Jawaban LLM lebih dekat ke negara Barat. |
+| Wang, Morgenstern & Dickerson (arXiv 2402.01908) | LLM meratakan kelompok identitas. |
+| Matching-LLM (arXiv 2411.01582) | Data survei historis sebagai jangkar memperbaiki sebagian perbedaan antar-negara. Analog dengan perbaikan "sampel target kecil". |
+| Lukauskas & Šarkauskaitė 2026 | Instrumen yang diterjemahkan butuh uji invariansi pengukuran. |
+| Invariansi PHQ-9 lintas negara: empat negara Eropa (PMC8886334); mahasiswa kedokteran sembilan negara (PubMed 42863429) | PHQ-9 mencapai invariansi pada sampel manusia, jadi perbedaan antar-negara di data nyata bisa ditafsirkan. |
+
+### 2.8 Data sintetis dengan data sangat sedikit
+
+| Studi | Relevansi |
+|---|---|
+| CLLM, Seedat et al. ICML 2024 | LLM + kurasi mengungguli generator lain pada n < 100. Pilot kita menunjukkan sebaliknya untuk PHQ-9. |
+| JMIR AI 2025 (e65729) | Copula dan synthpop mengungguli deep learning di berbagai ukuran sampel. |
+| JMIR 2026 (e88678) | Resampling sederhana menyamai generator kompleks pada n = 50–350. |
+| *Valid Survey Simulations with Limited Human Data* (arXiv 2510.11408; ACL 2026); Ludwig et al. (NBER) | Sampel manusia kecil untuk mengoreksi LLM, tetapi pada estimasi agregat, bukan data tingkat responden. |
+| Meister et al. NAACL 2025; arXiv 2607.25292 | LLM bisa menyebutkan distribusi tetapi tidak bisa mengambil sampel darinya. Menjelaskan kegagalan pengetahuan di prompt (A4F, A7, A7b). |
+
+### 2.9 Posisi kebaruan
 
 Sejauh penelusuran ini, belum ada studi yang:
-1. memakai **KG terstruktur sebagai prior populasi** untuk responden kuesioner simulasi LLM;
-2. membandingkan **titik injeksi** KG (prompt statis, retrieval dinamis per item, decoding) pada backbone dan KG yang sama;
-3. **mengisolasi kontribusi LLM** dengan baseline yang memakai KG yang sama tanpa LLM (B4), plus kurva α di antara keduanya;
-4. menguji **transfer** KG ke populasi yang tidak dipakai membangunnya;
-5. menilai hasilnya dengan **rasio item 9 kondisional**, **TSTR + kalibrasi**, dan **baseline statistik** (copula, GRM) dengan data sumber yang sama.
+1. menguji **flattening lintas negara untuk tingkat keparahan kesehatan mental** pada responden simulasi LLM. Semua studi kesesuaian budaya di atas membahas opini, nilai, atau preferensi ekonomi;
+2. melakukannya **di tingkat item**, termasuk item 9, yang prevalensinya bervariasi 5–62% antar-sampel nyata kita;
+3. membandingkan **jalur perbaikan** (pengetahuan di prompt, di decoding, fine-tuning, sampel target kecil) pada backbone yang sama;
+4. memberi **panduan praktis**: berapa sampel target minimal yang dibutuhkan, dan apakah LLM masih berguna pada n itu;
+5. menunjukkan bahwa data PHQ-9 "sintetis" sudah **dipakai sebagai data nyata** (Studi 1).
 
-**Risiko kebaruan:**
-- Sun et al. 2026 sudah menunjukkan masalahnya. Paper ini harus mengutipnya secara eksplisit dan diposisikan sebagai solusi berbasis pengetahuan, bukan penemu masalah.
-- MedKGEval memakai KG untuk pasien simulasi, tetapi untuk dialog. Bedanya perlu dijelaskan.
-- Bidang ini cepat berubah, jadi preprint diunggah saat submit.
+**Risiko kebaruan:** Sun et al. 2026 (hanya AS) dan studi kesesuaian budaya di atas perlu dikutip eksplisit. Klaim kita adalah perluasan ke kesehatan mental, tingkat item, dan perbaikan, bukan penemuan flattening itu sendiri.
 
 ## 3. Pertanyaan riset dan hipotesis
 
-| RQ | Pertanyaan | Hipotesis | Dasar |
-|---|---|---|---|
-| RQ1 | Apakah LLM saja (A1, A1F) mereplikasi pola terlalu seragam pada model open-weight? | H1: laju "not at all" lebih rendah, endorse-semua lebih tinggi, dan rasio variasi > 1 dibanding data nyata. | Sun 2026; Bisbee 2024 |
-| RQ2 | Bagaimana item 9 terdistorsi? | H2: supresi (penolakan, missing) pada mode generasi bebas, atau endorsement berlebih pada mode forced choice. Rasio kondisionalnya di luar rentang 10 sampel nyata. | Villarreal-Zegarra 2026; GenPT; naskah audit |
-| RQ3 | Apakah KG statis di prompt membantu, dan apakah struktur lebih baik dari teks? | H3: A4/A4F memperbaiki marginal tetapi tidak struktur dependensi. A5 (KG acak) tidak membantu. A3 ≈ A2. | Jakobsen 2026; Lukauskas 2026 |
-| RQ4 | Apakah retrieval dinamis per item (A7) lebih baik dari KG statis? | H4: A7 lebih dekat ke data nyata daripada A4F pada rasio item 9 kondisional dan similaritas korelasi residual. | Think-on-Graph |
-| RQ5 | Apa yang ditambahkan LLM di atas KG? | H5: di populasi sumber, B4 (α = 0) setara atau lebih baik dari A8 pada fidelitas, karena tabelnya diestimasi dari populasi itu. Ada α ∈ (0, 1) yang lebih baik dari A1F (α = 1). | PoE; Fan 2024 |
-| RQ6 | Apakah keunggulan itu bertahan di populasi lain? | H6: pada Meksiko dan Bangladesh, A8 dengan α terpilih lebih baik dari B4, karena LLM menyesuaikan jawaban ke konteks persona yang tidak ada di tabel KG. Hasil null tetap dilaporkan. | Argyle 2023; Wang et al. |
-| RQ7 | Bagaimana KG (simbolik) dibanding LoRA (parametrik) dan copula (statistik)? | H7: A6 dan B1 paling dekat ke data nyata di populasi sumber. KG unggul pada transparansi (fakta bisa ditelusuri) dan transfer. | Milano & Marocco 2026; Suh 2025; Lukauskas 2026 |
-| RQ8 | Apakah data yang dihasilkan berguna? | H8: AUC TSTR arm LLM-saja di bawah TRTR dan slope kalibrasinya jauh dari 1. A7/A8 mendekati B4/B1. | Sun 2026 |
+**Bagian A: diagnosis (LLM saja, persona per negara)**
 
-**α untuk A8 dipilih sebelum melihat data evaluasi**:
-- Siklus I (2015–2016, n = 720) disisihkan untuk validasi.
-- KG khusus untuk pemilihan ini (`results/kg_dev`) dibangun hanya dari siklus D–H (n = 4.316).
-- A1F dan A8 dijalankan dengan persona siklus I (`NHANES-val`), lalu `12_select_alpha.py` memilih α dengan C2ST terendah. B4 (α = 0) di-fit dari D–H.
-- Setelah α dibekukan, KG final dibangun ulang dari D–I.
+| RQ | Pertanyaan | Hipotesis |
+|---|---|---|
+| RQ1 | Apakah perbedaan **tingkat** keparahan antar-populasi dipertahankan? | H1: flattening. Kemiringan regresi rerata LLM terhadap rerata nyata per sampel < 1, dan metrik CDP menunjukkan penyusutan. |
+| RQ2 | Apakah **urutan** antar-populasi dipertahankan? | H2: korelasi Spearman antara rerata LLM dan rerata nyata lebih rendah daripada antar-replikasi data nyata di negara yang sama (Bangladesh punya dua sampel). |
+| RQ3 | Apakah **profil item** dipertahankan? | H3: item 9 paling diratakan; profil gejala somatik dan afektif per negara tidak tereproduksi. |
+| RQ4 | Apakah ukuran model atau cara menulis persona mengubah flattening? | H4: model lebih besar (gpt-oss-20B) dan persona dengan konteks negara yang lebih kaya mengurangi flattening, tetapi tidak menghilangkannya. |
 
-Grid α = {0, 0,05, 0,1, 0,25, 0,5, 0,75, 1} dilaporkan lengkap sebagai kurva; α terpilih adalah analisis konfirmatori.
+**Bagian B: perbaikan**
 
-### Eksperimen tambahan: KG dari sampel kecil populasi target (ditambahkan setelah pilot transfer)
+| RQ | Pertanyaan | Hipotesis |
+|---|---|---|
+| RQ5 | Apakah pengetahuan dari satu negara (NHANES) memperbaiki negara lain? Lewat prompt (A4F, A7b), decoding (A8), atau fine-tuning (A6). | H5: tidak ada yang mengembalikan perbedaan antar-negara, karena pengetahuannya dari satu negara. Pengetahuan di prompt bahkan memperburuk fidelitas. |
+| RQ6 | Dengan sampel target kecil (n = 50, 100, 200), generator mana yang terbaik, dan apakah LLM membantu? | H6: copula dari n = 50 mengalahkan semua varian LLM; LLM menambah nilai paling kecil, kalaupun ada. |
+| RQ7 | Apakah data hasil perbaikan berguna untuk melatih model per negara? | H7: TSTR dari generator dengan sampel target mendekati TRTR; LLM saja tidak. |
 
-**Motivasi.** Pada pilot transfer, KG dari NHANES gagal untuk Bangladesh (rerata total nyata 14,4 lawan ~3 di NHANES). Kasus pemakaian yang realistis adalah peneliti yang hanya punya sampel kecil dari populasinya sendiri.
+**Analisis utama:**
+- Flattening: regresi rerata LLM per sampel terhadap rerata nyata, dan metrik CDP.
+- Urutan: Spearman.
+- Fidelitas per sampel: C2ST, rasio item 9 kondisional, profil item.
+- Bagian B memakai desain sampel kecil dari draf 3 (n bertingkat 50 ⊂ 100 ⊂ 200, evaluasi pada sisa data), sekarang diulang untuk setiap negara.
 
-**RQ9.** Berapa ukuran sampel target yang dibutuhkan, dan apakah LLM membantu ketika tabel KG dibangun dari sampel kecil?
-- **H9:** pada n kecil (50–100), A8 dengan KG dari sampel target lebih baik dari copula dan B4 yang di-fit dari sampel yang sama, karena LLM menghaluskan tabel yang kasar. Keunggulan itu menyusut seiring n bertambah.
+Hasil pilot sampel kecil Bangladesh (Bagian 15) sudah mendukung H6: copula C2ST 0,74/0,66/0,64 untuk n = 50/100/200; A8 dengan KG target 0,80/0,74/0,69.
 
-**Desain:**
-- **Sampel kalibrasi:** n ∈ {50, 100, 200}, bertingkat (50 ⊂ 100 ⊂ 200), diambil acak dari sampel target. Evaluasi memakai sisa responden, yang sama untuk semua n. Seed berbeda dipakai sebagai replikasi.
-- **Tabel KG sampel kecil:** sel dipakai bila berisi ≥ 5 responden, dengan shrinkage 10 pseudo-count ke arah marginal item.
-- **Pembanding pada n yang sama:** baris kalibrasi yang di-resample, B1 copula, dan B4. Rujukan tanpa data target: B4 dan A8 dengan KG NHANES.
-- **α:** kurva {0,05; 0,1; 0,25; 0,5} dilaporkan per n, karena tidak ada data validasi target terpisah pada n kecil.
+## 4. Struktur paper
 
-**Literatur:** sejalan dengan kombinasi LLM dan sampel manusia kecil, misalnya *Valid Survey Simulations with Limited Human Data* (arXiv 2510.11408), fine-tuning + PPI (arXiv 2511.19486), dan Ludwig et al. (NBER). Bedanya, studi-studi itu mengoreksi estimasi agregat, sedangkan di sini yang dihasilkan adalah data tingkat responden.
-
-**Implementasi:** `13_small_sample.py build|evaluate`; KG di `results/kg_cal/<populasi>_n<k>`.
-
-## 4. Struktur paper (audit dilebur)
-
-- **Studi 1 (motivasi, singkat):** dataset PHQ-9 publik yang mengaku sintetis gagal pada uji item 9 kondisional, dan label severity dari item bersifat tautologis. Satu tabel dan satu gambar, detail di lampiran.
-- **Studi 2 (utama):** KG tiga lapisan dan tiga titik injeksi (Bagian 5–9).
-- Rilis: toolkit `phqaudit`, KG (JSON-LD + Turtle, dengan hash), adapter LoRA, prompt, dan seluruh output mentah.
+- **Studi 1 (motivasi, singkat):** dataset PHQ-9 "sintetis" di Mendeley gagal pada uji item 9 kondisional dan sudah dipakai sebagai data nyata. Isinya dari naskah audit: satu tabel, satu gambar, detail di lampiran.
+- **Studi 2 (diagnosis):** flattening lintas negara pada 6 negara dan 8 sampel (RQ1–RQ4).
+- **Studi 3 (perbaikan):** pengetahuan dari satu negara lawan sampel target kecil (RQ5–RQ7).
+- Rilis: toolkit `phqaudit`, prompt, KG, adapter LoRA, dan seluruh output mentah. Data nyata tidak didistribusikan ulang kecuali lisensinya mengizinkan.
 
 ## 5. Data referensi
 
-| Peran | Dataset | Catatan |
-|---|---|---|
-| **Sumber**: KG, LoRA, B0–B4 | NHANES 2005–2016 (siklus D–I), usia 18–25, n = 5.036 | Ada data tidur (`SLD010H`/`SLD012`). 10% disisihkan untuk validasi (memilih α). |
-| **Evaluasi in-distribution** | NHANES 2017–2018 + 2021–2023 (J, L), usia 18–25, n = 1.238 | Siklus yang tidak dipakai membangun KG. |
-| **Evaluasi transfer** | Mahasiswa Meksiko, Bangladesh | KG dan LoRA tidak pernah melihat data ini. |
-| **Anchor negatif** | Mendeley v3, v4 (sintetis) | Dari Studi 1. |
-| **Rentang "realistis"** | 10 sampel nyata dari naskah audit | Ambang ditetapkan sebelum melihat hasil. |
+**Sampel nyata dengan data PHQ-9 per item** (dicek 2026-12-12):
+
+| Negara | Sumber | n | Populasi | Rerata total | Item 9 ≥ 1 | Jenis kelamin / usia | Lisensi / akses | Status |
+|---|---|---|---|---|---|---|---|---|
+| AS | NHANES 2017–2023 (J, L) | 1.238 (18–25) | Dewasa muda, populasi umum | 4,7 | 9% | ya / ya | domain publik | dipakai |
+| Brasil | PNS 2019 (IBGE), N010–N018 | 9.516 (18–25) dari 90.846 | Dewasa muda, survei rumah tangga | 3,2 | 5% | C006 / C008 | data publik IBGE, unduh bebas | sudah diunduh dan dicek |
+| Meksiko | figshare 1305817 | 771 | Mahasiswa kedokteran swasta, 2014 | 7,2 | 9% | ya / ya | CC BY 4.0 | dipakai |
+| Inggris | Akram et al. 2023, *Sci Data*; figshare 24052236 | 1.408 | Mahasiswa | 10,2 | 29% | ya / ya (18–56) | **lisensi tidak tercantum di API figshare, perlu dicek** | sudah diunduh dan dicek |
+| Lithuania | PLOS ONE 2022, 0263027, S1 Dataset | 1.358 | Mahasiswa, 2020–2021 | 9,8 | 30% | ya / ya (18–57) | CC BY 4.0 (PLOS) | sudah diunduh dan dicek |
+| Bangladesh (1) | Syeed et al.; figshare 25771164 | 2.028 | Mahasiswa 15 universitas, kerangka waktu "dalam satu semester" | 14,4 | 62% | ya / kelompok usia | CC BY 4.0 | dipakai |
+| Bangladesh (2) | PLOS ONE 2022, 0269634, S1 Dataset | 677 | Mahasiswa, 2020–2021 (COVID) | 10,7 | 37% | ya / ya (18–29) | CC BY 4.0 (PLOS) | sudah diunduh dan dicek |
+| Kenya | Dryad 10.5061/dryad.6q573n6b9 | 300 | Perempuan muda 18–24 (studi PrEP) | belum | belum | semua perempuan / hanya "di bawah 21" | CC0 (kebijakan Dryad); unduh perlu login | perlu diunduh manual |
+
+**Tidak dipakai:**
+- Jepang (Ito et al. 2015): hanya skor total.
+- Zenodo 20192086: Meksiko, tetapi instrumennya BDI, bukan PHQ-9.
+- figshare 12868154 (Bangladesh n = 476): hanya tabel ringkasan.
+- Mendeley kkzjk253cy: dataset sintetis dari Studi 1.
+- Belum ada data PHQ-9 per item yang terbuka dari Indonesia atau Asia Timur.
+
+**Peran data:**
+
+| Peran | Dataset |
+|---|---|
+| Sumber pengetahuan "satu negara" (KG, LoRA, B0–B4) | NHANES 2005–2016, usia 18–25, n = 5.036 |
+| Evaluasi diagnosis dan perbaikan | 8 sampel di atas |
+| Sampel kalibrasi kecil (Studi 3) | Diambil dari setiap sampel nyata, sisanya untuk evaluasi |
+| Anchor negatif | Mendeley v3, v4 |
+
+**Confound penting:** negara bercampur dengan jenis populasi (mahasiswa lawan umum), tahun (sebagian saat COVID), kerangka waktu item, dan bahasa instrumen. Mitigasinya:
+- Persona memuat informasi yang sama dengan yang diketahui tentang sampelnya: negara, mahasiswa atau bukan, tahun, dan bila relevan masa COVID. Jadi LLM dan data nyata dibandingkan pada deskripsi yang sama.
+- Ada dua sampel Bangladesh sebagai replikasi dalam negara.
+- Ada kontras mahasiswa lawan populasi umum (AS dan Brasil umum; Inggris, Lithuania, dan Bangladesh mahasiswa).
+- Klaimnya dibatasi pada "sampel", bukan "negara".
 
 ## 6. Kondisi generasi
 
@@ -282,13 +326,13 @@ Bandingkan setiap arm dengan TRTR (sumber → evaluasi) dan dengan Mendeley v3/v
 
 Tidak ada subjek manusia baru (data publik dan dide-identifikasi). Tidak ada prompt jailbreak. Forced choice adalah prosedur standar untuk model open-weight dan dilaporkan transparan. Adapter LoRA dirilis dengan lisensi yang membatasi penggunaan klinis.
 
-## 12. Linimasa (mulai 2026-12-11)
+## 12. Linimasa (mulai 2026-12-12)
 
 | Minggu | Kegiatan |
 |---|---|
-| 1 | LoRA selesai; pilot forced choice (A1F, A4F, A6, A7, A8) dan A0 ulang; pilih α; ukur throughput; pra-registrasi OSF. |
-| 2 | Generasi penuh (± 3–4 hari GPU) dan evaluasi fidelitas, item 9, TSTR, transfer. |
-| 3–7 | Penulisan: Studi 1 diringkas, metode KG, hasil, diskusi; preprint saat submit. |
+| 1 | Loader dan persona untuk Inggris, Lithuania, Brasil, Bangladesh (2), dan Kenya; cek lisensi Inggris; pilot diagnosis n = 100 untuk 8 sampel; metrik flattening (CDP); pra-registrasi OSF. |
+| 2 | Run penuh: diagnosis (3 model × 8 sampel) dan perbaikan (sampel kecil × 8 sampel). Perkiraan 3–4 hari GPU. |
+| 3–6 | Penulisan dan preprint. |
 
 ## 13. Risiko
 
@@ -304,13 +348,11 @@ Tidak ada subjek manusia baru (data publik dan dide-identifikasi). Tidak ada pro
 
 ## 14. Target jurnal
 
-Dengan KG sebagai poin utama, framingnya informatika kesehatan dan sistem berbasis pengetahuan:
-- **Utama: *Journal of Biomedical Informatics*** (Elsevier, subscription/hybrid). Scope-nya metode informatika, termasuk KG dan LLM untuk data kesehatan.
-- **Alternatif:** *Artificial Intelligence in Medicine* (Elsevier), atau *Knowledge-Based Systems* (Elsevier) bila kontribusi metodologis KG–LLM ditonjolkan.
-- **Cadangan bila framing kembali ke psikometri:** *Behavior Research Methods* (Springer; template `sn-jnl` sama).
-- **Diamond OA:** *DMLR* atau *Meta-Psychology*.
-
-Catatan: JBI dan AIIM memakai template Elsevier, jadi naskah perlu dipindah dari `sn-jnl`.
+Hanya jurnal subscription/hybrid (lewat jalur non-OA) atau diamond OA:
+- **Utama: *Behavior Research Methods*** (Springer). Responden simulasi adalah isu metode riset perilaku, dan templatenya `sn-jnl`, sama dengan naskah sekarang.
+- **Alternatif:** *Journal of Affective Disorders* (Elsevier) atau *Social Psychiatry and Psychiatric Epidemiology* (Springer) untuk sudut kesehatan mental global; *Journal of Biomedical Informatics* bila bagian perbaikan ditonjolkan.
+- **Diamond OA:** *Meta-Psychology* atau *DMLR*.
+- Dihindari karena gold OA dengan APC: *npj Digital Medicine*, *JMIR Mental Health*.
 
 ## 15. Catatan implementasi (2026-12-11)
 
@@ -442,3 +484,29 @@ Yang ditandai "preprint" belum ditinjau sejawat. Venue, penulis dan angka perlu 
 36. Lopez-Paz D, Oquab M. Revisiting classifier two-sample tests. ICLR 2017.
 37. Critical challenges and guidelines in evaluating synthetic tabular data: A systematic review. arXiv 2504.18544
 38. Kapoor S, Narayanan A. Leakage and the reproducibility crisis in machine-learning-based science. *Patterns* 2023. (sudah di references.bib)
+
+**Kesesuaian budaya, flattening, dan data sedikit** (ditambahkan di draf 4)
+
+39. Cultural divergence preservation: Diagnosing flattening and caricature in LLM-simulated survey populations. arXiv 2609.29928 (preprint; cek penulis)
+40. Simulated responses from large language models are weak proxies for human economic preferences across 74 countries. *Nature Human Behaviour* 2026. https://www.nature.com/articles/s41562-026-02611-4 (cek penulis)
+41. AlKhamissi B, et al. Investigating cultural alignment of large language models. ACL 2024. arXiv 2402.13231
+42. Matching-LLM: Historically anchored synthetic prediction of public opinion and elections. arXiv 2411.01582 (cek penulis)
+43. Meister N, Guestrin C, Hashimoto T. Benchmarking distributional alignment of large language models. NAACL 2025. arXiv 2411.05403
+44. Instruction-tuned language models cannot sample from distributions they can describe. arXiv 2607.25292 (preprint; cek penulis)
+45. Seedat N, Huynh N, van Breugel B, van der Schaar M. Curated LLM: Synergy of LLMs and data curation for tabular augmentation in low-data regimes. ICML 2024 (PMLR 235:44060–44092).
+46. Studi simulasi copula, synthpop, CTGAN, TVAE, dan tabula. *JMIR AI* 2025;e65729. (cek judul dan penulis)
+47. Studi komparatif generator data sintetis pada dataset kesehatan kecil. *JMIR* 2026;e88678. (cek judul dan penulis)
+48. Valid survey simulations with limited human data. arXiv 2510.11408; ACL 2026. (cek penulis)
+49. Ludwig J, et al. Panduan metode LLM untuk ilmu sosial. NBER Summer Institute 2026. (cek judul)
+50. Measurement invariance of the PHQ-9 and GAD-7 across four European countries during the COVID-19 pandemic. PMC8886334. (cek penulis)
+51. Depressive symptoms among medical students: comparing three measures in nine countries. PubMed 42863429. (cek penulis)
+
+**Dataset**
+
+52. Akram U, et al. Prevalence of anxiety, depression, mania, insomnia, stress, suicidal ideation, psychotic experiences, & loneliness in UK university students. *Scientific Data* 2023. doi:10.1038/s41597-023-02520-5. Data: figshare 24052236.
+53. Validity and reliability of the Patient Health Questionnaire scale (PHQ-9) among university students of Bangladesh. *PLOS ONE* 2022. doi:10.1371/journal.pone.0269634 (cek penulis)
+54. Validation of the patient health questionnaire-9 and the generalized anxiety disorder-7 in Lithuanian student sample. *PLOS ONE* 2022. doi:10.1371/journal.pone.0263027 (cek penulis)
+55. Instituto Brasileiro de Geografia e Estatística (IBGE). Pesquisa Nacional de Saúde 2019, microdados (versi 2022-05-25).
+56. Dataset studi PrEP pada perempuan muda di Kenya barat. Dryad. doi:10.5061/dryad.6q573n6b9 (cek judul dan penulis)
+57. López Tavera L, García A. PHQ-9, GAD-7 and Epworth Sleepiness Scale scores of Mexican medical students. figshare. doi:10.6084/m9.figshare.1305817
+58. Syeed et al. Dataset kesehatan mental mahasiswa Bangladesh. figshare. doi:10.6084/m9.figshare.25771164
