@@ -17,6 +17,7 @@ from phqaudit.llm import parse, personas as P, prompts, providers
 
 tests = importlib.import_module("15_decisive_tests")
 local = importlib.import_module("16_local_vs_llm")
+COUNTRY = importlib.import_module("19_borrow_or_measure").COUNTRY
 SHEET_SIZES = [10, 50]
 
 
@@ -82,7 +83,8 @@ def evaluate(run):
             add(s, d, n, f"{model} {test}", h[ITEMS].to_numpy().astype(int), cal)
         if n:
             rng = np.random.default_rng(1000 + d)
-            pool = np.vstack([y[rng.choice(len(y), 300, replace=False)] for p, y in real.items() if p != s])
+            pool = np.vstack([y[rng.choice(len(y), 300, replace=False)] for p, y in real.items()
+                              if COUNTRY.get(p, p) != COUNTRY.get(s, s)])
             add(s, d, n, "local copula, borrowed correlations", local.borrowed_copula(cal, pool).sample(local.N_SYN, d), cal)
             add(s, d, n, "local sheets resampled", cal[rng.integers(0, n, local.N_SYN)], cal)
             try:

@@ -64,7 +64,7 @@ def call(model, prompt, system=None, seed=0, options=None, logprobs=True, top_lo
             time.sleep(2 * (attempt + 1))
 
 
-def run_requests(requests, cache_path, workers=4, keep_logprobs=True, progress_every=50):
+def run_requests(requests, cache_path, workers=4, keep_logprobs=True, progress_every=50, reduce=None):
     # requests: dicts with key, model, prompt (+ system, seed, options, meta).
     cache_path = Path(cache_path)
     cache_path.parent.mkdir(parents=True, exist_ok=True)
@@ -76,6 +76,8 @@ def run_requests(requests, cache_path, workers=4, keep_logprobs=True, progress_e
         out = call(req["model"], req["prompt"], system=req.get("system"),
                    seed=req.get("seed", 0), options=req.get("options"),
                    logprobs=keep_logprobs, format=req.get("format"), think=req.get("think"))
+        if reduce:
+            out = reduce(req, out)  # e.g. keep one token's logprobs instead of all
         if not keep_logprobs:
             out.pop("logprobs", None)
         return {"key": req["key"], "model": req["model"], **(req.get("meta") or {}),
