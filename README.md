@@ -15,24 +15,25 @@ Prismahardi Aji Riyantoko
 
 | Part | Question | Scripts |
 |---|---|---|
-| **Study 1: audit** | Can a published PHQ-9 dataset be trusted? Finds label leakage and a reused synthetic dataset. | `scripts/audit/` (02–05) |
-| **Study 2: sources, pilot** | Which parts of PHQ-9 data can be borrowed, simulated, or must be measured? Seven samples from six countries. | `scripts/sources/` (14–20) |
-| **Study 3: sources, new samples** | Do the pilot results hold in six further samples? Rules fixed in [docs/analysis_plan.md](docs/analysis_plan.md). | `scripts/sources/22_confirmatory.py` |
+| **Study 1: sources, pilot** | Which parts of PHQ-9 data can be borrowed, simulated, or must be measured? Seven samples from six countries. | `scripts/sources/` (14–20) |
+| **Study 2: sources, new samples** | Do the pilot results hold in six further samples? Rules fixed in [docs/analysis_plan.md](docs/analysis_plan.md). | `scripts/sources/22_confirmatory.py` |
 | **Supplement: repair** | Can a knowledge graph or fine-tuning fix LLM respondents? | `scripts/kg_repair/` (06–13) |
+| **Audit** (not part of the article) | Item-level checks of a public PHQ-9 dataset that is described as synthetic in its first versions and as a survey in later ones. | `scripts/audit/` (02–05) |
 
 `scripts/01_download_data.py` fetches the data and `scripts/21_literature_search.py`
 runs the literature search. Script numbers follow the order in which the work was done.
 
 Other folders: `phqaudit/` is the Python package and `tests/` holds the unit tests.
+`secondary/` holds additional analyses that do not change any verdict.
 `data/`, `results/`, and `figures/` are created locally and are not in the repository.
 
 ## Quick start
 
-Study 1 needs only the basic packages:
+The audit needs only the basic packages:
 
 ```bash
 pip install -r requirements.txt     # or requirements-lock.txt for the exact versions used
-python run_audit.py                 # download the data and run Study 1 (~8 min)
+python run_audit.py                 # download the data and run the audit (~8 min)
 ```
 
 The other parts use the packages in `requirements-llm-lock.txt`. Generating LLM respondents
@@ -76,7 +77,7 @@ audit_labels(items=df[items], labels=df["severity"], stored_score=df["total"])
 ## Data
 
 The datasets are **not redistributed** in this repository. `scripts/01_download_data.py`
-fetches the files for Study 1 and Study 2 from their original sources and checks each one
+fetches the files for the audit and Study 1 from their original sources and checks each one
 against the SHA-256 values in `checksums.csv`, which identify the exact files analysed.
 A warning means the source has changed since then.
 
@@ -102,7 +103,7 @@ A warning means the source has changed since then.
 - Young women in western Kenya (supplementary sample). Dryad, CC0, manual download.
   https://doi.org/10.5061/dryad.6q573n6b9
 
-The six samples of Study 3 (Peru, Germany, Poland, China, Sri Lanka, Indonesia) are listed
+The six samples of Study 2 (Peru, Germany, Poland, China, Sri Lanka, Indonesia) are listed
 with their sources in [docs/analysis_plan.md](docs/analysis_plan.md). They are downloaded by
 hand into `data/heldout/`.
 

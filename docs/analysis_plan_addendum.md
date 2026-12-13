@@ -41,3 +41,15 @@ The same analyses are run on the pilot samples first. They do not change any ver
 - The rule "at least 5 of 6 samples" is descriptive. Under equal chances it is met with probability 0.11, so it is not a significance test.
 - A local random sample is unbiased for the sample it is drawn from. Its advantage for severity and item 9 is therefore expected. The question is how large the error of the other sources is in comparison.
 - The results for item 9 concern the tested models, prompts, and answer format. They may reflect safety training more than a representation of the populations.
+
+## 4. Sampling settings of the LLMs (written after the results of the target samples were known)
+
+**This section was written on 13 December 2026, after the verdicts for the six target samples had been computed, and before any answer with the new settings was generated.** It is a sensitivity analysis and does not change any verdict of the plan.
+
+While the code was being checked for the supplement, we noticed that all LLM answers were drawn with the default settings of Ollama: top-k 40 and top-p 0.9. The plan states only a temperature of 1. With top-p 0.9, the least likely answers, which can together hold up to 10% of the probability, are never drawn. This can make all items more uniform, and not only item 9. It may increase the AUC of the LLMs (H5), reduce their differences between samples, and leave correlations undefined (H2).
+
+**Analysis.** The three main models run again with temperature 1, top-p 1, and no top-k limit, on the seven pilot samples and the six target samples: 100 persona-only respondents per sample, and 100 respondents with 10 and with 50 local respondents, one draw each. Personas and local respondents are those of the first draw of the main runs. The default runs are re-analysed with the same first draw only, so that the two settings differ in nothing else but the random seeds. Code: `secondary/24_full_sampling.py`.
+
+**Reported for both settings:** the errors for correlations, severity, and item 9; the number of defined item pairs; the range of item 9 endorsement; the slope of simulated on real means; the standard deviation of the total score; the AUC; and the verdicts of H2, H3b, H4b, and H5 under the same decision rule.
+
+**Interpretation, fixed in advance.** If a verdict changes with full sampling, the claim is limited to the default settings, and the change is stated in the abstract or the main results. If no verdict changes but errors or AUCs become smaller, the size of the change is reported, and the statements on uniformity are worded accordingly.
