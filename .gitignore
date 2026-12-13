@@ -14,8 +14,8 @@ __pycache__/
 .pytest_cache/
 .venv/
 
-# Internal working notes (Indonesian)
-docs/experiment_design.md
+# Documents (the analysis plan and its addendum were added earlier and stay tracked)
+docs/
 
 # Logs, editor and local tool settings
 *.log
