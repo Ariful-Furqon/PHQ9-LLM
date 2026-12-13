@@ -2,7 +2,10 @@
 # --dev builds it from 2005-2014 only (results/kg_dev), for choosing alpha on 2015-2016.
 import argparse
 import json
+import sys
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 
 from phqaudit.data import NHANES_DEV, NHANES_EXTRA

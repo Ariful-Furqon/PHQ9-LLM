@@ -8,6 +8,10 @@ import time
 import numpy as np
 import pandas as pd
 import torch
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 
 from phqaudit.data import ITEMS, NHANES_EXTRA, load_nhanes

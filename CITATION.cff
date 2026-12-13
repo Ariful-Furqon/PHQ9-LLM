@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "What must be measured locally in PHQ-9 data? Analysis code and the phqaudit toolkit"
+authors:
+  - given-names: "Muhammad Ariful"
+    family-names: "Furqon"
+  - given-names: "Aida Nur"
+    family-names: "Azizah"
+  - given-names: "Rizky Alfanio"
+    family-names: "Atmoko"
+  - given-names: "Prismahardi Aji"
+    family-names: "Riyantoko"
+repository-code: "https://github.com/Ariful-Furqon/phqaudit"
+license: MIT

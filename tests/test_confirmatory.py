@@ -1,8 +1,5 @@
 # Checks for the confirmatory study code. Uses made-up data only, never the held-out samples.
 import importlib
-import subprocess
-import sys
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -11,8 +8,6 @@ import pytest
 from phqaudit import heldout
 from phqaudit.data import ITEMS
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
 confirm = importlib.import_module("22_confirmatory")
 
 
@@ -47,10 +42,12 @@ def test_verdict_needs_every_sample():
     assert confirm.verdict(pd.Series([1.0] * 5 + [np.nan]), pd.Series([2.0] * 6), 6)["verdict"] == "not evaluable"
 
 
-def test_heldout_is_locked_without_registration():
-    for extra in ([], ["--registered", "https://example.com/abcde"]):
-        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "22_confirmatory.py"), "analyse", *extra], capture_output=True, text=True)
-        assert r.returncode == 1 and "locked" in r.stderr
+def test_heldout_is_locked_until_committed(monkeypatch):
+    monkeypatch.setattr(confirm, "git", lambda *a: " M docs/analysis_plan.md")
+    with pytest.raises(SystemExit, match="locked"):
+        confirm.check_committed()
+    monkeypatch.setattr(confirm, "git", lambda *a: "")
+    confirm.check_committed()
 
 
 def test_requests_for_made_up_targets():

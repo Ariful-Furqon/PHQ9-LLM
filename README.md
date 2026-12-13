@@ -1,36 +1,53 @@
-# PHQ Audit
+# What must be measured locally in PHQ-9 data?
 
-Code for *Beyond accuracy: label leakage and data validity in machine-learning
-classification of PHQ-9 depression severity* (manuscript in preparation).
+Code for a study of three ways to obtain item-level PHQ-9 data for a population
+that has no large survey: simulate respondents with a large language model (LLM),
+borrow information from other populations, or measure a small local sample
+(manuscript in preparation).
 
-Machine-learning studies that classify depression severity from PHQ-9 responses
-often report accuracies near 100%. This repository audits why:
+The study compares these sources for each part of the data: the correlations between
+items, overall severity, and the prevalence of suicidal ideation (item 9).
 
-1. **Scoring-rule leakage.** PHQ-9 severity labels are a fixed function of the
-   item sum, so predicting them from the items is tautological: the published
-   scoring rule is already 100% accurate.
-2. **Data validity.** A reused public dataset (Mendeley "PHQ-9 Student
-   Depression Dataset", doi:10.17632/kkzjk253cy) describes itself as synthetic in
-   versions 1–4 and as a supervised survey from version 5. In every version with
-   item scores, item 9 (thoughts of death or self-harm) is endorsed as often as the
-   other items at the same overall severity, which no real sample shows (eight NHANES
-   cycles, students in Mexico and Bangladesh), and the
-   record's content changed between versions under the same DOI.
-3. **Consequences on real data.** Using real PHQ-9 responses from NHANES
-   (ages 18–25, n = 1,238), models trained on the public dataset misestimate
-   screening performance and overestimate risk, and no model meaningfully beats
-   the PHQ-2 sum score.
+**Authors:** Muhammad Ariful Furqon, Aida Nur Azizah, Rizky Alfanio Atmoko,
+Prismahardi Aji Riyantoko
 
-The `phqaudit` package works for any Likert questionnaire dataset
-(PHQ-9, GAD-7, DASS, ...).
+## Parts of the project
+
+| Part | Question | Scripts |
+|---|---|---|
+| **Study 1: audit** | Can a published PHQ-9 dataset be trusted? Finds label leakage and a reused synthetic dataset. | `scripts/audit/` (02–05) |
+| **Study 2: sources, pilot** | Which parts of PHQ-9 data can be borrowed, simulated, or must be measured? Seven samples from six countries. | `scripts/sources/` (14–20) |
+| **Study 3: sources, new samples** | Do the pilot results hold in six further samples? Rules fixed in [docs/analysis_plan.md](docs/analysis_plan.md). | `scripts/sources/22_confirmatory.py` |
+| **Supplement: repair** | Can a knowledge graph or fine-tuning fix LLM respondents? | `scripts/kg_repair/` (06–13) |
+
+`scripts/01_download_data.py` fetches the data and `scripts/21_literature_search.py`
+runs the literature search. Script numbers follow the order in which the work was done.
+
+Other folders: `phqaudit/` is the Python package, `tests/` holds the unit tests, and
+`docs/experiment_design.md` is the working design document (in Indonesian). `data/`,
+`results/`, `figures/`, and `manuscript/` are created locally and are not in the repository.
 
 ## Quick start
 
+Study 1 needs only the basic packages:
+
 ```bash
-pip install -r requirements.txt   # or requirements-lock.txt for the exact versions used
-python run_all.py          # download data and run all analyses (~8 min)
-python -m pytest tests     # unit tests for the audit toolkit
+pip install -r requirements.txt     # or requirements-lock.txt for the exact versions used
+python run_audit.py                 # download the data and run Study 1 (~8 min)
 ```
+
+The other parts use the packages in `requirements-llm-lock.txt`. Generating LLM respondents
+also needs [Ollama](https://ollama.com) and a GPU (an RTX 5090 Laptop with 24 GB was used).
+
+```bash
+pip install -r requirements-llm-lock.txt
+python -m pytest tests
+python scripts/sources/15_decisive_tests.py run --models qwen2.5:7b-instruct-fp16
+python scripts/sources/22_confirmatory.py flow    # exclusions per new sample
+```
+
+The usage of each script is given in the comment at its top. `22_confirmatory.py` does not
+open the new samples until the analysis plan and code are committed.
 
 ## Using the toolkit on your own data
 
@@ -60,8 +77,8 @@ audit_labels(items=df[items], labels=df["severity"], stored_score=df["total"])
 ## Data
 
 The datasets are **not redistributed** in this repository. `scripts/01_download_data.py`
-fetches them from their original sources and checks each file against the SHA-256
-values in `checksums.csv`, which identify the exact files analysed in the paper.
+fetches the files for Study 1 and Study 2 from their original sources and checks each one
+against the SHA-256 values in `checksums.csv`, which identify the exact files analysed.
 A warning means the source has changed since then.
 
 - Miraz, M. A. I. A. (2025). *PHQ-9 Student Depression Dataset*, versions 1–6
@@ -75,9 +92,22 @@ A warning means the source has changed since then.
 - Syeed, M. et al. (2024). *MHP (Anxiety, Stress, Depression) Dataset of University
   Students* (file Depression.csv). Figshare, CC BY 4.0.
   https://doi.org/10.6084/m9.figshare.25771164.v1
+- Akram, U. et al. (2023). United Kingdom students. Figshare, file not redistributed.
+  https://doi.org/10.6084/m9.figshare.24052236
+- Lithuanian students (2022). PLOS ONE, S1 Dataset, CC BY 4.0.
+  https://doi.org/10.1371/journal.pone.0263027
+- Bangladeshi students, second sample (2022). PLOS ONE, supplementary dataset, CC BY 4.0.
+  https://doi.org/10.1371/journal.pone.0269634
+- IBGE. *Pesquisa Nacional de Saúde 2019* (Brazil). Public microdata.
+  https://ftp.ibge.gov.br/PNS/2019/Microdados/
+- Young women in western Kenya (supplementary sample). Dryad, CC0, manual download.
+  https://doi.org/10.5061/dryad.6q573n6b9
 
-NHANES analyses are unweighted; they describe model behaviour on real responses,
-not population prevalence.
+The six samples of Study 3 (Peru, Germany, Poland, China, Sri Lanka, Indonesia) are listed
+with their sources in [docs/analysis_plan.md](docs/analysis_plan.md). They are downloaded by
+hand into `data/heldout/`.
+
+Analyses are unweighted. They describe the respondents in each file, not national populations.
 
 ## License
 

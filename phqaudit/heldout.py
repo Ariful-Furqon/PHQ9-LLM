@@ -1,5 +1,5 @@
-# Loaders for the six held-out samples of the confirmatory study (docs/osf_preregistration_draft.md).
-# Do not summarise PHQ-9 answers from these files before the plan is registered.
+# Loaders for the six held-out samples of the confirmatory study (docs/analysis_plan.md).
+# Do not summarise PHQ-9 answers from these files before docs/analysis_plan.md is committed.
 import tempfile
 import zipfile
 from pathlib import Path

@@ -1,19 +1,22 @@
-# Confirmatory study, following docs/osf_preregistration_draft.md. Held-out samples need the OSF link; --pilot does not.
+# Confirmatory study, following docs/analysis_plan.md. Held-out samples need the plan and code committed; --pilot does not.
 #   flow:     exclusions per held-out sample (counts only, no PHQ-9 results)
 #   run:      generate LLM respondents;   analyse: errors, decisions and secondary results
-# Usage: 22_confirmatory.py run --registered https://osf.io/abcde --models qwen2.5:7b-instruct-fp16 ...
+# Usage: 22_confirmatory.py run --models qwen2.5:7b-instruct-fp16 ...
 #        22_confirmatory.py analyse --pilot --runs decisive local_prompt   (test on pilot samples)
 import argparse
 import importlib
 import json
-import re
 import subprocess
 import warnings
 from datetime import datetime, timezone
 
 import numpy as np
 import pandas as pd
-from _common import RESULTS
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from _common import RESULTS, ROOT
 from joblib import Parallel, delayed
 from scipy import stats
 
@@ -259,6 +262,17 @@ def equivalent_n(err):
 
 
 # ---------------------------------------------------------------- steps
+def git(*a):
+    return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
+
+
+def check_committed():
+    # The plan and code must be in git before held-out results exist, so that their date is on record.
+    changed = git("status", "--short", "--", "docs/analysis_plan.md", "scripts", "phqaudit")
+    if changed:
+        raise SystemExit("Held-out samples are locked: commit the plan and code first, or use --pilot.\n" + changed)
+
+
 def load(pilot):
     if pilot:
         return {s: load_sample(s) for s in SAMPLES}
@@ -266,8 +280,7 @@ def load(pilot):
 
 
 def stamp(args, folder):
-    git = lambda *a: subprocess.run(["git", *a], capture_output=True, text=True).stdout.strip()
-    info = {"registered": args.registered, "commit": git("rev-parse", "HEAD"), "uncommitted": git("status", "--short"),
+    info = {"commit": git("rev-parse", "HEAD"), "uncommitted": git("status", "--short"),
             "time": datetime.now(timezone.utc).isoformat(timespec="seconds"), "step": args.step, "models": args.models}
     with (folder / "provenance.jsonl").open("a", encoding="utf-8") as f:
         f.write(json.dumps(info) + "\n")
@@ -332,7 +345,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("step", choices=["flow", "run", "analyse"])
     ap.add_argument("--pilot", action="store_true", help="use pilot samples instead of held-out samples")
-    ap.add_argument("--registered", help="link to the OSF registration; required for held-out samples")
     ap.add_argument("--run", default="confirmatory")
     ap.add_argument("--runs", nargs="+", help="caches to analyse (default: --run)")
     ap.add_argument("--models", nargs="+", default=[])
@@ -347,8 +359,8 @@ if __name__ == "__main__":
     if args.step == "flow":
         print(pd.DataFrame({s: heldout.load_heldout(s)[1] for s in heldout.HELDOUT}).T.to_string())
         raise SystemExit
-    if not args.pilot and not re.fullmatch(r"https://(osf\.io|doi\.org/10\.17605/osf\.io)/[a-z0-9]{5}/?", args.registered or "", re.I):
-        raise SystemExit("Held-out samples are locked: give the OSF registration link with --registered, or use --pilot.")
+    if not args.pilot:
+        check_committed()
     name = ("pilot_" if args.pilot else "") + args.run
     args.runs = args.runs or [name]
     folder = RESULTS / name

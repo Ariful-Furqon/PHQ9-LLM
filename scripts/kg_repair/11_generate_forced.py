@@ -6,6 +6,9 @@ from pathlib import Path
 import argparse
 
 import numpy as np
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 
 from phqaudit.kg import build, retrieve

@@ -1,7 +1,10 @@
 import numpy as np
 import pandas as pd
 from scipy import stats
+import sys
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 from phqaudit.data import (EXTERNAL_FILES, ITEMS, NHANES_CYCLES, NHANES_EXTRA, load_external,
                            load_nhanes, phq_total)

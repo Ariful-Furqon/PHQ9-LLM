@@ -3,7 +3,10 @@ from functools import partial
 import numpy as np
 import pandas as pd
 from sklearn.metrics import roc_auc_score
+import sys
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import FIGURES, REAL, RESULTS, SYNTHETIC, V4, load_all
 from phqaudit import plots
 from phqaudit.data import phq_binary, rest_binary

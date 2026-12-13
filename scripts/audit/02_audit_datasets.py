@@ -1,6 +1,9 @@
 import numpy as np
 import pandas as pd
+import sys
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import FIGURES, REAL, REAL_CYCLES, RESULTS, V3, V4, V5, load_all
 from phqaudit import plots
 from phqaudit.data import ITEMS, TEXT_ITEMS, load_mendeley, phq_total

@@ -265,9 +265,6 @@ def test_pns_items_are_reordered_to_phq9():
 
 
 def test_flattening_slope_detects_lost_differences():
-    import sys
-    from pathlib import Path
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
     from importlib import import_module
     across = import_module("14_flattening").across
     real = np.array([3.0, 5.0, 10.0, 14.0])

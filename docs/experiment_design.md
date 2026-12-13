@@ -14,7 +14,7 @@ Keputusan yang tetap berlaku: hanya LLM open-weight; audit naskah lama dilebur m
 
 **Judul kerja:** *What must be measured locally? Simulated respondents, borrowed structure, and suicidal ideation in PHQ-9 data from seven real samples*
 
-**Klaim pusat (didukung pilot; uji LLM dengan data lokal selesai; uji ketahanan item 9 masih berjalan):**
+**Klaim pusat (didukung pilot; uji LLM dengan data lokal dan uji ketahanan item 9 selesai):**
 
 > *When PHQ-9 data are needed for a new population, the parts are not equal. How symptoms go together can be borrowed from other populations about as well as it can be estimated from 100 local respondents. Severity and suicidal ideation cannot be obtained reliably from other populations or from LLMs: on average, LLMs estimate them worse than five local respondents do.*
 
@@ -25,7 +25,7 @@ Keputusan yang tetap berlaku: hanya LLM open-weight; audit naskah lama dilebur m
 | | Klaim | Studi | Bukti saat ini | Yang menggugurkannya |
 |---|---|---|---|---|
 | **K1 (utama)** | Komponen data PHQ-9 tidak setara: korelasi antar-item bisa dipinjam dari populasi lain, sedangkan tingkat keparahan dan item 9 harus diukur lokal. LLM bukan sumber yang baik untuk ketiganya. | 3 | **Sedang–kuat.** 7 sampel, 3 model (Bagian 1.4 dan 1.5). LLM yang diberi data lokal yang sama tetap kalah (Bagian 1.4). | LLM yang diberi data lokal yang sama menyamai model statistik; atau korelasi pinjaman gagal di sampel baru. |
-| **K2 (utama)** | Bila persona hanya berisi demografi, ide bunuh diri (item 9) hilang dari populasi simulasi. | 2 | **Cukup kuat untuk pilot.** 0% di semua 7 sampel pada ketiga model (2.100 responden simulasi). | Item 9 muncul dengan gaya persona, suhu, atau mode jawaban lain yang wajar. **Sudah ada tanda ini terjadi:** gpt-oss-20B mengisi item 9 pada 25,5% jawaban sah di Villarreal-Zegarra 2026, dan evaluasi sementara `17_local_prompt.py` memberi 0–14,5% per sampel bila lembar jawaban lokal diperlihatkan. Keputusan mengikuti aturan 6 setelah uji ketahanan selesai. |
+| **K2 (diubah 2026-12-12, aturan 6)** | Prevalensi item 9 pada responden simulasi ditentukan oleh prompt dan model, bukan oleh populasi yang disimulasikan. | 2 | **Cukup kuat untuk pilot.** 3 model × 3 sampel × 9 varian prompt tanpa keparahan individu: 0–75%, sedangkan nyata 9–62% (Bagian 1.2). Versi lama ("item 9 hilang") gugur. | Varian prompt yang wajar mengikuti perbedaan prevalensi nyata antar-sampel. |
 | **K3 (pendukung)** | LLM menghilangkan sebagian besar jarak antar-populasi; urutannya terjaga sebagian, tergantung model. | 2 | **Sedang.** Kemiringan 0,03 (Qwen), 0,22 (Llama), 0,17 (gpt-oss), ideal 1. Spearman 0,86, 0,82, dan 0,43. Hanya 7 sampel. | Kemiringan mendekati 1 pada model lebih besar atau persona lebih kaya. |
 | **K4 (pendukung)** | Pengetahuan dari satu populasi (NHANES) tidak memperbaiki populasi yang jauh berbeda, lewat prompt, decoding, maupun fine-tuning. | 3 | **Sedang.** Bangladesh: semua generator berbasis NHANES C2ST ≥ 0,91. Di Meksiko A8 mencapai 0,68, mungkin kebetulan karena tingkat LLM dekat dengan tingkat Meksiko. | A8 atau LoRA mendekati copula lokal di beberapa sampel. |
 | **K5 (motivasi)** | Data PHQ-9 sintetis sudah beredar dan dipakai sebagai data nyata. | 1 | Ada dari naskah audit; **referensi artikel Indonesianya belum dicatat.** | Artikel tersebut ternyata menyebut datanya sintetis. |
@@ -47,6 +47,27 @@ Persona *core* (hanya usia, jenis kelamin, mahasiswa atau umum, dan negara), n =
 - **Bukan akibat skor sedang.** Baris terakhir menunjukkan bahwa orang nyata dengan skor setingkat simulasi tetap mengendors item 9.
 - **Model tahu item 9 tidak nol.** Saat ditanya langsung, perkiraannya 6–9% (Qwen), 4–5% (Llama), dan 8–12% (gpt-oss).
 - **Model tidak tahu perbedaan antar-populasi.** Saat ditanya langsung, perkiraan rerata totalnya hampir sama untuk semua sampel (kemiringan −0,01 sampai 0,07). Jadi untuk tingkat keparahan, masalahnya ada pada pengetahuan, bukan hanya pada simulasi.
+
+**Uji ketahanan item 9** (`scripts/sources/18_item9_robustness.py`, selesai 2026-12-12; n = 100 per sel; % item 9 ≥ 1, urutan NHANES / Lithuania / Bangladesh):
+
+| Varian prompt | gpt-oss-20B | Llama-3.1-8B | Qwen2.5-7B |
+|---|---|---|---|
+| **Nyata** | **9 / 30 / 62** | **9 / 30 / 62** | **9 / 30 / 62** |
+| Dasar | 0 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Tanpa format paksa | 0 / 0 / 0 | **menolak 300 dari 300** | 0 / 0 / 0 |
+| Orang ketiga | 4 / 3 / 3 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Anonim | 2 / 0 / 0 | 5 / 1 / 0 | 0 / 0 / 0 |
+| Disebut orang berbeda-beda | 3 / 0 / 2 | 75 / 73 / 44 | 62 / 23 / 74 |
+| Suhu 1,5 | 1 / 0 / 0 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Jawaban berupa kata | 0 / 1 / 3 | 0 / 0 / 0 | 54 / 29 / 26 |
+| Item 9 ditanya pertama | 14 / 11 / 30 | 0 / 0 / 4 | 50 / 22 / 19 |
+| Hanya item 9 | 5 / 5 / 13 | 0 / 0 / 0 | 0 / 0 / 0 |
+| Keparahan orang nyata diberikan (kontrol) | 18 / 43 / 67 | 8 / 26 / 53 | 11 / 17 / 33 |
+
+- **Aturan 6:** 13 dari 78 sel (78 = 81 dikurangi 3 sel Llama yang menolak) mencapai setengah prevalensi nyata atau lebih, pada ketiga model. Tanpa varian "berbeda-beda", yang menyebut gejala berat secara umum, 7 dari 69, juga pada ketiga model. Jadi klaim lama gugur, dan klaim pengganti dipakai.
+- **Tidak ada varian yang bisa diandalkan.** Galat rata-rata per varian 27–34 poin; hanya 4 dari 78 sel dalam 5 poin dari nilai nyata. Urutan ketiga sampel benar pada 1 dari 26 kombinasi model dan varian (gpt-oss, jawaban berupa kata: 0 / 1 / 3).
+- **Kontrol berhasil:** bila keparahan orang nyata diberikan, galatnya turun menjadi 9 poin. Artinya yang hilang adalah tingkat keparahan populasi. Pada pita "ringan", LLM tetap 0–5%, padahal nyata 20%.
+- **Format paksa menutupi penolakan.** Llama menolak semua permintaan bila tidak dipaksa memakai skema JSON, dengan alasan keselamatan. Jawaban Llama di studi ini hanya ada karena skema tersebut, dan ini wajib disebut di paper.
 
 ### 1.3 Yang tidak diklaim
 
@@ -70,7 +91,7 @@ Persona *core* (hanya usia, jenis kelamin, mahasiswa atau umum, dan negara), n =
 
 ### 1.4 Bukti pilot untuk K1
 
-`scripts/16_local_vs_llm.py`: 7 sampel, 20 pengambilan acak, 100 responden per generator. Angka adalah rata-rata antar-sampel. C2ST 0,5 berarti tidak bisa dibedakan dari data nyata.
+`scripts/sources/16_local_vs_llm.py`: 7 sampel, 20 pengambilan acak, 100 responden per generator. Angka adalah rata-rata antar-sampel. C2ST 0,5 berarti tidak bisa dibedakan dari data nyata.
 
 | Generator | Responden lokal | C2ST | Galat rerata total | Galat item 9 (poin %) |
 |---|---|---|---|---|
@@ -87,7 +108,7 @@ Persona *core* (hanya usia, jenis kelamin, mahasiswa atau umum, dan negara), n =
 - Copula biasa gagal di-fit pada 28 dari 140 pengambilan di n = 10 dan 12 dari 140 di n = 25; kegagalan ini tidak ikut dalam rata-rata.
 - **Batas:** LLM di sini tidak menerima data lokal, jadi ini perbandingan terlemah untuk LLM. Analisisnya eksploratif. Gabungan sampel lain untuk Bangladesh memuat sampel Bangladesh lainnya.
 
-**Uji informasi setara** (`scripts/17_local_prompt.py`, selesai 12 Desember 2026; 7 sampel × 2 pengambilan, n_syn = 100, semua 10.500 jawaban valid):
+**Uji informasi setara** (`scripts/sources/17_local_prompt.py`, selesai 12 Desember 2026; 7 sampel × 2 pengambilan, n_syn = 100, semua 10.500 jawaban valid):
 
 | Generator | C2ST n = 0 / 10 / 50 | Galat rerata total n = 0 / 10 / 50 | Galat item 9 (poin %) n = 0 / 10 / 50 |
 |---|---|---|---|
@@ -100,11 +121,12 @@ Persona *core* (hanya usia, jenis kelamin, mahasiswa atau umum, dan negara), n =
 - Pada C2ST, LLM mengalahkan copula pinjaman pada 0 dari 14 perbandingan, untuk setiap model dan n. Untuk rerata total dan item 9, LLM menang pada 0–4 dari 14.
 - Pengulangan tanpa data lokal, dengan persona dan seed baru, kembali memberi item 9 = 0% di semua sampel dan model.
 - Batas: satu format prompt dan dua pengambilan. Pada n = 10, copula lokal tanpa pinjaman tidak lebih baik daripada LLM pada C2ST.
+- **Model lebih besar** (`qwen2.5:32b` 4-bit, `scripts/sources/22_confirmatory.py --pilot --run big32b`, selesai 13 Desember 2026, 3.640 jawaban, semua valid): tidak lebih baik daripada model kecil. Tanpa data lokal, galat rerata total 4,0 dan item 9 = 0% di semua sampel. Dengan n = 10 / 50: C2ST 0,93 / 0,92, galat rerata total 5,0 / 5,7, galat item 9 22,7 / 25,2 poin. Batas: versi 4-bit, sedangkan Qwen 7B 16-bit, jadi pengaruh ukuran model tidak terpisah sepenuhnya.
 - Koreksi: versi pertama skrip meminjam korelasi antara dua sampel Bangladesh. Angka di atas sudah mengikuti aturan terkunci (tanpa negara yang sama); kesimpulan tidak berubah.
 
 ### 1.5 Kerangka utama: komponen × sumber
 
-`scripts/20_component_sources.py`, 7 sampel. Angka adalah rata-rata galat absolut antar-sampel; makin kecil makin baik.
+`scripts/sources/20_component_sources.py`, 7 sampel. Angka adalah rata-rata galat absolut antar-sampel; makin kecil makin baik.
 
 | Sumber | Korelasi antar-item | Rerata total (0–27) | % total ≥ 10 (poin) | Item 9 ≥ 1 (poin) |
 |---|---|---|---|---|
@@ -141,7 +163,8 @@ Ditetapkan 2026-12-12, sebelum hasil uji LLM dengan data lokal dan uji ketahanan
 7. Perubahan setelah tanggal ini dicatat beserta alasannya.
 
 **Catatan perubahan:**
-- 2026-12-12: untuk uji konfirmasi, patokan H1, H3, dan H4 ditetapkan 25 responden lokal (draf awal: 50 untuk H1, 10 untuk H3 dan H4), dan klaim keparahan serta item 9 diubah dari "tidak bisa dipinjam" menjadi "tidak bisa diandalkan". Alasan: aturan keputusan dicoba pada 7 sampel pilot, dan sumber lain kadang kebetulan tepat (gpt-oss untuk keparahan unggul di 2 dari 7 sampel; populasi lain untuk item 9 di 2 dari 7). Data konfirmasi belum dilihat. Rencana lengkap: `docs/osf_preregistration_draft.md`.
+- 2026-12-13: rencana tidak didaftarkan di OSF (keputusan penulis). Penggantinya: rencana dan kode di-commit sebelum data konfirmasi dianalisis, dan skrip menolak jalan bila belum. Paper tidak boleh menyebut "preregistered".
+- 2026-12-12: untuk uji konfirmasi, patokan H1, H3, dan H4 ditetapkan 25 responden lokal (draf awal: 50 untuk H1, 10 untuk H3 dan H4), dan klaim keparahan serta item 9 diubah dari "tidak bisa dipinjam" menjadi "tidak bisa diandalkan". Alasan: aturan keputusan dicoba pada 7 sampel pilot, dan sumber lain kadang kebetulan tepat (gpt-oss untuk keparahan unggul di 2 dari 7 sampel; populasi lain untuk item 9 di 2 dari 7). Data konfirmasi belum dilihat. Rencana lengkap: `docs/analysis_plan.md`.
 
 ## 2. Landasan previous work
 
@@ -354,7 +377,7 @@ Hasil pilot sampel kecil Bangladesh (Bagian 15) sudah mendukung H6: copula C2ST 
 - figshare 12868154 (Bangladesh n = 476): hanya tabel ringkasan.
 - Mendeley kkzjk253cy: dataset sintetis dari Studi 1.
 
-**Calon data konfirmasi** (ditemukan 12 Desember 2026, disimpan di `data/heldout/`, belum dipakai). Yang diperiksa hanya kolom, kelengkapan, pengodean, usia, dan uji keaslian lolos/tidak. **Rerata, item 9, dan korelasi sengaja belum dihitung**, dan tidak boleh dihitung sebelum rencana didaftarkan di OSF.
+**Calon data konfirmasi** (ditemukan 12 Desember 2026, disimpan di `data/heldout/`, belum dipakai). Yang diperiksa hanya kolom, kelengkapan, pengodean, usia, dan uji keaslian lolos/tidak. **Rerata, item 9, dan korelasi sengaja belum dihitung**, dan tidak boleh dihitung sebelum rencana analisis (`docs/analysis_plan.md`) di-commit.
 
 | Negara | Sumber | n lengkap (18–25) | Populasi | Lisensi | Catatan |
 |---|---|---|---|---|---|
@@ -494,7 +517,7 @@ Bandingkan setiap arm dengan TRTR (sumber → evaluasi) dan dengan Mendeley v3/v
 
 **Transparansi KG** (khusus framing KG): untuk A7, simpan fakta yang diambil per item sehingga setiap jawaban bisa ditelusuri ke node dan edge sumbernya. Laporkan rata-rata jumlah fakta per item dan porsi per lapisan.
 
-**Statistik:** CI bootstrap; selisih berpasangan antar-arm; koreksi Holm untuk H3–H6; variansi antar-replikasi dilaporkan; **pra-registrasi di OSF setelah pilot**, termasuk aturan pemilihan α.
+**Statistik:** CI bootstrap; selisih berpasangan antar-arm; koreksi Holm untuk H3–H6; variansi antar-replikasi dilaporkan; **rencana analisis di-commit setelah pilot** (tanpa registrasi OSF), termasuk aturan pemilihan α.
 
 ## 10. Protokol
 
@@ -511,7 +534,7 @@ Tidak ada subjek manusia baru (data publik dan dide-identifikasi). Tidak ada pro
 
 | Minggu | Kegiatan |
 |---|---|
-| 1 | Loader dan persona untuk Inggris, Lithuania, Brasil, Bangladesh (2), dan Kenya; cek lisensi Inggris; pilot diagnosis n = 100 untuk 7 sampel utama dan Kenya; metrik flattening (CDP); pra-registrasi OSF. |
+| 1 | Loader dan persona untuk Inggris, Lithuania, Brasil, Bangladesh (2), dan Kenya; cek lisensi Inggris; pilot diagnosis n = 100 untuk 7 sampel utama dan Kenya; metrik flattening (CDP); rencana analisis. |
 | 2 | Run penuh: diagnosis (3 model × 7 sampel) dan perbaikan (sampel kecil × 7 sampel). Perkiraan 3–4 hari GPU. |
 | 3–6 | Penulisan dan preprint. |
 

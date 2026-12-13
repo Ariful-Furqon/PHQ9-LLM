@@ -1,6 +1,6 @@
 # What must be measured locally? Simulated respondents, borrowed structure, and suicidal ideation in PHQ-9 data: a confirmatory test in six new samples
 
-**DRAFT, not registered.** Items in **[brackets]** must be completed before registration. The headings follow the OSF Preregistration form.
+**Analysis plan, written before any PHQ-9 result from the six target samples was examined.** It is not registered in a public registry. Its date is the date of the git commit that contains it, and the analysis script refuses to open the target samples until this file and the code are committed. The paper must not describe the study as preregistered.
 
 ## Study information
 
@@ -58,11 +58,11 @@ Two parts are the most likely to fail. One is H4b. The LLMs gave item 9 ≥ 1 in
 
 ### Existing data
 
-Registration prior to analysis of the data.
+The data exist and were downloaded before this plan was completed, but their PHQ-9 results have not been analysed.
 
 ### Explanation of existing data
 
-All target datasets are public and were downloaded on 12 December 2026. Before registration we examined only:
+All target datasets are public and were downloaded on 12 December 2026. Before committing this plan we examined only:
 
 - column names, number of complete records, response codes, and the distribution of sex and range of age;
 - whether the stored PHQ-9 total, where present, equals the sum of the items;
@@ -70,7 +70,7 @@ All target datasets are public and were downloaded on 12 December 2026. Before r
 
 We have not computed or viewed PHQ-9 means, item distributions, item 9 prevalence, or correlations in these datasets. An AI assistant (Claude, Anthropic) ran these checks and helped to draft this plan and the code.
 
-**[Authors to confirm: have you read published results from any of these six datasets? If so, name the dataset and what you know. National PHQ-9 results from ENDES Peru are published.]**
+M. A. Furqon and A. N. Azizah had not read published PHQ-9 results from any of these six datasets when the plan was written. **[R. A. Atmoko and P. A. Riyantoko joined later: confirm the same for them, or state what they had read.]** The AI assistant read parts of the dataset descriptions to check the sampling and coding; these did not include PHQ-9 results.
 
 ### Data sources
 
@@ -110,9 +110,9 @@ Per LLM we generate:
 | Peru | Map items 1–9 to QS700A, B, C, D, E, I, F, G, H. **The order differs from the standard PHQ-9:** H is suicidal ideation and I is feeling bad about oneself. Response options are worded as day ranges (1–6, 7–11, 12 or more). |
 | Germany | Items are coded 1–4, with 0 for missing; subtract 1. |
 | China | Keep records with `include == 1`, the data authors' own quality flag. |
-| All | Keep records with nine valid answers, age 18 or over, and sex recorded as man or woman, because the persona text needs both. The number excluded is reported. |
+| All | Keep records with nine valid answers, age 18 or over, and, where the sex codes are documented, sex recorded as man or woman, because the persona text needs it. The number excluded is reported. |
 
-Sex codes: Peru 1 = man, 2 = woman; Indonesia 1 = man, 2 = woman; China 1 = man, 2 = woman; Sri Lanka M/F. **[Germany (1, 2, 3) and Poland (0, 1) are not documented in the files: confirm from the codebooks.]** If a code cannot be confirmed, the persona text for that sample omits sex and no record is excluded on sex.
+Sex codes: Peru 1 = man, 2 = woman; Indonesia 1 = man, 2 = woman; China 1 = man, 2 = woman; Sri Lanka M/F. The sex codes for Germany (1, 2, 3) and Poland (0, 1) are not documented in the files. For these two samples the persona text omits sex, and no record is excluded on sex.
 
 Survey weights are not used. The target is the set of respondents in each file, not the national population.
 
@@ -188,7 +188,7 @@ For reference, if each source were equally likely to win in each sample, 5 or mo
 
 ### Larger model (secondary)
 
-We also plan to run one larger model, `qwen2.5:32b` **[confirm model, quantization, and that it runs on the available hardware]**. It comes from the same family as the 7B model, which helps to separate model size from model family. It receives the persona-only run, and the local-data run with *n* = 50 and 2 draws. It is reported separately and does not change the decisions above. If generation takes longer than 30 seconds per request in a speed test on pilot samples, this part is dropped and the reason is reported.
+We also run one larger model, `qwen2.5:32b`, in the 4-bit version distributed by Ollama. In a speed test on pilot samples it ran fully on the GPU at about 3–7 seconds per request. It comes from the same family as the 7B model, which helps to separate model size from model family. It receives the persona-only run, and the local-data run with *n* = 50 and 2 draws. It is reported separately and does not change the decisions above. On the seven pilot samples (3,640 requests, all valid, finished 13 December 2026) the larger model was not better than the smaller ones. Its simulated respondents had a mean severity error of 4.0 points, against 2.7–3.0 for the three main models, and item 9 was 0% in every sample. With 50 local respondents in the prompt, its mean C2ST AUC was 0.92, against 0.59 for the copula with borrowed correlations, and its errors were 5.7 points for severity and 25.2 percentage points for item 9. Under the decision rule it would support H2, H3b, H4b, and H5 (6 of 7 samples for H3b, 7 of 7 for the others). Because the larger model is 4-bit and the 7B model is 16-bit, the comparison between them does not isolate model size.
 
 ### Data exclusion and missing data
 
@@ -196,7 +196,7 @@ No exclusions beyond those under *Data preparation*. Records with any missing PH
 
 ### Exploratory analyses
 
-Anything not described here is labelled exploratory. This includes the sensitivity of item 9 to prompt wording, which was tested only on pilot samples. **[Add its result before registration: run completed 12 December 2026.]**
+Anything not described here is labelled exploratory. This includes the sensitivity of item 9 to prompt wording, which was tested only on pilot samples. That test was completed on 12 December 2026 with three pilot samples (NHANES, Lithuania, Bangladesh). Across nine prompt variants that did not state a respondent's severity, the simulated prevalence of item 9 ≥ 1 ranged from 0% to 75%, against real values of 9%, 30%, and 62%. Only 1 of 26 combinations of model and variant ordered the three samples correctly. H4b therefore concerns the base prompt only, and a result for H4b does not extend to other prompts.
 
 ## Other
 
@@ -214,12 +214,13 @@ Anything not described here is labelled exploratory. This includes the sensitivi
 - Local respondents are drawn at random from the target sample. A convenience sample in the field would probably be less accurate.
 - The target samples are not probability samples, apart from ENDES Peru and possibly Poland, whose authors describe their sample as representative.
 - All LLM prompts are in English, and one prompt format is used.
+- The JSON schema forces an answer. Without it, Llama refused all 300 requests in the pilot, citing safety, so its results describe constrained output.
 - The LLMs may have seen published results from these populations during training.
 
 ### Data and code
 
-The analysis is implemented in `scripts/22_confirmatory.py` and `phqaudit/heldout.py`. The script refuses to open the target samples' results without the link to this registration. The code is in the project repository **[URL and commit hash of the frozen version]**. The analysis code is tested on pilot samples before registration. Raw LLM outputs will be shared, except for prompts that contain real respondents' answer sheets. The target datasets are cited rather than redistributed. **[Check INEI's terms of use for ENDES.]**
+The analysis is implemented in `scripts/sources/22_confirmatory.py` and `phqaudit/heldout.py`. The code is in the project repository, https://github.com/Ariful-Furqon/phqaudit. Each run stores the commit it used in `provenance.jsonl`. The analysis code was tested on pilot samples first. Raw LLM outputs will be shared, except for prompts that contain real respondents' answer sheets. The target datasets are cited rather than redistributed. ENDES is offered by INEI for free download; we found no explicit licence on its microdata page on 12 December 2026, so the file is not shared in any form.
 
 ### Deviations
 
-Any change after registration is listed in the paper with its date and reason.
+Any change after the first run on the target samples is listed in the paper with its date and reason.

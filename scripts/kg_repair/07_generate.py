@@ -3,7 +3,10 @@ import argparse
 import json
 import subprocess
 from datetime import datetime, timezone
+import sys
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import ROOT, RESULTS
 
 from phqaudit.kg import build, rag, retrieve
