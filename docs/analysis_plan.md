@@ -70,7 +70,7 @@ All target datasets are public and were downloaded on 12 December 2026. Before c
 
 We have not computed or viewed PHQ-9 means, item distributions, item 9 prevalence, or correlations in these datasets. An AI assistant (Claude, Anthropic) ran these checks and helped to draft this plan and the code.
 
-M. A. Furqon and A. N. Azizah had not read published PHQ-9 results from any of these six datasets when the plan was written. **[R. A. Atmoko and P. A. Riyantoko joined later: confirm the same for them, or state what they had read.]** The AI assistant read parts of the dataset descriptions to check the sampling and coding; these did not include PHQ-9 results.
+None of the four authors had read published PHQ-9 results from any of these six datasets when the plan was completed. The AI assistant read parts of the dataset descriptions to check the sampling and coding; these did not include PHQ-9 results.
 
 ### Data sources
 
@@ -219,7 +219,7 @@ Anything not described here is labelled exploratory. This includes the sensitivi
 
 ### Data and code
 
-The analysis is implemented in `scripts/sources/22_confirmatory.py` and `phqaudit/heldout.py`. The code is in the project repository, https://github.com/Ariful-Furqon/phqaudit. Each run stores the commit it used in `provenance.jsonl`. The analysis code was tested on pilot samples first. Raw LLM outputs will be shared, except for prompts that contain real respondents' answer sheets. The target datasets are cited rather than redistributed. ENDES is offered by INEI for free download; we found no explicit licence on its microdata page on 12 December 2026, so the file is not shared in any form.
+The analysis is implemented in `scripts/sources/22_confirmatory.py` and `phqaudit/heldout.py`. The code is in the project repository, https://github.com/Ariful-Furqon/PHQ9-LLM. Each run stores the commit it used in `provenance.jsonl`. The analysis code was tested on pilot samples first. Raw LLM outputs will be shared, except for prompts that contain real respondents' answer sheets. The target datasets are cited rather than redistributed. ENDES is offered by INEI for free download; we found no explicit licence on its microdata page on 12 December 2026, so the file is not shared in any form.
 
 ### Deviations
 

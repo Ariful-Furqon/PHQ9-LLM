@@ -5,11 +5,15 @@ title: "What must be measured locally in PHQ-9 data? Analysis code and the phqau
 authors:
   - given-names: "Muhammad Ariful"
     family-names: "Furqon"
+    affiliation: "Universitas Jember"
   - given-names: "Aida Nur"
     family-names: "Azizah"
+    affiliation: "Universitas Jember"
   - given-names: "Rizky Alfanio"
     family-names: "Atmoko"
+    affiliation: "Universitas Jember"
   - given-names: "Prismahardi Aji"
     family-names: "Riyantoko"
-repository-code: "https://github.com/Ariful-Furqon/phqaudit"
+    affiliation: 'Universitas Pembangunan Nasional "Veteran" Jawa Timur'
+repository-code: "https://github.com/Ariful-Furqon/PHQ9-LLM"
 license: MIT

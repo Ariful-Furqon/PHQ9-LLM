@@ -23,9 +23,8 @@ Prismahardi Aji Riyantoko
 `scripts/01_download_data.py` fetches the data and `scripts/21_literature_search.py`
 runs the literature search. Script numbers follow the order in which the work was done.
 
-Other folders: `phqaudit/` is the Python package, `tests/` holds the unit tests, and
-`docs/experiment_design.md` is the working design document (in Indonesian). `data/`,
-`results/`, `figures/`, and `manuscript/` are created locally and are not in the repository.
+Other folders: `phqaudit/` is the Python package and `tests/` holds the unit tests.
+`data/`, `results/`, and `figures/` are created locally and are not in the repository.
 
 ## Quick start
 
