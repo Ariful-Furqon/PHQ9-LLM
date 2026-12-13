@@ -1,4 +1,4 @@
-# Run the audit (Study 1) in order: download -> audit -> leakage -> screening/transfer -> controls.
+# Run the dataset audit (not part of the article) in order: download -> audit -> leakage -> screening/transfer -> controls.
 import runpy
 import sys
 from pathlib import Path

@@ -20,11 +20,13 @@ Prismahardi Aji Riyantoko
 | **Supplement: repair** | Can a knowledge graph or fine-tuning fix LLM respondents? | `scripts/kg_repair/` (06–13) |
 | **Audit** (not part of the article) | Item-level checks of a public PHQ-9 dataset that is described as synthetic in its first versions and as a survey in later ones. | `scripts/audit/` (02–05) |
 
-`scripts/01_download_data.py` fetches the data and `scripts/21_literature_search.py`
-runs the literature search. Script numbers follow the order in which the work was done.
+`scripts/01_download_data.py` fetches the data. `scripts/21_literature_search.py` is an early
+literature search that is not part of the article. Script numbers follow the order in which
+the work was done.
 
 Other folders: `phqaudit/` is the Python package and `tests/` holds the unit tests.
-`secondary/` holds additional analyses that do not change any verdict.
+`secondary/` holds the sensitivity analyses described in
+[docs/analysis_plan_addendum.md](docs/analysis_plan_addendum.md).
 `data/`, `results/`, and `figures/` are created locally and are not in the repository.
 
 ## Quick start
