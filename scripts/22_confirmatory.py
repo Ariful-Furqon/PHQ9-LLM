@@ -44,7 +44,7 @@ def persona(name, r):
     if name in SAMPLES:
         return P.core_text(r)
     age, country = int(r["age"]), heldout.COUNTRY[name]
-    sex = "" if pd.isna(r["female"]) else (" woman" if r["female"] else " man")
+    sex = "" if r["female"] is None or pd.isna(r["female"]) else (" woman" if r["female"] else " man")
     who = f"{P._article(age)} {age}-year-old{sex}"
     return f"You are {who}, a university student in {country}." if name in heldout.STUDENTS \
         else f"You are {who} living in {country}."
@@ -75,7 +75,9 @@ def requests(model, test, data, n, draws, n_ask):
         x = d[ITEMS].to_numpy().astype(int)
         for dr in range(draws if test == "sheets" else 1):
             # ages and sexes of randomly drawn respondents; their answers are never used for the persona
-            rows = d.iloc[np.random.default_rng(10 + dr if test == "sheets" else 0).integers(0, len(d), n)]
+            who = P.demographics(s) if s in SAMPLES else d
+            rows = who.iloc[np.random.default_rng(10 + dr if test == "sheets" else 0).integers(0, len(who), n)]
+            rows = rows.astype(object).where(rows.notna(), None)
             for k in (SHEETS if test == "sheets" else [0]):
                 cal = x[permutation(len(x), dr)[:k]]
                 for i, (_, r) in enumerate(rows.iterrows()):

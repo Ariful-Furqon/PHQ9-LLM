@@ -51,3 +51,22 @@ def test_heldout_is_locked_without_registration():
     for extra in ([], ["--registered", "https://example.com/abcde"]):
         r = subprocess.run([sys.executable, str(ROOT / "scripts" / "22_confirmatory.py"), "analyse", *extra], capture_output=True, text=True)
         assert r.returncode == 1 and "locked" in r.stderr
+
+
+def test_requests_for_made_up_targets():
+    rng = np.random.default_rng(0)
+    x = pd.DataFrame(rng.integers(0, 4, (300, 9)), columns=ITEMS)
+    data = {"Peru": x.assign(female=pd.array([0, 1] * 150, dtype="Int64"), age=rng.integers(18, 98, 300)),
+            "Germany": x.assign(female=pd.array([pd.NA] * 300, dtype="Int64"), age=25)}
+    build = lambda test: confirm.requests("m", test, data, 4, 5, 20)
+    alone, sheets, ask = build("simulate"), build("sheets"), build("ask")
+    assert (len(alone), len(sheets), len(ask)) == (8, 80, 40)
+    assert len({r["key"] for r in alone + sheets + ask}) == 128
+    german = [r for r in sheets if r["meta"]["cell"] == "Germany"]
+    assert all(r["prompt"].startswith("You are a 25-year-old, a university student in Germany.") for r in german)
+    r = next(r for r in sheets if r["meta"]["cell"] == "Peru" and r["meta"]["n_local"] == 10 and r["meta"]["draw"] == 2)
+    shown = sorted(tuple(map(int, l.split())) for l in r["prompt"].splitlines() if len(l.split()) == 9 and l.replace(" ", "").isdigit())
+    cal = x.to_numpy()[confirm.permutation(300, 2)[:10]]
+    assert shown == sorted(map(tuple, cal.tolist()))  # the LLM sees exactly the respondents the copula gets
+    assert "university students aged 18 or older in Germany" in ask[-1]["prompt"]
+    assert "adults aged 18 or older living in Peru" in ask[0]["prompt"]
