@@ -1,19 +1,22 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 type: software
-title: "What must be measured locally in PHQ-9 data? Analysis code and the phqaudit toolkit"
+title: "Comparing large language models, donor samples, and small local samples as sources of PHQ-9 data: Analysis code and the phqaudit toolkit"
 authors:
   - given-names: "Muhammad Ariful"
     family-names: "Furqon"
+    orcid: "https://orcid.org/0000-0002-1031-3567"
     affiliation: "Universitas Jember"
   - given-names: "Aida Nur"
     family-names: "Azizah"
     affiliation: "Universitas Jember"
   - given-names: "Rizky Alfanio"
     family-names: "Atmoko"
+    orcid: "https://orcid.org/0009-0006-3050-8579"
     affiliation: "Universitas Jember"
   - given-names: "Prismahardi Aji"
     family-names: "Riyantoko"
+    orcid: "https://orcid.org/0000-0003-2063-5110"
     affiliation: 'Universitas Pembangunan Nasional "Veteran" Jawa Timur'
 repository-code: "https://github.com/Ariful-Furqon/PHQ9-LLM"
 license: MIT

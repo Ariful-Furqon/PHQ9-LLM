@@ -1,4 +1,4 @@
-# What must be measured locally in PHQ-9 data?
+# Comparing large language models, donor samples, and small local samples as sources of PHQ-9 data
 
 Code for a study of three ways to obtain item-level PHQ-9 data for a population
 that has no large survey: simulate respondents with a large language model (LLM),
