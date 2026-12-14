@@ -7,7 +7,7 @@ import pandas as pd
 import pytest
 
 import borrow_copula as bc
-from phqaudit.baselines import _nearest_correlation
+from phqsources.baselines import _nearest_correlation
 
 conf = importlib.import_module("22_confirmatory")
 DONORS = bc.load_donors(Path(__file__).resolve().parents[1] / "examples/phq9_donors.json")

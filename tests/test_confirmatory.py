@@ -5,8 +5,8 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from phqaudit import heldout
-from phqaudit.data import ITEMS
+from phqsources import heldout
+from phqsources.data import ITEMS
 
 confirm = importlib.import_module("22_confirmatory")
 

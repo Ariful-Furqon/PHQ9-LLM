@@ -14,9 +14,9 @@ from joblib import Parallel, delayed
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts"), str(ROOT / "scripts" / "sources")]
 conf = importlib.import_module("22_confirmatory")
-from phqaudit import distance  # noqa: E402
-from phqaudit.baselines import _nearest_correlation  # noqa: E402
-from phqaudit.data import ITEMS, SAMPLES, load_sample  # noqa: E402
+from phqsources import distance  # noqa: E402
+from phqsources.baselines import _nearest_correlation  # noqa: E402
+from phqsources.data import ITEMS, SAMPLES, load_sample  # noqa: E402
 
 PARTS = ["correlations", "severity", "item9", "pct10"]
 TYPE = {"NHANES": "household", "Brazil": "household", "Peru": "household", "Poland": "household", "China": "household", "Indonesia": "household",

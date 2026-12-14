@@ -8,23 +8,19 @@ import pandas as pd
 
 DATA_DIR = Path(__file__).resolve().parents[1] / "data"
 ITEMS = [f"q{i}" for i in range(1, 10)]
-TEXT_ITEMS = [f"t{i}" for i in range(1, 10)]
 FREQ = {"not at all": 0, "several days": 1,
         "more than half the days": 2, "nearly every day": 3}
 
-MENDELEY_FILES = {1: "mendeley_v1.xlsx", 2: "mendeley_v2.csv", 3: "mendeley_v3.csv",
-                  4: "mendeley_v4.csv", 5: "mendeley_v5.csv"}  # v6 re-uses the v5 file
 NHANES_CYCLES = {"2017-2018": "J", "2021-2023": "L"}
-# earlier cycles, used only as real-data controls for the audit (no sleep file needed)
+# earlier cycles: the survey knowledge of the repair analysis in the supplement
 NHANES_EXTRA = {"2005-2006": "D", "2007-2008": "E", "2009-2010": "F",
                 "2011-2012": "G", "2013-2014": "H", "2015-2016": "I"}
 # alpha selection for arm A8: the KG is rebuilt from D-H and alpha is chosen on cycle I
 NHANES_DEV = {k: v for k, v in NHANES_EXTRA.items() if v != "I"}
 NHANES_VAL = {"2015-2016": "I"}
-# openly licensed (CC BY 4.0) real student samples from other countries, used
-# only as real-data controls for the audit
+# openly licensed (CC BY 4.0) student samples from other countries
 EXTERNAL_FILES = {"Mexico": "figshare_mexico.csv", "Bangladesh": "figshare_bangladesh_depression.csv"}
-# further real samples, used only by the cross-national LLM study (not by the audit controls)
+# further real samples
 SAMPLE_FILES = {"Brazil": "ibge_pns2019.zip", "UK": "figshare_uk.xlsx",
                 "Lithuania": "plos_lithuania.sav", "Bangladesh2": "plos_bangladesh2.dta",
                 "Kenya": "dryad_kenya.csv"}
@@ -48,38 +44,6 @@ def _frequency_items(block):
         raise ValueError("unmapped PHQ-9 response option")
     items.columns = ITEMS
     return items.astype(int)
-
-
-def load_mendeley(version, data_dir=DATA_DIR):
-    raw = _read(Path(data_dir) / MENDELEY_FILES[version])
-    raw = raw.drop(columns=[c for c in raw.columns if str(c).startswith("Unnamed")])
-    if version in (1, 2):
-        # ID, nine free-text answers, stored total score, stored severity label
-        out = raw.iloc[:, 1:10].apply(lambda s: s.astype(str).str.strip())
-        out.columns = TEXT_ITEMS
-        out["stored_score"] = raw["PHQ-9 Score"].astype(int)
-        out["label"] = raw["Severity Level"].astype(str).str.strip()
-        return out
-
-    out = _frequency_items(raw.iloc[:, 2:11])
-    out["age"] = raw["Age"].astype(int)
-    out["female"] = (raw["Gender"].str.strip().str.lower() == "female").astype(int)
-    if version == 3:
-        out["sleep_quality"] = raw["Sleep Quality"].map(
-            {"Excellent": 1, "Good": 2, "Fair": 3, "Poor": 4})
-        out["stress"] = raw["Stress Level"].map(
-            {"Low": 1, "Moderate": 2, "High": 3, "Very High": 4})
-    elif version == 4:
-        out["stored_score"] = raw["PHQ-9 Total Score"].astype(int)
-        out["label"] = raw["Depression Level"].astype(str).str.strip()
-    else:
-        rating = {"Good": 1, "Average": 2, "Bad": 3, "Worst": 4}
-        out["stored_score"] = raw["PHQ_Total"].astype(int)
-        out["label"] = raw["PHQ_Severity"].astype(str).str.strip()
-        out["sleep_quality"] = raw["Sleep Quality"].map(rating)
-        out["study_pressure"] = raw["Study Pressure"].map(rating)
-        out["financial_pressure"] = raw["Financial Pressure"].map(rating)
-    return out
 
 
 def load_nhanes(data_dir=DATA_DIR, age_range=(18, 25), cycles=NHANES_CYCLES, with_sleep=True):
@@ -166,17 +130,3 @@ def load_sample(name, data_dir=DATA_DIR):
     keep = items.isin(range(4)).all(axis=1) & female.notna() & age.between(18, hi)
     out = items[keep].astype(int).set_axis(ITEMS, axis=1)
     return out.assign(female=female[keep].astype(int), age=age[keep].astype(int)).reset_index(drop=True)
-
-
-def phq_total(df):
-    return df[ITEMS].sum(axis=1)
-
-
-def phq_binary(df, cutoff=10):
-    return (phq_total(df) >= cutoff).astype(int).to_numpy()
-
-
-def rest_binary(df, cutoff, items=ITEMS[2:]):
-    # Target built only from items that are not model inputs (items 3-9 when the
-    # inputs are the PHQ-2 items), avoiding part-whole overlap with the inputs.
-    return (df[list(items)].sum(axis=1) >= cutoff).astype(int).to_numpy()

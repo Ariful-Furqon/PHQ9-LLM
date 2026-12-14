@@ -8,8 +8,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 
-from phqaudit.data import NHANES_DEV, NHANES_EXTRA
-from phqaudit.kg import build
+from phqsources.data import NHANES_DEV, NHANES_EXTRA
+from phqsources.kg import build
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()

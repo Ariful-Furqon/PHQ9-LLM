@@ -2,15 +2,12 @@ import sys
 from pathlib import Path
 
 import numpy as np
-import pandas as pd
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from phqaudit.fidelity import (bartlett_sphericity, cronbach_alpha, fidelity_report, kmo,
+from phqsources.fidelity import (bartlett_sphericity, cronbach_alpha, fidelity_report, kmo,
                                parallel_analysis)
-from phqaudit.leakage import (encode_labels, response_score_consistency, rule_agreement,
-                              scoring_rule, sum_threshold_accuracy)
 
 
 def one_factor_likert(n=600, k=9, loading=1.0, seed=0):
@@ -47,37 +44,8 @@ def test_parallel_analysis_counts_factors():
     assert parallel_analysis(independent_likert(), n_iter=100) == 0
 
 
-def test_phq9_scoring_rule_cutpoints():
-    totals = [0, 4, 5, 9, 10, 14, 15, 19, 20, 27]
-    assert scoring_rule(totals).tolist() == [0, 0, 1, 1, 2, 2, 3, 3, 4, 4]
-
-
-def test_label_aliases_and_agreement():
-    labels = ["None-minimal", "Mild", "Moderately severe", "Severe"]
-    assert encode_labels(labels).tolist() == [0, 1, 3, 4]
-    assert rule_agreement(labels, [2, 7, 17, 25]) == 1.0
-    with pytest.raises(ValueError):
-        encode_labels(["unknown"])
-
-
-def test_sum_threshold_detects_rule_labels_only():
-    items = independent_likert(n=1000)
-    rule_labels = scoring_rule(items.sum(axis=1))
-    random_labels = np.random.default_rng(2).integers(0, 5, size=len(items))
-    assert sum_threshold_accuracy(items, rule_labels) > 0.99
-    assert sum_threshold_accuracy(items, random_labels) < 0.4
-
-
-def test_response_score_consistency():
-    rng = np.random.default_rng(3)
-    scores = rng.integers(0, 4, size=(500, 9))
-    responses = pd.DataFrame(scores).apply(lambda s: s.map({0: "a", 1: "b", 2: "c", 3: "d"}))
-    assert response_score_consistency(responses, scores.sum(axis=1))["r2_cv"] > 0.99
-    assert response_score_consistency(responses, rng.integers(0, 28, 500))["r2_cv"] < 0.1
-
-
 def test_endorsement_profile_flags_uniform_items():
-    from phqaudit.fidelity import endorsement_profile
+    from phqsources.fidelity import endorsement_profile
     uniform = endorsement_profile(independent_likert(), sensitive_item=8)
     assert uniform["endorsement_cv"] < 0.05 and 0.8 < uniform["sensitive_relative"] < 1.2
     rng = np.random.default_rng(4)
@@ -89,23 +57,14 @@ def test_endorsement_profile_flags_uniform_items():
 
 
 def test_cochran_q_hand_computed():
-    from phqaudit.fidelity import cochran_q
+    from phqsources.fidelity import cochran_q
     # column totals 3, 2, 1; row totals 2, 1, 3, 0 -> Q = 2 * (3 * 14 - 36) / (18 - 14) = 3
     q, df, _ = cochran_q(np.array([[1, 1, 0], [1, 0, 0], [1, 1, 1], [0, 0, 0]]))
     assert q == pytest.approx(3.0) and df == 2
 
 
-def test_label_determinism_detects_weighted_rules():
-    from phqaudit.leakage import label_determinism
-    items = independent_likert(n=1000)
-    weighted = np.digitize(items @ np.array([2, 2, 1, 1, 1, 1, 1, 1, 3]), [6, 12, 18, 24])
-    random_labels = np.random.default_rng(5).integers(0, 5, size=len(items))
-    assert label_determinism(items, weighted)["linear_rule_accuracy"] > 0.95
-    assert label_determinism(items, random_labels)["linear_rule_accuracy"] < 0.4
-
-
 def test_conditional_ratio_separates_graded_from_flat_items():
-    from phqaudit.fidelity import conditional_endorsement
+    from phqsources.fidelity import conditional_endorsement
     rng = np.random.default_rng(6)
     z = rng.normal(size=(3000, 1)) + rng.normal(size=(3000, 9))
     graded = np.digitize(z, [0.0, 1.0, 2.0]).astype(float)
@@ -116,7 +75,7 @@ def test_conditional_ratio_separates_graded_from_flat_items():
 
 
 def test_polychoric_recovers_latent_correlation():
-    from phqaudit.fidelity import polychoric
+    from phqsources.fidelity import polychoric
     rng = np.random.default_rng(7)
     z = rng.multivariate_normal([0, 0], [[1, 0.5], [0.5, 1]], 5000)
     a, b = np.digitize(z[:, 0], [-0.3, 0.5, 1.2]), np.digitize(z[:, 1], [0.0, 0.8, 1.5])

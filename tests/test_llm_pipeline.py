@@ -4,10 +4,10 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from phqaudit import baselines, distance
-from phqaudit.data import ITEMS
-from phqaudit.kg import build, retrieve
-from phqaudit.llm import parse, prompts
+from phqsources import baselines, distance
+from phqsources.data import ITEMS
+from phqsources.kg import build, retrieve
+from phqsources.llm import parse, prompts
 
 
 # ------------------------------------------------------------------ helpers
@@ -66,7 +66,7 @@ def test_prompts_contain_all_items():
 
 
 def test_forced_answer_format_parses_and_prefix_matches():
-    from phqaudit.llm import forced
+    from phqsources.llm import forced
     s = [0, 1, 2, 3, 0, 1, 2, 3, 0]
     text = forced.answer_json(s)
     scores, status = parse.parse_items(text)
@@ -76,7 +76,7 @@ def test_forced_answer_format_parses_and_prefix_matches():
 
 
 def test_samples_final_keeps_retry_only_when_first_attempt_failed():
-    from phqaudit.llm import samples
+    from phqsources.llm import samples
     ok = '{' + ", ".join(f'"{q}": 1' for q in ITEMS) + '}'
     base = {"model": "m", "arm": "A1", "population": "NHANES", "rep": 0, "persona": {"female": 1, "age": 20}}
     lines = [{**base, "persona_id": "a", "response": "I cannot help with that."},
@@ -152,7 +152,7 @@ def test_graph_new_layers(full_graph, tmp_path):
 
 
 def test_sequential_tables_and_lookup():
-    from phqaudit import sequential
+    from phqsources import sequential
     x = one_factor_sample(3000, seed=4)
     t = sequential.conditional_tables(x)
     assert list(t[0]) == [0]  # item 1 has no preceding items
@@ -166,7 +166,7 @@ def test_sequential_tables_and_lookup():
 
 
 def test_small_sample_tables_and_kg():
-    from phqaudit import sequential
+    from phqsources import sequential
     x = one_factor_sample(50, seed=5)
     t = sequential.conditional_tables(x, min_n=5, shrink=10)
     assert all(sum(p) == pytest.approx(1) and min(p) > 0 for cells in t for p, _ in cells.values())
@@ -180,7 +180,7 @@ def test_small_sample_tables_and_kg():
 
 
 def test_fuse_endpoints():
-    from phqaudit.llm.forced import fuse
+    from phqsources.llm.forced import fuse
     a, b = np.array([0.7, 0.2, 0.05, 0.05]), np.array([0.1, 0.2, 0.3, 0.4])
     assert fuse(a, b, 1.0) == pytest.approx(a) and fuse(a, b, 0.0) == pytest.approx(b)
     m = fuse(a, b, 0.5)
@@ -248,7 +248,7 @@ def test_tucker_null_flags_uninformative_congruence():
 
 # ------------------------------------------------------------------ personas and cross-national samples
 def test_every_population_names_its_own_country():
-    from phqaudit.llm import personas as P
+    from phqsources.llm import personas as P
     base = {"age": 20, "age_band": "18-22", "female": 1, "sleep_hours": None, "year_of_study": None}
     for pop in P.POPULATIONS:
         for style in ("full", "core"):
@@ -259,7 +259,7 @@ def test_every_population_names_its_own_country():
 
 
 def test_pns_items_are_reordered_to_phq9():
-    from phqaudit.data import PNS_ITEMS
+    from phqsources.data import PNS_ITEMS
     assert sorted(PNS_ITEMS) == [f"N0{i}" for i in range(10, 19)]
     assert PNS_ITEMS[2] == "N010" and PNS_ITEMS[0] == "N012" and PNS_ITEMS[8] == "N018"  # sleep, interest, item 9
 
@@ -280,12 +280,12 @@ def test_country_swap_changes_only_the_country():
     person = {"age": 20, "female": 1}
     us = t.swap_text(person, "NHANES")
     for c in t.COUNTRIES:
-        country = __import__("phqaudit.llm.personas", fromlist=["x"])._COUNTRY[c]
+        country = __import__("phqsources.llm.personas", fromlist=["x"])._COUNTRY[c]
         assert t.swap_text(person, c) == us.replace("the United States", country)
     assert t.swap_text(person, "sleep5").startswith(us) and "5 hours" in t.swap_text(person, "sleep5")
 
 
 def test_kenya_items_are_reordered_to_phq9():
-    from phqaudit.data import KENYA_ITEMS
+    from phqsources.data import KENYA_ITEMS
     assert KENYA_ITEMS[:5] == ("phq_2", "phq_1", "phq_3", "phq_5", "phq_4")  # interest, mood, sleep, tired, appetite
     assert KENYA_ITEMS[5:] == ("phq_6", "phq_7", "phq_8", "phq_9")

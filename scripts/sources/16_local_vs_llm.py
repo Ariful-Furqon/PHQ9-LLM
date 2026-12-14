@@ -13,10 +13,10 @@ from _common import RESULTS
 from joblib import Parallel, delayed
 from scipy import stats
 
-from phqaudit import distance
-from phqaudit.baselines import GaussianCopula
-from phqaudit.data import ITEMS, SAMPLES, load_sample
-from phqaudit.llm import parse, providers
+from phqsources import distance
+from phqsources.baselines import GaussianCopula
+from phqsources.data import ITEMS, SAMPLES, load_sample
+from phqsources.llm import parse, providers
 
 SIZES = [10, 25, 50, 100, 200]
 N_SYN = 100  # same size for every generator, because C2ST depends on it

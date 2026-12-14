@@ -15,8 +15,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 from scipy import stats
 
-from phqaudit.data import ITEMS, SAMPLES, load_sample
-from phqaudit.llm import parse, personas as P, prompts, providers
+from phqsources.data import ITEMS, SAMPLES, load_sample
+from phqsources.llm import parse, personas as P, prompts, providers
 
 ARM = "A1S"  # persona only, answers constrained to 0-3 by a JSON schema
 SCHEMA = {"type": "object", "properties": {q: {"type": "integer", "enum": [0, 1, 2, 3]} for q in ITEMS},

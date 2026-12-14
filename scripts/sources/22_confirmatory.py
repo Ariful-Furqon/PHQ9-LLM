@@ -20,11 +20,11 @@ from _common import RESULTS, ROOT
 from joblib import Parallel, delayed
 from scipy import stats
 
-from phqaudit import distance, heldout
-from phqaudit.baselines import GaussianCopula, _nearest_correlation
-from phqaudit.data import ITEMS, SAMPLES, load_sample
-from phqaudit.fidelity import polychoric
-from phqaudit.llm import parse, personas as P, prompts, providers
+from phqsources import distance, heldout
+from phqsources.baselines import GaussianCopula, _nearest_correlation
+from phqsources.data import ITEMS, SAMPLES, load_sample
+from phqsources.fidelity import polychoric
+from phqsources.llm import parse, personas as P, prompts, providers
 
 borrow = importlib.import_module("19_borrow_or_measure")
 tests = importlib.import_module("15_decisive_tests")
@@ -268,7 +268,7 @@ def git(*a):
 
 def check_committed():
     # The plan and code must be in git before held-out results exist, so that their date is on record.
-    changed = git("status", "--short", "--", "docs/analysis_plan.md", "scripts", "phqaudit")
+    changed = git("status", "--short", "--", "docs/analysis_plan.md", "scripts", "phqsources")
     if changed:
         raise SystemExit("Held-out samples are locked: commit the plan and code first, or use --pilot.\n" + changed)
 

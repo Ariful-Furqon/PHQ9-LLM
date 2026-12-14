@@ -13,8 +13,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 from scipy import stats
 
-from phqaudit.data import ITEMS, load_sample
-from phqaudit.llm import personas as P, prompts, providers
+from phqsources.data import ITEMS, load_sample
+from phqsources.llm import personas as P, prompts, providers
 
 CELLS = ("NHANES", "Lithuania", "Bangladesh")  # low, middle and high real item 9 prevalence
 VARIANTS = {

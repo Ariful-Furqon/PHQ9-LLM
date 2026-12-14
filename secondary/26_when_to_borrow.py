@@ -48,8 +48,8 @@ def spread(values, sizes, v):
 
 def real():
     g = importlib.import_module("25_gad7")
-    from phqaudit.data import ITEMS, SAMPLES, load_sample
-    from phqaudit.heldout import HELDOUT, load_heldout
+    from phqsources.data import ITEMS, SAMPLES, load_sample
+    from phqsources.heldout import HELDOUT, load_heldout
     one = {s: load_sample(s)[ITEMS].to_numpy().astype(int) for s in SAMPLES}
     two = {s: load_heldout(s)[0][ITEMS].to_numpy().astype(int) for s in HELDOUT}
     gad = {s: g.load(s)[0][g.GAD].to_numpy().astype(int) for s in g.COUNTRY}

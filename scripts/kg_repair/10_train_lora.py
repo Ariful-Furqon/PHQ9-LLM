@@ -14,9 +14,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 
-from phqaudit.data import ITEMS, NHANES_EXTRA, load_nhanes
-from phqaudit.llm import forced
-from phqaudit.llm.personas import persona_text
+from phqsources.data import ITEMS, NHANES_EXTRA, load_nhanes
+from phqsources.llm import forced
+from phqsources.llm.personas import persona_text
 
 
 def training_examples(source):

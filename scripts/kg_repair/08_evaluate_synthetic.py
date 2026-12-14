@@ -1,4 +1,4 @@
-# Compare LLM samples, baselines and Mendeley anchors with real data. Usage: 08_evaluate_synthetic.py --run pilot
+# Compare LLM samples, and baselines with real data. Usage: 08_evaluate_synthetic.py --run pilot
 import argparse
 
 import numpy as np
@@ -9,10 +9,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 
-from phqaudit import baselines, distance
-from phqaudit.data import ITEMS, NHANES_EXTRA, NHANES_VAL, load_external, load_mendeley, load_nhanes
-from phqaudit.fidelity import fidelity_report
-from phqaudit.llm import samples
+from phqsources import baselines, distance
+from phqsources.data import ITEMS, NHANES_EXTRA, NHANES_VAL, load_external, load_nhanes
+from phqsources.fidelity import fidelity_report
+from phqsources.llm import samples
 
 FIDELITY_COLS = ["alpha", "mean_interitem_r", "poly_mean_r", "pa_factors", "endorsement_cv",
                  "sensitive_relative", "conditional_sensitive_ratio"]
@@ -54,9 +54,6 @@ if __name__ == "__main__":
         rows.append(evaluate(f"NHANES 2005-2016 (real, n={len(ref)})", ref, real, "real reference"))
         for code, (label, cls) in baselines.BASELINES.items():
             rows.append(evaluate(f"{code} {label}", cls(source).sample(n_ref, seed=1), real, "baseline"))
-        for v in (3, 4):
-            m = load_mendeley(v)[ITEMS].to_numpy()
-            rows.append(evaluate(f"Mendeley v{v} (synthetic anchor)", m, real, "anchor"))
         for model, arm, _, rep, first, final, n_req in samples.groups(df[df.population == pop], status):
             ok = final[final.status == "ok"]
             extra = {"population": pop, "model": model, "arm": arm, "rep": rep,

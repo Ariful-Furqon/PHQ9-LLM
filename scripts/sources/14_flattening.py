@@ -11,9 +11,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 from scipy import stats
 
-from phqaudit import distance
-from phqaudit.data import ITEMS, SAMPLES, load_sample
-from phqaudit.llm import samples
+from phqsources import distance
+from phqsources.data import ITEMS, SAMPLES, load_sample
+from phqsources.llm import samples
 
 OUTCOMES = {"total_mean": lambda x: x.sum(1).mean(), "phq_ge10": lambda x: (x.sum(1) >= 10).mean(),
             **{f"{q}_mean": (lambda x, j=j: x[:, j].mean()) for j, q in enumerate(ITEMS)},

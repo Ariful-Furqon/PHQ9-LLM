@@ -12,10 +12,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 
-from phqaudit import distance
-from phqaudit.baselines import PartialSumChain
-from phqaudit.data import ITEMS, NHANES_DEV, NHANES_VAL, load_nhanes
-from phqaudit.llm import samples
+from phqsources import distance
+from phqsources.baselines import PartialSumChain
+from phqsources.data import ITEMS, NHANES_DEV, NHANES_VAL, load_nhanes
+from phqsources.llm import samples
 
 POP = "NHANES-val"
 KEYS = ["c2st_auc", "matched_sep_auc", "variation_ratio", "residual_corr_similarity", "total_wasserstein", "item_tvd"]

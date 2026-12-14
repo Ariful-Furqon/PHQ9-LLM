@@ -14,9 +14,9 @@ from _common import RESULTS
 from joblib import Parallel, delayed
 from scipy import optimize, stats
 
-from phqaudit import distance
-from phqaudit.baselines import GaussianCopula
-from phqaudit.data import ITEMS, SAMPLES, load_sample
+from phqsources import distance
+from phqsources.baselines import GaussianCopula
+from phqsources.data import ITEMS, SAMPLES, load_sample
 
 SIZES = [10, 25, 50, 100, 0]  # 0 = half of the sample, close to no sampling error
 PRIOR, N_SYN = 10, 400

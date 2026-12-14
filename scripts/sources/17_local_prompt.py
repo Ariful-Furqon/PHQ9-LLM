@@ -14,10 +14,10 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 
-from phqaudit import distance
-from phqaudit.baselines import GaussianCopula
-from phqaudit.data import ITEMS, SAMPLES, load_sample
-from phqaudit.llm import parse, personas as P, prompts, providers
+from phqsources import distance
+from phqsources.baselines import GaussianCopula
+from phqsources.data import ITEMS, SAMPLES, load_sample
+from phqsources.llm import parse, personas as P, prompts, providers
 
 tests = importlib.import_module("15_decisive_tests")
 local = importlib.import_module("16_local_vs_llm")

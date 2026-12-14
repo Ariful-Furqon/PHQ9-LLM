@@ -14,10 +14,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 from scipy import stats
 
-from phqaudit import distance
-from phqaudit.baselines import GaussianCopula, _nearest_correlation
-from phqaudit.data import ITEMS, SAMPLES, load_sample
-from phqaudit.fidelity import polychoric
+from phqsources import distance
+from phqsources.baselines import GaussianCopula, _nearest_correlation
+from phqsources.data import ITEMS, SAMPLES, load_sample
+from phqsources.fidelity import polychoric
 
 borrow = importlib.import_module("19_borrow_or_measure")
 tests = importlib.import_module("15_decisive_tests")

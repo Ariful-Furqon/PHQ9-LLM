@@ -15,8 +15,8 @@ from joblib import Parallel, delayed
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts"), str(ROOT / "scripts" / "sources")]
 conf = importlib.import_module("22_confirmatory")
-from phqaudit.fidelity import polychoric  # noqa: E402
-from phqaudit.llm import personas, prompts, providers  # noqa: E402
+from phqsources.fidelity import polychoric  # noqa: E402
+from phqsources.llm import personas, prompts, providers  # noqa: E402
 
 DATA, RES, CACHE = ROOT / "data", ROOT / "results/gad7", ROOT / "results/llm_raw/gad7"
 GAD = [f"q{i}" for i in range(1, 8)]
@@ -194,9 +194,9 @@ def analyse(jobs):
 
 
 def check_committed():
-    files = ["docs/gad7_plan.md", "secondary/25_gad7.py", "phqaudit"]
+    files = ["docs/gad7_plan.md", "secondary/25_gad7.py", "phqsources"]
     git = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
-    if git("status", "--short", "--ignored", "--", *files[:2]) or git("status", "--short", "--", "phqaudit") or len(git("ls-files", *files[:2]).splitlines()) != 2:
+    if git("status", "--short", "--ignored", "--", *files[:2]) or git("status", "--short", "--", "phqsources") or len(git("ls-files", *files[:2]).splitlines()) != 2:
         raise SystemExit("Commit docs/gad7_plan.md and secondary/25_gad7.py first.")
 
 

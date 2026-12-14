@@ -11,9 +11,9 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from _common import RESULTS
 
-from phqaudit.kg import build, retrieve
-from phqaudit.llm import forced, providers
-from phqaudit.llm import personas as P
+from phqsources.kg import build, retrieve
+from phqsources.llm import forced, providers
+from phqsources.llm import personas as P
 
 
 def arm_label(arm, alpha):
@@ -64,7 +64,7 @@ if __name__ == "__main__":
     runs = [(arm, a) for arm in args.arms for a in (args.alphas if arm == "A8" else [None])]
     with cache.open("a", encoding="utf-8") as f:
         for pop in args.populations:
-            people = P.sample_personas(pop, args.n, seed=0)  # same personas as 07_generate.py
+            people = P.sample_personas(pop, args.n, seed=0)
             for arm, alpha in runs:
                 name = arm_label(arm, alpha)
                 for rep in range(args.reps):

@@ -15,8 +15,8 @@ from joblib import Parallel, delayed
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "scripts"), str(ROOT / "scripts" / "sources")]
 conf = importlib.import_module("22_confirmatory")
-from phqaudit.data import ITEMS, SAMPLES, load_sample  # noqa: E402
-from phqaudit.llm import providers  # noqa: E402
+from phqsources.data import ITEMS, SAMPLES, load_sample  # noqa: E402
+from phqsources.llm import providers  # noqa: E402
 
 FULL = {"temperature": 1.0, "top_p": 1.0, "top_k": 0}
 RES = ROOT / "results"
