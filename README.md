@@ -1,5 +1,7 @@
 # Comparing large language models, donor samples, and small local samples as sources of questionnaire data using the PHQ-9
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25172939.svg)](https://doi.org/10.5281/zenodo.25172939)
+
 Code for a study of three ways to obtain item-level PHQ-9 data for a population
 that has no large survey: simulate respondents with a large language model (LLM),
 borrow information from other populations, or measure a small local sample

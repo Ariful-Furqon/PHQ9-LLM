@@ -20,3 +20,10 @@ authors:
     affiliation: 'Universitas Pembangunan Nasional "Veteran" Jawa Timur'
 repository-code: "https://github.com/Ariful-Furqon/PHQ9-LLM"
 license: MIT
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25172939"
+    description: "All versions"
+  - type: doi
+    value: "10.5281/zenodo.25172940"
+    description: "Version 1.0.0, used in the article"
