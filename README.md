@@ -1,4 +1,4 @@
-# Comparing large language models, donor samples, and small local samples as sources of PHQ-9 data
+# Comparing large language models, donor samples, and small local samples as sources of questionnaire data using the PHQ-9
 
 Code for a study of three ways to obtain item-level PHQ-9 data for a population
 that has no large survey: simulate respondents with a large language model (LLM),
@@ -17,6 +17,8 @@ Prismahardi Aji Riyantoko
 |---|---|---|
 | **Study 1: sources, pilot** | Which parts of PHQ-9 data can be borrowed, simulated, or must be measured? Seven samples from six countries. | `scripts/sources/` (14–20) |
 | **Study 2: sources, new samples** | Do the pilot results hold in six further samples? Rules fixed in [docs/analysis_plan.md](docs/analysis_plan.md). | `scripts/sources/22_confirmatory.py` |
+| **GAD-7** | Do the main results hold for a second questionnaire? Rules fixed in [docs/gad7_plan.md](docs/gad7_plan.md). | `secondary/25_gad7.py`, `secondary/27_gad7_full_sampling.py` |
+| **When to borrow** | Break-even point between borrowing and measuring: formula and simulation. | `secondary/26_when_to_borrow.py` |
 | **Supplement: repair** | Can a knowledge graph or fine-tuning fix LLM respondents? | `scripts/kg_repair/` (06–13) |
 | **Audit** (not part of the article) | Item-level checks of a public PHQ-9 dataset that is described as synthetic in its first versions and as a survey in later ones. | `scripts/audit/` (02–05) |
 
@@ -26,7 +28,7 @@ the work was done.
 
 Other folders: `phqaudit/` is the Python package and `tests/` holds the unit tests.
 `secondary/` holds the sensitivity analyses described in
-[docs/analysis_plan_addendum.md](docs/analysis_plan_addendum.md).
+[docs/analysis_plan_addendum.md](docs/analysis_plan_addendum.md) and the two analyses listed above.
 `data/`, `results/`, and `figures/` are created locally and are not in the repository.
 
 ## Quick start
@@ -50,6 +52,36 @@ python scripts/sources/22_confirmatory.py flow    # exclusions per new sample
 
 The usage of each script is given in the comment at its top. `22_confirmatory.py` does not
 open the new samples until the analysis plan and code are committed.
+
+## Simulating data from a small local sample
+
+`borrow_copula.py` is the method that the article recommends when only a few local
+respondents can be reached and complete answer patterns are needed. It takes the item
+margins mainly from the local sample and the correlations from other populations (donors).
+The file needs only numpy, pandas, and scipy and can be copied into any project.
+
+```bash
+python borrow_copula.py examples/local_sample_simulated.csv --donors examples/phq9_donors.json --n 500 --out simulated.csv
+```
+
+```python
+from borrow_copula import check, load_donors, simulate, summarize
+
+donors = load_donors("examples/phq9_donors.json", exclude=["Indonesia"])  # leave out your own country
+check(local[items], donors)                       # do the local correlations contradict the borrowed ones?
+data = simulate(local[items], donors, n=500, seed=1)
+
+donors = [summarize(df1[items]), summarize(df2[items])]  # your own donors, also for other questionnaires (set levels)
+```
+
+- Answers are coded from 0, with the items in the same order in every sample.
+- `examples/phq9_donors.json` holds the correlations and answer proportions of the 13 samples
+  of the article, without individual answers. The article used the seven samples of Study 1 as
+  donors for Study 2. `examples/local_sample_simulated.csv` is simulated.
+- The output is synthetic. Report severity and item percentages from the local sample itself.
+- The method was tested with real data for the PHQ-9. `check` was evaluated in a simulation: with 25
+  local respondents it finds about half of the cases in which borrowing fails. A small `p_value` means that the populations differ, not that correlations from
+  the small local sample are the better estimate.
 
 ## Using the toolkit on your own data
 
