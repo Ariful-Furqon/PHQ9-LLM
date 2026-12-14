@@ -1,4 +1,6 @@
-﻿accelerate==1.16.0
+# Exact versions used for the article (Python 3.12.15, Windows).
+--extra-index-url https://download.pytorch.org/whl/cu130
+accelerate==1.16.0
 annotated-doc==0.0.7
 annotated-types==0.8.0
 anyio==4.16.0
