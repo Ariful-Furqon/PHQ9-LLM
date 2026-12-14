@@ -1,9 +1,4 @@
 file,bytes,sha256,url
-mendeley_v1.xlsx,24477,26eb787d2852cd0e155d4a15c4dae8d44548f8bebe1ee61104da6c1889ab9197,https://data.mendeley.com/public-files/datasets/kkzjk253cy/files/deb10e79-f809-43da-b0a0-fa3102ed2a02/file_downloaded
-mendeley_v2.csv,183615,2d4aa2f01f243484ab5ad52fbd3706cca67d25bcfd0194649305ec53ca0ce7a4,https://data.mendeley.com/public-files/datasets/kkzjk253cy/files/0022c513-b8a7-4b17-940a-69106bca32ea/file_downloaded
-mendeley_v3.csv,82081,7cb42cf09bf81c56ede5eb9c3d78456bcd74e948390427aee241f05a7388a861,https://data.mendeley.com/public-files/datasets/kkzjk253cy/files/2746a504-4019-4548-83e4-f7ee94a32946/file_downloaded
-mendeley_v4.csv,69259,0f53cdd5a910300568678025f4ca319ddb44d7c052a666b28c154510a687c15d,https://data.mendeley.com/public-files/datasets/kkzjk253cy/files/1f6d398b-1c17-4bef-85bd-237d73b4c891/file_downloaded
-mendeley_v5.csv,116438,7c0ae8143d9ee50946905f3b98f95eed29c97bb8d9bd33c06d324517ebbc985b,https://data.mendeley.com/public-files/datasets/kkzjk253cy/files/9cef8428-3ca8-41c8-93db-7bd4e8855add/file_downloaded
 DPQ_D.xpt,471760,d78e85a5ff46efc34d509897b85c1a87184f9153ed154ff01fe5085375a4c9e1,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DPQ_D.xpt
 DEMO_D.xpt,3566560,bf9cc79cce501b2fbe5aa8d5b403b618548d02d4aefeb528335cdd9f4c40a3af,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.xpt
 DPQ_E.xpt,529920,05c63fc1e618b580ba2714011fb999161345faa3369eceb138e71d4dd7c49dea,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DPQ_E.xpt

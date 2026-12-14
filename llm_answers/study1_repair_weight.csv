@@ -1,0 +1,1201 @@
+model,condition,sample,draw,n_local,respondent,seed,temperature,top_p,top_k,q1,q2,q3,q4,q5,q6,q7,q8,q9
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00000,728572615,,,,1,1,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00001,728572615,,,,1,0,2,1,2,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00002,728572615,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00003,728572615,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00004,728572615,,,,0,1,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00005,728572615,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00006,728572615,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00007,728572615,,,,1,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00008,728572615,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00009,728572615,,,,1,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00010,728572615,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00011,728572615,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00012,728572615,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00013,728572615,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00014,728572615,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00015,728572615,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00016,979780050,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00017,979780050,,,,1,1,3,2,1,2,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00018,979780050,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00019,979780050,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00020,979780050,,,,1,0,2,1,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00021,979780050,,,,0,1,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00022,979780050,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00023,979780050,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00024,979780050,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00025,979780050,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00026,979780050,,,,0,1,1,2,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00027,979780050,,,,1,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00028,979780050,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00029,979780050,,,,1,1,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00030,979780050,,,,1,1,0,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00031,979780050,,,,1,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00032,405885064,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00033,405885064,,,,1,2,3,3,1,2,3,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00034,405885064,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00035,405885064,,,,1,0,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00036,405885064,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00037,405885064,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00038,405885064,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00039,405885064,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00040,405885064,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00041,405885064,,,,1,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00042,405885064,,,,1,0,2,1,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00043,405885064,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00044,405885064,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00045,405885064,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00046,405885064,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00047,405885064,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00048,1087979279,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00049,1087979279,,,,0,1,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00050,1087979279,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00051,1087979279,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00052,1087979279,,,,1,1,0,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00053,1087979279,,,,1,1,0,1,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00054,1087979279,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00055,1087979279,,,,1,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00056,1087979279,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00057,1087979279,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00058,1087979279,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00059,1087979279,,,,0,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00060,1087979279,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00061,1087979279,,,,1,2,2,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00062,1087979279,,,,1,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00063,1087979279,,,,0,1,0,0,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00064,2094333350,,,,1,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00065,2094333350,,,,0,0,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00066,2094333350,,,,1,1,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00067,2094333350,,,,1,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00068,2094333350,,,,1,0,2,1,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00069,2094333350,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00070,2094333350,,,,1,0,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00071,2094333350,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00072,2094333350,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00073,2094333350,,,,1,0,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00074,2094333350,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00075,2094333350,,,,0,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00076,2094333350,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00077,2094333350,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00078,2094333350,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00079,2094333350,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00080,1352786025,,,,0,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00081,1352786025,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00082,1352786025,,,,1,2,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00083,1352786025,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00084,1352786025,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00085,1352786025,,,,0,0,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00086,1352786025,,,,1,1,0,1,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00087,1352786025,,,,1,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00088,1352786025,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00089,1352786025,,,,0,1,0,1,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00090,1352786025,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00091,1352786025,,,,1,1,0,0,1,1,1,0,1
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00092,1352786025,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00093,1352786025,,,,1,1,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00094,1352786025,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00095,1352786025,,,,1,2,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00096,1381794119,,,,1,1,3,3,1,2,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00097,1381794119,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00098,1381794119,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00099,1381794119,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00100,1381794119,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00101,1381794119,,,,0,0,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00102,1381794119,,,,0,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00103,1381794119,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00104,1381794119,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00105,1381794119,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00106,1381794119,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00107,1381794119,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00108,1381794119,,,,1,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00109,1381794119,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00110,1381794119,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00111,1381794119,,,,1,1,0,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00112,1936412626,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00113,1936412626,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00114,1936412626,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00115,1936412626,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00116,1936412626,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00117,1936412626,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00118,1936412626,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00119,1936412626,,,,1,0,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00120,1936412626,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00121,1936412626,,,,0,0,3,3,0,0,3,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00122,1936412626,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00123,1936412626,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00124,1936412626,,,,1,1,0,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00125,1936412626,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00126,1936412626,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00127,1936412626,,,,1,2,3,3,1,2,3,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00128,2092135134,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00129,2092135134,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00130,2092135134,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00131,2092135134,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00132,2092135134,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00133,2092135134,,,,0,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00134,2092135134,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00135,2092135134,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00136,2092135134,,,,1,1,3,3,2,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00137,2092135134,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00138,2092135134,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00139,2092135134,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00140,2092135134,,,,1,1,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00141,2092135134,,,,1,0,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00142,2092135134,,,,1,1,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00143,2092135134,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00144,1912137630,,,,1,1,0,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00145,1912137630,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00146,1912137630,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00147,1912137630,,,,0,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00148,1912137630,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00149,1912137630,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00150,1912137630,,,,1,1,3,3,1,2,3,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00151,1912137630,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00152,1912137630,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00153,1912137630,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00154,1912137630,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00155,1912137630,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00156,1912137630,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00157,1912137630,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00158,1912137630,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00159,1912137630,,,,1,1,0,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00160,867891954,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00161,867891954,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00162,867891954,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00163,867891954,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00164,867891954,,,,1,0,1,2,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00165,867891954,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00166,867891954,,,,0,0,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00167,867891954,,,,0,1,3,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00168,867891954,,,,1,1,3,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00169,867891954,,,,0,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00170,867891954,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00171,867891954,,,,1,1,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00172,867891954,,,,1,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00173,867891954,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00174,867891954,,,,1,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00175,867891954,,,,1,0,1,2,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00176,185053013,,,,1,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00177,185053013,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00178,185053013,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00179,185053013,,,,1,2,1,2,0,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00180,185053013,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00181,185053013,,,,0,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00182,185053013,,,,1,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00183,185053013,,,,1,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00184,185053013,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00185,185053013,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00186,185053013,,,,1,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00187,185053013,,,,1,1,3,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00188,185053013,,,,1,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00189,185053013,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00190,185053013,,,,0,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00191,185053013,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00192,202266855,,,,0,1,0,1,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00193,202266855,,,,1,1,0,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00194,202266855,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00195,202266855,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00196,202266855,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00197,202266855,,,,0,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00198,202266855,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A1F,NHANES-val,,,NV00-00199,202266855,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00000,514931332,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00001,514931332,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00002,514931332,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00003,514931332,,,,0,0,0,1,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00004,514931332,,,,1,2,0,1,3,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00005,514931332,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00006,514931332,,,,0,0,0,1,0,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00007,514931332,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00008,514931332,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00009,514931332,,,,0,0,0,2,1,2,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00010,514931332,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00011,514931332,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00012,514931332,,,,0,1,1,0,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00013,514931332,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00014,514931332,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00015,514931332,,,,0,1,0,1,1,0,0,0,3
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00016,1039924967,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00017,1039924967,,,,0,1,2,0,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00018,1039924967,,,,0,0,1,1,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00019,1039924967,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00020,1039924967,,,,2,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00021,1039924967,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00022,1039924967,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00023,1039924967,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00024,1039924967,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00025,1039924967,,,,1,1,0,1,1,1,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00026,1039924967,,,,0,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00027,1039924967,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00028,1039924967,,,,1,0,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00029,1039924967,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00030,1039924967,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00031,1039924967,,,,1,1,2,1,1,0,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00032,1707997055,,,,0,1,3,3,0,0,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00033,1707997055,,,,0,0,1,1,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00034,1707997055,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00035,1707997055,,,,1,0,1,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00036,1707997055,,,,1,1,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00037,1707997055,,,,1,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00038,1707997055,,,,1,0,1,1,0,2,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00039,1707997055,,,,1,0,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00040,1707997055,,,,1,0,1,1,0,3,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00041,1707997055,,,,0,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00042,1707997055,,,,1,0,3,0,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00043,1707997055,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00044,1707997055,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00045,1707997055,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00046,1707997055,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00047,1707997055,,,,0,0,1,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00048,494434849,,,,1,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00049,494434849,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00050,494434849,,,,1,0,2,2,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00051,494434849,,,,0,1,2,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00052,494434849,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00053,494434849,,,,1,1,0,0,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00054,494434849,,,,0,0,1,2,3,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00055,494434849,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00056,494434849,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00057,494434849,,,,0,1,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00058,494434849,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00059,494434849,,,,1,0,1,1,1,1,0,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00060,494434849,,,,1,0,2,0,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00061,494434849,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00062,494434849,,,,1,1,0,1,0,1,0,2,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00063,494434849,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00064,1357311407,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00065,1357311407,,,,1,0,0,1,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00066,1357311407,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00067,1357311407,,,,0,1,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00068,1357311407,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00069,1357311407,,,,1,0,3,1,1,0,0,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00070,1357311407,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00071,1357311407,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00072,1357311407,,,,0,1,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00073,1357311407,,,,0,1,1,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00074,1357311407,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00075,1357311407,,,,1,1,0,1,2,1,2,0,3
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00076,1357311407,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00077,1357311407,,,,3,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00078,1357311407,,,,1,1,1,2,1,2,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00079,1357311407,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00080,1486865416,,,,0,0,3,1,2,0,3,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00081,1486865416,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00082,1486865416,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00083,1486865416,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00084,1486865416,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00085,1486865416,,,,1,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00086,1486865416,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00087,1486865416,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00088,1486865416,,,,2,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00089,1486865416,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00090,1486865416,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00091,1486865416,,,,0,0,1,1,3,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00092,1486865416,,,,0,0,0,0,1,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00093,1486865416,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00094,1486865416,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00095,1486865416,,,,1,2,3,1,3,1,0,3,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00096,1130217218,,,,0,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00097,1130217218,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00098,1130217218,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00099,1130217218,,,,1,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00100,1130217218,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00101,1130217218,,,,1,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00102,1130217218,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00103,1130217218,,,,0,0,1,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00104,1130217218,,,,0,0,3,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00105,1130217218,,,,1,0,0,1,1,1,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00106,1130217218,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00107,1130217218,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00108,1130217218,,,,0,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00109,1130217218,,,,0,0,1,1,2,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00110,1130217218,,,,0,1,0,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00111,1130217218,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00112,413074403,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00113,413074403,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00114,413074403,,,,0,2,2,1,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00115,413074403,,,,0,1,2,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00116,413074403,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00117,413074403,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00118,413074403,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00119,413074403,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00120,413074403,,,,0,1,2,0,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00121,413074403,,,,0,0,0,0,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00122,413074403,,,,0,2,1,1,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00123,413074403,,,,1,1,1,2,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00124,413074403,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00125,413074403,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00126,413074403,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00127,413074403,,,,1,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00128,1501003876,,,,0,0,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00129,1501003876,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00130,1501003876,,,,0,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00131,1501003876,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00132,1501003876,,,,0,0,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00133,1501003876,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00134,1501003876,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00135,1501003876,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00136,1501003876,,,,1,0,1,1,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00137,1501003876,,,,0,1,0,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00138,1501003876,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00139,1501003876,,,,3,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00140,1501003876,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00141,1501003876,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00142,1501003876,,,,1,0,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00143,1501003876,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00144,745964941,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00145,745964941,,,,1,1,1,2,0,0,2,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00146,745964941,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00147,745964941,,,,1,2,3,2,0,3,3,1,2
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00148,745964941,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00149,745964941,,,,1,0,3,1,1,2,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00150,745964941,,,,1,1,1,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00151,745964941,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00152,745964941,,,,0,0,0,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00153,745964941,,,,1,1,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00154,745964941,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00155,745964941,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00156,745964941,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00157,745964941,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00158,745964941,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00159,745964941,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00160,1084091042,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00161,1084091042,,,,1,0,2,0,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00162,1084091042,,,,1,2,3,2,2,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00163,1084091042,,,,0,0,2,0,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00164,1084091042,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00165,1084091042,,,,0,0,1,2,0,1,1,1,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00166,1084091042,,,,0,1,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00167,1084091042,,,,3,3,3,1,1,3,1,2,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00168,1084091042,,,,1,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00169,1084091042,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00170,1084091042,,,,0,1,0,3,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00171,1084091042,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00172,1084091042,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00173,1084091042,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00174,1084091042,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00175,1084091042,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00176,447346328,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00177,447346328,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00178,447346328,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00179,447346328,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00180,447346328,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00181,447346328,,,,1,0,2,3,1,3,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00182,447346328,,,,0,2,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00183,447346328,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00184,447346328,,,,0,0,0,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00185,447346328,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00186,447346328,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00187,447346328,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00188,447346328,,,,2,1,2,0,3,1,0,1,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00189,447346328,,,,0,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00190,447346328,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00191,447346328,,,,1,1,0,1,3,0,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00192,1535282725,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00193,1535282725,,,,0,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00194,1535282725,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00195,1535282725,,,,0,1,0,1,3,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00196,1535282725,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00197,1535282725,,,,1,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00198,1535282725,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,NHANES-val,,,NV00-00199,1535282725,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00000,1381129308,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00001,1381129308,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00002,1381129308,,,,2,0,1,0,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00003,1381129308,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00004,1381129308,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00005,1381129308,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00006,1381129308,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00007,1381129308,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00008,1381129308,,,,0,0,1,1,1,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00009,1381129308,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00010,1381129308,,,,2,1,1,3,0,0,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00011,1381129308,,,,0,0,1,0,1,1,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00012,1381129308,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00013,1381129308,,,,2,1,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00014,1381129308,,,,0,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00015,1381129308,,,,1,0,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00016,1504432467,,,,1,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00017,1504432467,,,,1,0,2,2,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00018,1504432467,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00019,1504432467,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00020,1504432467,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00021,1504432467,,,,0,0,0,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00022,1504432467,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00023,1504432467,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00024,1504432467,,,,1,1,1,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00025,1504432467,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00026,1504432467,,,,0,1,0,0,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00027,1504432467,,,,1,0,3,3,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00028,1504432467,,,,1,1,0,0,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00029,1504432467,,,,0,0,1,1,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00030,1504432467,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00031,1504432467,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00032,1569403010,,,,0,0,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00033,1569403010,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00034,1569403010,,,,1,0,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00035,1569403010,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00036,1569403010,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00037,1569403010,,,,2,0,0,2,2,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00038,1569403010,,,,0,0,3,3,0,2,1,2,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00039,1569403010,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00040,1569403010,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00041,1569403010,,,,0,1,0,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00042,1569403010,,,,0,0,1,0,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00043,1569403010,,,,1,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00044,1569403010,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00045,1569403010,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00046,1569403010,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00047,1569403010,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00048,2044779307,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00049,2044779307,,,,1,1,1,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00050,2044779307,,,,0,1,2,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00051,2044779307,,,,0,0,1,0,2,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00052,2044779307,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00053,2044779307,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00054,2044779307,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00055,2044779307,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00056,2044779307,,,,1,1,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00057,2044779307,,,,1,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00058,2044779307,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00059,2044779307,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00060,2044779307,,,,1,1,0,1,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00061,2044779307,,,,0,0,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00062,2044779307,,,,0,0,2,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00063,2044779307,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00064,1767399946,,,,0,3,2,0,2,1,2,3,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00065,1767399946,,,,0,1,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00066,1767399946,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00067,1767399946,,,,1,0,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00068,1767399946,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00069,1767399946,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00070,1767399946,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00071,1767399946,,,,2,1,2,2,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00072,1767399946,,,,1,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00073,1767399946,,,,1,1,3,2,2,1,0,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00074,1767399946,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00075,1767399946,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00076,1767399946,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00077,1767399946,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00078,1767399946,,,,0,1,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00079,1767399946,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00080,1627873353,,,,0,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00081,1627873353,,,,0,0,0,0,0,0,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00082,1627873353,,,,1,1,0,2,1,1,0,1,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00083,1627873353,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00084,1627873353,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00085,1627873353,,,,1,1,1,2,1,0,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00086,1627873353,,,,1,0,2,1,0,1,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00087,1627873353,,,,0,0,3,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00088,1627873353,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00089,1627873353,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00090,1627873353,,,,1,0,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00091,1627873353,,,,0,1,0,2,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00092,1627873353,,,,1,0,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00093,1627873353,,,,1,0,0,0,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00094,1627873353,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00095,1627873353,,,,0,0,1,0,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00096,1062981145,,,,0,0,2,1,0,0,1,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00097,1062981145,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00098,1062981145,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00099,1062981145,,,,0,1,1,1,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00100,1062981145,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00101,1062981145,,,,1,2,2,1,1,3,3,3,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00102,1062981145,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00103,1062981145,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00104,1062981145,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00105,1062981145,,,,0,1,1,1,0,0,0,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00106,1062981145,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00107,1062981145,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00108,1062981145,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00109,1062981145,,,,1,0,0,2,1,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00110,1062981145,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00111,1062981145,,,,1,1,0,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00112,832149708,,,,0,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00113,832149708,,,,0,2,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00114,832149708,,,,1,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00115,832149708,,,,2,1,1,2,1,2,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00116,832149708,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00117,832149708,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00118,832149708,,,,1,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00119,832149708,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00120,832149708,,,,0,0,1,0,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00121,832149708,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00122,832149708,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00123,832149708,,,,1,1,2,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00124,832149708,,,,1,0,0,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00125,832149708,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00126,832149708,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00127,832149708,,,,1,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00128,1741579946,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00129,1741579946,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00130,1741579946,,,,0,1,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00131,1741579946,,,,0,0,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00132,1741579946,,,,0,0,1,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00133,1741579946,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00134,1741579946,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00135,1741579946,,,,0,0,1,0,0,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00136,1741579946,,,,0,0,1,1,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00137,1741579946,,,,1,0,2,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00138,1741579946,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00139,1741579946,,,,1,2,3,3,1,0,0,1,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00140,1741579946,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00141,1741579946,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00142,1741579946,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00143,1741579946,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00144,2034448411,,,,1,2,3,2,1,3,0,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00145,2034448411,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00146,2034448411,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00147,2034448411,,,,1,0,0,0,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00148,2034448411,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00149,2034448411,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00150,2034448411,,,,1,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00151,2034448411,,,,1,0,1,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00152,2034448411,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00153,2034448411,,,,0,0,2,0,1,1,1,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00154,2034448411,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00155,2034448411,,,,0,0,1,1,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00156,2034448411,,,,0,1,0,1,0,0,1,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00157,2034448411,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00158,2034448411,,,,1,1,0,0,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00159,2034448411,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00160,110147642,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00161,110147642,,,,1,1,3,3,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00162,110147642,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00163,110147642,,,,1,0,1,2,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00164,110147642,,,,0,0,1,1,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00165,110147642,,,,1,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00166,110147642,,,,1,2,2,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00167,110147642,,,,3,3,1,3,1,0,3,2,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00168,110147642,,,,0,0,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00169,110147642,,,,0,0,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00170,110147642,,,,0,0,2,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00171,110147642,,,,1,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00172,110147642,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00173,110147642,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00174,110147642,,,,0,0,1,1,1,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00175,110147642,,,,1,1,3,2,3,2,3,0,2
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00176,316510650,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00177,316510650,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00178,316510650,,,,1,1,1,3,2,0,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00179,316510650,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00180,316510650,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00181,316510650,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00182,316510650,,,,0,0,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00183,316510650,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00184,316510650,,,,1,0,0,0,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00185,316510650,,,,0,0,2,1,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00186,316510650,,,,0,2,2,1,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00187,316510650,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00188,316510650,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00189,316510650,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00190,316510650,,,,2,0,0,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00191,316510650,,,,1,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00192,1530579006,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00193,1530579006,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00194,1530579006,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00195,1530579006,,,,1,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00196,1530579006,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00197,1530579006,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00198,1530579006,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,NHANES-val,,,NV00-00199,1530579006,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00000,1327535094,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00001,1327535094,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00002,1327535094,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00003,1327535094,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00004,1327535094,,,,0,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00005,1327535094,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00006,1327535094,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00007,1327535094,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00008,1327535094,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00009,1327535094,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00010,1327535094,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00011,1327535094,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00012,1327535094,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00013,1327535094,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00014,1327535094,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00015,1327535094,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00016,1024808827,,,,1,0,2,1,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00017,1024808827,,,,0,0,1,2,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00018,1024808827,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00019,1024808827,,,,1,2,1,1,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00020,1024808827,,,,1,2,3,3,2,3,2,0,3
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00021,1024808827,,,,1,1,2,1,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00022,1024808827,,,,1,0,0,1,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00023,1024808827,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00024,1024808827,,,,1,1,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00025,1024808827,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00026,1024808827,,,,1,1,0,3,1,0,3,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00027,1024808827,,,,1,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00028,1024808827,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00029,1024808827,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00030,1024808827,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00031,1024808827,,,,0,0,0,0,1,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00032,1115444254,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00033,1115444254,,,,0,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00034,1115444254,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00035,1115444254,,,,0,1,3,2,1,0,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00036,1115444254,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00037,1115444254,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00038,1115444254,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00039,1115444254,,,,0,0,2,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00040,1115444254,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00041,1115444254,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00042,1115444254,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00043,1115444254,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00044,1115444254,,,,1,0,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00045,1115444254,,,,1,1,2,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00046,1115444254,,,,0,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00047,1115444254,,,,1,1,0,2,1,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00048,612790517,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00049,612790517,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00050,612790517,,,,1,1,0,1,1,0,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00051,612790517,,,,1,0,1,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00052,612790517,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00053,612790517,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00054,612790517,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00055,612790517,,,,1,0,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00056,612790517,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00057,612790517,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00058,612790517,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00059,612790517,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00060,612790517,,,,0,1,3,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00061,612790517,,,,0,1,0,1,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00062,612790517,,,,1,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00063,612790517,,,,1,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00064,777418542,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00065,777418542,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00066,777418542,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00067,777418542,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00068,777418542,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00069,777418542,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00070,777418542,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00071,777418542,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00072,777418542,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00073,777418542,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00074,777418542,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00075,777418542,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00076,777418542,,,,0,1,1,0,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00077,777418542,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00078,777418542,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00079,777418542,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00080,354843734,,,,1,0,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00081,354843734,,,,1,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00082,354843734,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00083,354843734,,,,1,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00084,354843734,,,,1,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00085,354843734,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00086,354843734,,,,1,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00087,354843734,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00088,354843734,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00089,354843734,,,,0,1,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00090,354843734,,,,0,0,1,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00091,354843734,,,,1,1,2,1,2,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00092,354843734,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00093,354843734,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00094,354843734,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00095,354843734,,,,1,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00096,1471892250,,,,1,1,3,2,2,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00097,1471892250,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00098,1471892250,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00099,1471892250,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00100,1471892250,,,,1,0,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00101,1471892250,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00102,1471892250,,,,0,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00103,1471892250,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00104,1471892250,,,,1,1,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00105,1471892250,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00106,1471892250,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00107,1471892250,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00108,1471892250,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00109,1471892250,,,,1,1,1,2,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00110,1471892250,,,,0,1,1,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00111,1471892250,,,,1,1,3,2,1,0,2,2,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00112,356756488,,,,1,1,0,1,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00113,356756488,,,,0,0,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00114,356756488,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00115,356756488,,,,1,1,2,2,3,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00116,356756488,,,,0,0,2,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00117,356756488,,,,1,1,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00118,356756488,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00119,356756488,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00120,356756488,,,,0,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00121,356756488,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00122,356756488,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00123,356756488,,,,1,0,3,3,0,2,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00124,356756488,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00125,356756488,,,,0,2,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00126,356756488,,,,0,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00127,356756488,,,,0,1,2,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00128,1294089506,,,,0,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00129,1294089506,,,,0,0,1,0,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00130,1294089506,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00131,1294089506,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00132,1294089506,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00133,1294089506,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00134,1294089506,,,,1,0,2,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00135,1294089506,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00136,1294089506,,,,1,1,2,1,2,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00137,1294089506,,,,1,1,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00138,1294089506,,,,0,0,1,1,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00139,1294089506,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00140,1294089506,,,,1,0,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00141,1294089506,,,,1,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00142,1294089506,,,,1,1,0,1,0,0,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00143,1294089506,,,,1,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00144,1683361649,,,,0,2,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00145,1683361649,,,,1,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00146,1683361649,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00147,1683361649,,,,0,0,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00148,1683361649,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00149,1683361649,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00150,1683361649,,,,2,1,3,3,2,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00151,1683361649,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00152,1683361649,,,,0,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00153,1683361649,,,,1,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00154,1683361649,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00155,1683361649,,,,2,1,3,3,3,2,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00156,1683361649,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00157,1683361649,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00158,1683361649,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00159,1683361649,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00160,160543951,,,,1,2,2,1,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00161,160543951,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00162,160543951,,,,1,1,2,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00163,160543951,,,,1,0,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00164,160543951,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00165,160543951,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00166,160543951,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00167,160543951,,,,1,1,2,2,3,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00168,160543951,,,,1,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00169,160543951,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00170,160543951,,,,0,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00171,160543951,,,,0,0,1,1,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00172,160543951,,,,0,1,0,0,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00173,160543951,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00174,160543951,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00175,160543951,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00176,621807620,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00177,621807620,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00178,621807620,,,,0,1,2,1,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00179,621807620,,,,1,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00180,621807620,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00181,621807620,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00182,621807620,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00183,621807620,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00184,621807620,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00185,621807620,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00186,621807620,,,,1,1,3,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00187,621807620,,,,1,2,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00188,621807620,,,,1,0,2,3,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00189,621807620,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00190,621807620,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00191,621807620,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00192,283579602,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00193,283579602,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00194,283579602,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00195,283579602,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00196,283579602,,,,1,1,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00197,283579602,,,,1,1,3,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00198,283579602,,,,1,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,NHANES-val,,,NV00-00199,283579602,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00000,1721793022,,,,1,1,2,2,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00001,1721793022,,,,1,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00002,1721793022,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00003,1721793022,,,,1,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00004,1721793022,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00005,1721793022,,,,1,0,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00006,1721793022,,,,1,1,2,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00007,1721793022,,,,1,0,2,1,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00008,1721793022,,,,1,1,0,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00009,1721793022,,,,1,1,0,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00010,1721793022,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00011,1721793022,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00012,1721793022,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00013,1721793022,,,,0,1,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00014,1721793022,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00015,1721793022,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00016,1623136224,,,,0,0,0,0,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00017,1623136224,,,,1,1,3,3,2,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00018,1623136224,,,,1,1,2,1,0,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00019,1623136224,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00020,1623136224,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00021,1623136224,,,,1,1,2,1,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00022,1623136224,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00023,1623136224,,,,1,1,2,1,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00024,1623136224,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00025,1623136224,,,,1,1,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00026,1623136224,,,,1,0,2,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00027,1623136224,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00028,1623136224,,,,0,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00029,1623136224,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00030,1623136224,,,,0,0,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00031,1623136224,,,,1,1,0,1,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00032,2134494977,,,,1,1,0,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00033,2134494977,,,,1,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00034,2134494977,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00035,2134494977,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00036,2134494977,,,,1,0,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00037,2134494977,,,,1,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00038,2134494977,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00039,2134494977,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00040,2134494977,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00041,2134494977,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00042,2134494977,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00043,2134494977,,,,1,1,2,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00044,2134494977,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00045,2134494977,,,,1,2,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00046,2134494977,,,,1,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00047,2134494977,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00048,940679877,,,,1,0,1,0,0,1,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00049,940679877,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00050,940679877,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00051,940679877,,,,0,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00052,940679877,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00053,940679877,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00054,940679877,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00055,940679877,,,,0,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00056,940679877,,,,0,1,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00057,940679877,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00058,940679877,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00059,940679877,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00060,940679877,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00061,940679877,,,,1,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00062,940679877,,,,1,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00063,940679877,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00064,843369595,,,,0,0,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00065,843369595,,,,0,1,2,1,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00066,843369595,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00067,843369595,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00068,843369595,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00069,843369595,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00070,843369595,,,,0,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00071,843369595,,,,0,0,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00072,843369595,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00073,843369595,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00074,843369595,,,,1,1,0,0,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00075,843369595,,,,1,1,2,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00076,843369595,,,,0,1,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00077,843369595,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00078,843369595,,,,1,1,2,1,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00079,843369595,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00080,1580151950,,,,0,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00081,1580151950,,,,1,1,0,1,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00082,1580151950,,,,1,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00083,1580151950,,,,0,1,2,1,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00084,1580151950,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00085,1580151950,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00086,1580151950,,,,1,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00087,1580151950,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00088,1580151950,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00089,1580151950,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00090,1580151950,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00091,1580151950,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00092,1580151950,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00093,1580151950,,,,1,0,1,2,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00094,1580151950,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00095,1580151950,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00096,1380414235,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00097,1380414235,,,,2,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00098,1380414235,,,,1,1,2,2,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00099,1380414235,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00100,1380414235,,,,1,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00101,1380414235,,,,1,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00102,1380414235,,,,1,2,1,2,0,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00103,1380414235,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00104,1380414235,,,,1,2,0,1,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00105,1380414235,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00106,1380414235,,,,1,2,0,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00107,1380414235,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00108,1380414235,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00109,1380414235,,,,1,1,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00110,1380414235,,,,0,1,0,0,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00111,1380414235,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00112,1211137056,,,,1,1,2,2,2,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00113,1211137056,,,,0,1,2,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00114,1211137056,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00115,1211137056,,,,1,1,2,1,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00116,1211137056,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00117,1211137056,,,,1,1,0,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00118,1211137056,,,,1,0,2,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00119,1211137056,,,,0,0,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00120,1211137056,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00121,1211137056,,,,0,0,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00122,1211137056,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00123,1211137056,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00124,1211137056,,,,0,1,0,2,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00125,1211137056,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00126,1211137056,,,,0,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00127,1211137056,,,,2,3,3,2,1,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00128,996538614,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00129,996538614,,,,1,0,1,1,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00130,996538614,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00131,996538614,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00132,996538614,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00133,996538614,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00134,996538614,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00135,996538614,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00136,996538614,,,,1,1,2,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00137,996538614,,,,0,1,1,1,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00138,996538614,,,,1,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00139,996538614,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00140,996538614,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00141,996538614,,,,0,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00142,996538614,,,,1,0,1,1,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00143,996538614,,,,1,1,2,2,2,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00144,553202777,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00145,553202777,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00146,553202777,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00147,553202777,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00148,553202777,,,,1,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00149,553202777,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00150,553202777,,,,0,1,3,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00151,553202777,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00152,553202777,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00153,553202777,,,,1,1,0,2,0,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00154,553202777,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00155,553202777,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00156,553202777,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00157,553202777,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00158,553202777,,,,1,0,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00159,553202777,,,,1,0,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00160,556934075,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00161,556934075,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00162,556934075,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00163,556934075,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00164,556934075,,,,0,1,0,2,0,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00165,556934075,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00166,556934075,,,,1,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00167,556934075,,,,2,2,3,3,1,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00168,556934075,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00169,556934075,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00170,556934075,,,,1,1,0,2,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00171,556934075,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00172,556934075,,,,0,0,1,2,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00173,556934075,,,,1,1,2,2,1,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00174,556934075,,,,1,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00175,556934075,,,,0,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00176,2143968578,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00177,2143968578,,,,1,0,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00178,2143968578,,,,1,0,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00179,2143968578,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00180,2143968578,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00181,2143968578,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00182,2143968578,,,,0,1,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00183,2143968578,,,,0,1,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00184,2143968578,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00185,2143968578,,,,0,1,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00186,2143968578,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00187,2143968578,,,,1,2,3,3,2,2,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00188,2143968578,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00189,2143968578,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00190,2143968578,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00191,2143968578,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00192,1245997436,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00193,1245997436,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00194,1245997436,,,,1,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00195,1245997436,,,,0,0,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00196,1245997436,,,,1,0,2,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00197,1245997436,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00198,1245997436,,,,0,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.5,NHANES-val,,,NV00-00199,1245997436,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00000,930388804,,,,1,1,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00001,930388804,,,,0,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00002,930388804,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00003,930388804,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00004,930388804,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00005,930388804,,,,1,1,0,1,2,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00006,930388804,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00007,930388804,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00008,930388804,,,,1,0,2,1,0,0,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00009,930388804,,,,1,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00010,930388804,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00011,930388804,,,,1,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00012,930388804,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00013,930388804,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00014,930388804,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00015,930388804,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00016,536030505,,,,0,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00017,536030505,,,,1,1,3,3,2,2,3,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00018,536030505,,,,0,1,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00019,536030505,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00020,536030505,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00021,536030505,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00022,536030505,,,,1,1,0,1,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00023,536030505,,,,1,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00024,536030505,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00025,536030505,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00026,536030505,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00027,536030505,,,,0,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00028,536030505,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00029,536030505,,,,1,1,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00030,536030505,,,,1,2,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00031,536030505,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00032,1950115462,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00033,1950115462,,,,1,1,3,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00034,1950115462,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00035,1950115462,,,,0,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00036,1950115462,,,,0,0,1,0,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00037,1950115462,,,,1,1,0,1,0,2,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00038,1950115462,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00039,1950115462,,,,1,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00040,1950115462,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00041,1950115462,,,,1,1,0,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00042,1950115462,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00043,1950115462,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00044,1950115462,,,,1,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00045,1950115462,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00046,1950115462,,,,0,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00047,1950115462,,,,1,2,0,1,1,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00048,1000507920,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00049,1000507920,,,,0,0,1,0,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00050,1000507920,,,,1,1,2,1,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00051,1000507920,,,,0,1,2,2,0,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00052,1000507920,,,,1,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00053,1000507920,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00054,1000507920,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00055,1000507920,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00056,1000507920,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00057,1000507920,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00058,1000507920,,,,1,1,0,0,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00059,1000507920,,,,0,0,1,0,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00060,1000507920,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00061,1000507920,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00062,1000507920,,,,1,0,0,2,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00063,1000507920,,,,1,1,1,1,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00064,1903768823,,,,1,1,0,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00065,1903768823,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00066,1903768823,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00067,1903768823,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00068,1903768823,,,,0,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00069,1903768823,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00070,1903768823,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00071,1903768823,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00072,1903768823,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00073,1903768823,,,,0,0,3,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00074,1903768823,,,,1,2,0,1,0,2,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00075,1903768823,,,,1,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00076,1903768823,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00077,1903768823,,,,1,1,2,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00078,1903768823,,,,0,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00079,1903768823,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00080,1951588871,,,,0,1,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00081,1951588871,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00082,1951588871,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00083,1951588871,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00084,1951588871,,,,1,1,0,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00085,1951588871,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00086,1951588871,,,,1,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00087,1951588871,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00088,1951588871,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00089,1951588871,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00090,1951588871,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00091,1951588871,,,,1,1,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00092,1951588871,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00093,1951588871,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00094,1951588871,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00095,1951588871,,,,0,0,1,0,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00096,900871692,,,,1,2,3,3,1,2,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00097,900871692,,,,0,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00098,900871692,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00099,900871692,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00100,900871692,,,,1,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00101,900871692,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00102,900871692,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00103,900871692,,,,0,0,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00104,900871692,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00105,900871692,,,,1,1,2,2,0,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00106,900871692,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00107,900871692,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00108,900871692,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00109,900871692,,,,0,1,2,1,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00110,900871692,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00111,900871692,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00112,831384901,,,,1,1,2,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00113,831384901,,,,1,1,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00114,831384901,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00115,831384901,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00116,831384901,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00117,831384901,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00118,831384901,,,,1,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00119,831384901,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00120,831384901,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00121,831384901,,,,0,0,3,3,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00122,831384901,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00123,831384901,,,,1,1,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00124,831384901,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00125,831384901,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00126,831384901,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00127,831384901,,,,1,2,3,3,1,2,3,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00128,175760477,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00129,175760477,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00130,175760477,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00131,175760477,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00132,175760477,,,,0,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00133,175760477,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00134,175760477,,,,1,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00135,175760477,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00136,175760477,,,,1,1,3,3,1,2,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00137,175760477,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00138,175760477,,,,1,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00139,175760477,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00140,175760477,,,,1,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00141,175760477,,,,1,1,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00142,175760477,,,,1,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00143,175760477,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00144,1354817327,,,,1,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00145,1354817327,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00146,1354817327,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00147,1354817327,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00148,1354817327,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00149,1354817327,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00150,1354817327,,,,1,2,3,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00151,1354817327,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00152,1354817327,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00153,1354817327,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00154,1354817327,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00155,1354817327,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00156,1354817327,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00157,1354817327,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00158,1354817327,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00159,1354817327,,,,1,1,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00160,1235133223,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00161,1235133223,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00162,1235133223,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00163,1235133223,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00164,1235133223,,,,1,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00165,1235133223,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00166,1235133223,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00167,1235133223,,,,2,3,3,3,1,2,3,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00168,1235133223,,,,1,1,3,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00169,1235133223,,,,0,0,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00170,1235133223,,,,1,1,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00171,1235133223,,,,0,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00172,1235133223,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00173,1235133223,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00174,1235133223,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00175,1235133223,,,,1,1,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00176,1159953702,,,,1,1,0,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00177,1159953702,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00178,1159953702,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00179,1159953702,,,,0,0,1,0,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00180,1159953702,,,,0,0,2,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00181,1159953702,,,,1,1,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00182,1159953702,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00183,1159953702,,,,0,0,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00184,1159953702,,,,1,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00185,1159953702,,,,1,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00186,1159953702,,,,1,0,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00187,1159953702,,,,0,1,2,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00188,1159953702,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00189,1159953702,,,,1,0,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00190,1159953702,,,,1,1,0,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00191,1159953702,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00192,301370540,,,,0,0,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00193,301370540,,,,1,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00194,301370540,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00195,301370540,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00196,301370540,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00197,301370540,,,,0,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00198,301370540,,,,1,2,1,2,0,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.75,NHANES-val,,,NV00-00199,301370540,,,,1,0,1,2,0,1,2,0,0

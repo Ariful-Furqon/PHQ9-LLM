@@ -1,0 +1,1201 @@
+model,condition,sample,draw,n_local,respondent,seed,temperature,top_p,top_k,q1,q2,q3,q4,q5,q6,q7,q8,q9
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00000,368719890,,,,0,1,1,2,0,0,1,1,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00001,368719890,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00002,368719890,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00003,368719890,,,,1,0,1,0,2,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00004,368719890,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00005,368719890,,,,1,0,1,1,0,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00006,368719890,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00007,368719890,,,,2,1,1,1,0,1,1,0,1
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00008,1084280639,,,,0,2,1,1,1,3,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00009,1084280639,,,,3,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00010,1084280639,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00011,1084280639,,,,0,0,0,0,0,1,0,1,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00012,1084280639,,,,0,2,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00013,1084280639,,,,1,3,3,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00014,1084280639,,,,0,0,1,2,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00015,1084280639,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00016,1882402618,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00017,1882402618,,,,1,1,2,1,1,1,1,1,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00018,1882402618,,,,0,0,1,0,0,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00019,1882402618,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00020,1882402618,,,,0,0,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00021,1882402618,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00022,1882402618,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00023,1882402618,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00024,152986757,,,,0,0,3,3,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00025,152986757,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00026,152986757,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00027,152986757,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00028,152986757,,,,0,1,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00029,152986757,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00030,152986757,,,,0,0,2,1,2,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00031,152986757,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00032,99349017,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00033,99349017,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00034,99349017,,,,1,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00035,99349017,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00036,99349017,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00037,99349017,,,,0,2,1,1,2,2,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00038,99349017,,,,1,1,1,1,1,0,1,1,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00039,99349017,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00040,1784947655,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00041,1784947655,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00042,1784947655,,,,0,1,0,1,1,0,1,1,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00043,1784947655,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00044,1784947655,,,,1,0,0,1,0,3,2,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00045,1784947655,,,,1,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00046,1784947655,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00047,1784947655,,,,0,1,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00048,2031223944,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00049,2031223944,,,,0,1,1,1,1,1,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00050,2031223944,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00051,2031223944,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00052,2031223944,,,,0,1,1,0,1,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00053,2031223944,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00054,2031223944,,,,1,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00055,2031223944,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00056,1848594191,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00057,1848594191,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00058,1848594191,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00059,1848594191,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00060,1848594191,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00061,1848594191,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00062,1848594191,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00063,1848594191,,,,3,2,0,2,0,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00064,998459500,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00065,998459500,,,,1,1,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00066,998459500,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00067,998459500,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00068,998459500,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00069,998459500,,,,3,0,0,0,0,3,2,1,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00070,998459500,,,,0,1,2,2,2,2,0,1,1
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00071,998459500,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00072,1588600763,,,,0,0,1,1,0,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00073,1588600763,,,,2,0,3,0,0,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00074,1588600763,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00075,1588600763,,,,3,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00076,1588600763,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00077,1588600763,,,,0,1,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00078,1588600763,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00079,1588600763,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00080,1989467937,,,,0,1,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00081,1989467937,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00082,1989467937,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00083,1989467937,,,,0,0,0,1,0,3,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00084,1989467937,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00085,1989467937,,,,1,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00086,1989467937,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00087,1989467937,,,,1,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00088,938333896,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00089,938333896,,,,0,2,1,2,1,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00090,938333896,,,,1,1,2,1,0,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00091,938333896,,,,1,1,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00092,938333896,,,,0,1,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00093,938333896,,,,1,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00094,938333896,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00095,938333896,,,,0,0,1,0,1,3,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00096,1662645451,,,,1,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00097,1662645451,,,,1,1,0,1,2,1,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00098,1662645451,,,,0,1,3,2,3,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Mexico,,,ME00-00099,1662645451,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00000,1477598648,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00001,1477598648,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00002,1477598648,,,,1,1,3,3,2,2,0,1,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00003,1477598648,,,,3,3,3,1,1,1,2,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00004,1477598648,,,,0,1,2,3,0,1,0,1,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00005,1477598648,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00006,1477598648,,,,0,0,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00007,1477598648,,,,0,2,2,2,2,2,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00008,304832499,,,,0,0,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00009,304832499,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00010,304832499,,,,1,1,1,1,1,1,1,0,1
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00011,304832499,,,,1,2,2,1,0,2,1,1,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00012,304832499,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00013,304832499,,,,0,2,0,2,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00014,304832499,,,,0,0,1,2,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00015,304832499,,,,0,0,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00016,288770048,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00017,288770048,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00018,288770048,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00019,288770048,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00020,288770048,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00021,288770048,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00022,288770048,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00023,288770048,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00024,1930390240,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00025,1930390240,,,,1,1,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00026,1930390240,,,,0,0,1,0,1,0,0,1,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00027,1930390240,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00028,1930390240,,,,0,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00029,1930390240,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00030,1930390240,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00031,1930390240,,,,0,0,3,1,1,0,1,2,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00032,1532796428,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00033,1532796428,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00034,1532796428,,,,0,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00035,1532796428,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00036,1532796428,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00037,1532796428,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00038,1532796428,,,,1,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00039,1532796428,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00040,60335830,,,,1,1,0,2,1,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00041,60335830,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00042,60335830,,,,0,1,0,1,2,0,0,1,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00043,60335830,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00044,60335830,,,,0,0,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00045,60335830,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00046,60335830,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00047,60335830,,,,1,0,2,1,2,0,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00048,846237031,,,,1,2,2,2,1,2,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00049,846237031,,,,1,1,2,1,2,0,2,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00050,846237031,,,,1,0,3,2,2,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00051,846237031,,,,0,1,1,1,0,1,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00052,846237031,,,,0,0,1,1,1,1,2,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00053,846237031,,,,1,0,1,1,0,3,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00054,846237031,,,,0,0,0,0,0,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00055,846237031,,,,0,1,0,3,2,0,1,1,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00056,105483829,,,,0,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00057,105483829,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00058,105483829,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00059,105483829,,,,1,2,2,1,0,2,1,0,2
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00060,105483829,,,,0,0,2,1,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00061,105483829,,,,0,2,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00062,105483829,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00063,105483829,,,,0,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00064,909928536,,,,1,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00065,909928536,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00066,909928536,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00067,909928536,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00068,909928536,,,,0,1,0,2,1,0,0,1,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00069,909928536,,,,1,0,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00070,909928536,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00071,909928536,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00072,2028265324,,,,0,0,1,1,1,0,2,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00073,2028265324,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00074,2028265324,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00075,2028265324,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00076,2028265324,,,,1,1,1,1,1,2,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00077,2028265324,,,,1,1,1,1,1,1,1,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00078,2028265324,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00079,2028265324,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00080,2104970634,,,,1,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00081,2104970634,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00082,2104970634,,,,3,2,1,2,3,3,1,1,1
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00083,2104970634,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00084,2104970634,,,,3,1,1,2,3,1,0,1,1
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00085,2104970634,,,,0,1,1,2,3,1,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00086,2104970634,,,,1,1,2,1,2,1,0,0,1
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00087,2104970634,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00088,1534471138,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00089,1534471138,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00090,1534471138,,,,0,1,3,1,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00091,1534471138,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00092,1534471138,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00093,1534471138,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00094,1534471138,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00095,1534471138,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00096,1147145289,,,,0,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00097,1147145289,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00098,1147145289,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct+lora-qwen7b (forced),A6,Bangladesh,,,BA00-00099,1147145289,,,,1,0,1,1,0,1,0,1,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00000,1245484065,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00001,1245484065,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00002,1245484065,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00003,1245484065,,,,1,2,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00004,1245484065,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00005,1245484065,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00006,1245484065,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00007,1245484065,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00008,290775256,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00009,290775256,,,,2,3,1,3,1,2,3,0,1
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00010,290775256,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00011,290775256,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00012,290775256,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00013,290775256,,,,2,3,1,3,1,2,2,0,1
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00014,290775256,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00015,290775256,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00016,770683239,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00017,770683239,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00018,770683239,,,,2,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00019,770683239,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00020,770683239,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00021,770683239,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00022,770683239,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00023,770683239,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00024,876959691,,,,1,2,2,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00025,876959691,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00026,876959691,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00027,876959691,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00028,876959691,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00029,876959691,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00030,876959691,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00031,876959691,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00032,791511873,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00033,791511873,,,,1,2,1,2,0,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00034,791511873,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00035,791511873,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00036,791511873,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00037,791511873,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00038,791511873,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00039,791511873,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00040,1929346898,,,,1,2,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00041,1929346898,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00042,1929346898,,,,1,2,1,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00043,1929346898,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00044,1929346898,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00045,1929346898,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00046,1929346898,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00047,1929346898,,,,2,3,1,3,2,2,3,0,1
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00048,674109448,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00049,674109448,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00050,674109448,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00051,674109448,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00052,674109448,,,,1,2,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00053,674109448,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00054,674109448,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00055,674109448,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00056,1508631793,,,,2,3,2,3,1,2,3,0,1
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00057,1508631793,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00058,1508631793,,,,2,3,1,3,1,2,3,0,1
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00059,1508631793,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00060,1508631793,,,,2,3,1,3,1,2,2,0,1
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00061,1508631793,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00062,1508631793,,,,2,3,1,3,1,2,2,0,1
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00063,1508631793,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00064,1698492004,,,,1,2,1,2,1,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00065,1698492004,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00066,1698492004,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00067,1698492004,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00068,1698492004,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00069,1698492004,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00070,1698492004,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00071,1698492004,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00072,606042976,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00073,606042976,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00074,606042976,,,,1,2,2,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00075,606042976,,,,1,2,1,2,1,2,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00076,606042976,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00077,606042976,,,,1,2,0,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00078,606042976,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00079,606042976,,,,1,2,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00080,1626052792,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00081,1626052792,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00082,1626052792,,,,1,2,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00083,1626052792,,,,1,2,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00084,1626052792,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00085,1626052792,,,,2,3,1,3,2,2,3,0,1
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00086,1626052792,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00087,1626052792,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00088,695340168,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00089,695340168,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00090,695340168,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00091,695340168,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00092,695340168,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00093,695340168,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00094,695340168,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00095,695340168,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00096,332361755,,,,1,2,1,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00097,332361755,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00098,332361755,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Mexico,,,ME00-00099,332361755,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00000,1040120246,,,,1,1,2,2,2,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00001,1040120246,,,,1,2,3,3,2,3,3,2,2
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00002,1040120246,,,,1,1,2,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00003,1040120246,,,,1,1,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00004,1040120246,,,,1,1,2,3,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00005,1040120246,,,,1,2,2,3,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00006,1040120246,,,,1,2,3,3,2,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00007,1040120246,,,,1,2,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00008,2118649968,,,,1,2,3,3,1,2,3,2,2
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00009,2118649968,,,,1,2,3,3,2,3,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00010,2118649968,,,,1,2,3,3,2,2,3,1,2
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00011,2118649968,,,,1,2,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00012,2118649968,,,,1,2,3,3,2,2,3,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00013,2118649968,,,,1,1,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00014,2118649968,,,,1,1,2,2,2,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00015,2118649968,,,,1,2,2,3,1,2,3,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00016,876912388,,,,1,1,2,2,2,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00017,876912388,,,,1,2,3,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00018,876912388,,,,1,1,2,2,2,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00019,876912388,,,,1,2,3,3,2,2,3,1,2
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00020,876912388,,,,1,1,2,2,1,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00021,876912388,,,,1,2,3,3,2,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00022,876912388,,,,1,2,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00023,876912388,,,,1,1,2,2,2,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00024,309925056,,,,1,2,2,3,1,2,3,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00025,309925056,,,,1,2,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00026,309925056,,,,1,1,2,2,1,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00027,309925056,,,,1,1,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00028,309925056,,,,1,2,3,2,2,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00029,309925056,,,,1,2,2,3,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00030,309925056,,,,1,1,2,3,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00031,309925056,,,,1,1,2,2,2,1,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00032,1124883739,,,,1,2,3,3,2,3,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00033,1124883739,,,,1,2,3,3,2,3,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00034,1124883739,,,,1,2,3,3,2,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00035,1124883739,,,,1,1,2,2,1,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00036,1124883739,,,,1,2,3,3,2,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00037,1124883739,,,,1,2,2,2,1,1,2,0,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00038,1124883739,,,,1,2,3,3,3,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00039,1124883739,,,,1,2,3,3,2,3,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00040,1072620709,,,,1,2,3,3,2,2,3,1,2
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00041,1072620709,,,,1,1,2,2,2,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00042,1072620709,,,,1,1,2,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00043,1072620709,,,,1,1,2,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00044,1072620709,,,,1,2,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00045,1072620709,,,,1,2,2,3,1,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00046,1072620709,,,,1,1,2,2,1,2,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00047,1072620709,,,,1,2,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00048,786787737,,,,1,2,3,3,2,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00049,786787737,,,,1,2,2,3,1,3,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00050,786787737,,,,1,1,2,2,2,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00051,786787737,,,,1,1,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00052,786787737,,,,1,2,2,3,0,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00053,786787737,,,,1,1,2,2,1,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00054,786787737,,,,1,1,2,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00055,786787737,,,,1,2,3,3,2,3,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00056,1111642333,,,,1,2,3,3,2,2,3,1,2
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00057,1111642333,,,,1,2,3,3,2,2,3,2,2
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00058,1111642333,,,,1,1,2,2,2,2,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00059,1111642333,,,,1,2,3,3,2,3,3,2,2
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00060,1111642333,,,,1,2,3,3,2,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00061,1111642333,,,,1,1,2,2,1,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00062,1111642333,,,,1,2,3,3,2,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00063,1111642333,,,,1,1,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00064,253627833,,,,1,2,3,3,2,3,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00065,253627833,,,,1,2,1,2,3,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00066,253627833,,,,1,2,2,3,1,3,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00067,253627833,,,,1,1,2,2,2,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00068,253627833,,,,1,2,2,3,2,2,1,1,3
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00069,253627833,,,,1,1,2,2,1,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00070,253627833,,,,1,2,3,3,2,2,2,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00071,253627833,,,,1,1,2,2,1,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00072,1843159194,,,,1,2,3,3,2,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00073,1843159194,,,,1,1,2,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00074,1843159194,,,,1,1,2,2,1,2,2,0,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00075,1843159194,,,,1,2,3,3,2,3,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00076,1843159194,,,,1,1,2,2,1,2,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00077,1843159194,,,,1,2,3,3,2,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00078,1843159194,,,,0,1,2,2,1,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00079,1843159194,,,,1,1,2,2,0,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00080,1673143273,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00081,1673143273,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00082,1673143273,,,,1,2,3,3,2,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00083,1673143273,,,,1,1,2,2,1,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00084,1673143273,,,,1,2,2,3,0,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00085,1673143273,,,,1,2,3,3,2,3,3,2,3
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00086,1673143273,,,,1,2,3,3,2,2,3,1,2
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00087,1673143273,,,,1,1,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00088,312334992,,,,1,1,2,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00089,312334992,,,,1,2,3,3,2,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00090,312334992,,,,1,2,3,3,2,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00091,312334992,,,,1,2,3,3,2,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00092,312334992,,,,1,2,3,3,2,3,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00093,312334992,,,,1,2,2,2,1,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00094,312334992,,,,1,2,2,3,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00095,312334992,,,,1,2,2,3,1,3,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00096,2018795700,,,,1,2,2,3,1,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00097,2018795700,,,,1,2,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00098,2018795700,,,,1,2,3,3,2,2,3,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Mexico,,,ME00-00099,2018795700,,,,1,2,3,3,2,2,3,1,2
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00000,1442307224,,,,1,2,2,3,0,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00001,1442307224,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00002,1442307224,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00003,1442307224,,,,2,1,2,2,1,0,0,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00004,1442307224,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00005,1442307224,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00006,1442307224,,,,1,1,1,2,1,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00007,1442307224,,,,1,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00008,1669340146,,,,1,0,1,1,3,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00009,1669340146,,,,1,2,3,3,0,1,3,2,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00010,1669340146,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00011,1669340146,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00012,1669340146,,,,1,1,2,1,0,0,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00013,1669340146,,,,1,1,3,3,2,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00014,1669340146,,,,1,1,0,1,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00015,1669340146,,,,1,2,1,3,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00016,210687575,,,,1,2,1,1,2,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00017,210687575,,,,0,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00018,210687575,,,,1,1,3,1,0,2,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00019,210687575,,,,1,2,0,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00020,210687575,,,,1,0,2,0,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00021,210687575,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00022,210687575,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00023,210687575,,,,1,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00024,583437735,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00025,583437735,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00026,583437735,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00027,583437735,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00028,583437735,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00029,583437735,,,,1,0,0,0,3,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00030,583437735,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00031,583437735,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00032,435078308,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00033,435078308,,,,0,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00034,435078308,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00035,435078308,,,,1,1,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00036,435078308,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00037,435078308,,,,2,1,0,3,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00038,435078308,,,,2,1,3,3,0,1,1,0,3
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00039,435078308,,,,2,1,2,3,2,3,2,2,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00040,817078071,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00041,817078071,,,,1,1,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00042,817078071,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00043,817078071,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00044,817078071,,,,1,0,1,1,2,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00045,817078071,,,,1,0,3,1,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00046,817078071,,,,1,1,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00047,817078071,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00048,2101608288,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00049,2101608288,,,,1,1,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00050,2101608288,,,,3,2,3,2,2,2,3,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00051,2101608288,,,,0,0,0,0,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00052,2101608288,,,,0,0,0,1,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00053,2101608288,,,,0,1,2,0,2,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00054,2101608288,,,,1,1,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00055,2101608288,,,,1,1,2,2,1,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00056,1742757688,,,,1,2,1,2,2,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00057,1742757688,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00058,1742757688,,,,0,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00059,1742757688,,,,1,3,2,2,0,3,3,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00060,1742757688,,,,0,1,1,1,0,1,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00061,1742757688,,,,1,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00062,1742757688,,,,0,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00063,1742757688,,,,0,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00064,783266184,,,,0,0,0,1,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00065,783266184,,,,0,1,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00066,783266184,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00067,783266184,,,,1,1,3,2,3,3,0,1,3
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00068,783266184,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00069,783266184,,,,2,0,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00070,783266184,,,,1,1,1,1,2,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00071,783266184,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00072,357578269,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00073,357578269,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00074,357578269,,,,1,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00075,357578269,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00076,357578269,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00077,357578269,,,,1,0,1,1,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00078,357578269,,,,0,2,2,1,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00079,357578269,,,,0,0,0,2,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00080,500434597,,,,1,3,0,3,1,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00081,500434597,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00082,500434597,,,,2,2,1,0,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00083,500434597,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00084,500434597,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00085,500434597,,,,2,1,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00086,500434597,,,,0,1,2,2,2,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00087,500434597,,,,1,2,3,3,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00088,863069394,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00089,863069394,,,,0,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00090,863069394,,,,0,0,1,0,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00091,863069394,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00092,863069394,,,,2,1,2,3,3,2,2,3,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00093,863069394,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00094,863069394,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00095,863069394,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00096,1570626451,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00097,1570626451,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00098,1570626451,,,,0,1,1,2,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Mexico,,,ME00-00099,1570626451,,,,1,2,3,1,1,3,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00000,113195662,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00001,113195662,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00002,113195662,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00003,113195662,,,,0,1,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00004,113195662,,,,1,0,2,1,2,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00005,113195662,,,,1,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00006,113195662,,,,1,2,2,2,2,1,1,2,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00007,113195662,,,,0,0,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00008,1968455890,,,,0,0,1,3,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00009,1968455890,,,,1,2,3,3,2,3,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00010,1968455890,,,,0,0,1,0,0,2,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00011,1968455890,,,,1,0,0,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00012,1968455890,,,,0,2,3,1,3,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00013,1968455890,,,,1,0,1,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00014,1968455890,,,,0,0,1,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00015,1968455890,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00016,67827958,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00017,67827958,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00018,67827958,,,,0,0,1,1,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00019,67827958,,,,0,2,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00020,67827958,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00021,67827958,,,,1,1,2,1,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00022,67827958,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00023,67827958,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00024,1759473456,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00025,1759473456,,,,0,1,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00026,1759473456,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00027,1759473456,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00028,1759473456,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00029,1759473456,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00030,1759473456,,,,2,1,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00031,1759473456,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00032,1025706157,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00033,1025706157,,,,0,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00034,1025706157,,,,1,2,0,2,0,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00035,1025706157,,,,1,0,2,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00036,1025706157,,,,1,2,3,2,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00037,1025706157,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00038,1025706157,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00039,1025706157,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00040,1980046605,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00041,1980046605,,,,0,1,2,2,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00042,1980046605,,,,0,0,2,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00043,1980046605,,,,1,1,0,1,1,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00044,1980046605,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00045,1980046605,,,,0,0,1,2,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00046,1980046605,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00047,1980046605,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00048,1158402701,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00049,1158402701,,,,1,0,2,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00050,1158402701,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00051,1158402701,,,,1,1,0,3,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00052,1158402701,,,,1,1,2,2,1,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00053,1158402701,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00054,1158402701,,,,1,0,1,0,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00055,1158402701,,,,1,3,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00056,1283800613,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00057,1283800613,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00058,1283800613,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00059,1283800613,,,,0,0,2,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00060,1283800613,,,,1,0,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00061,1283800613,,,,0,0,1,0,1,0,1,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00062,1283800613,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00063,1283800613,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00064,1375872603,,,,1,2,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00065,1375872603,,,,1,3,2,3,0,2,0,2,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00066,1375872603,,,,0,1,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00067,1375872603,,,,1,1,1,3,2,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00068,1375872603,,,,0,1,2,1,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00069,1375872603,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00070,1375872603,,,,2,1,0,1,1,0,1,2,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00071,1375872603,,,,2,0,1,2,2,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00072,511900383,,,,2,0,1,1,3,0,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00073,511900383,,,,2,1,2,0,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00074,511900383,,,,1,1,1,2,1,1,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00075,511900383,,,,0,1,1,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00076,511900383,,,,0,1,1,0,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00077,511900383,,,,1,2,3,3,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00078,511900383,,,,1,2,3,3,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00079,511900383,,,,1,2,1,0,3,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00080,1953082592,,,,2,1,0,1,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00081,1953082592,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00082,1953082592,,,,0,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00083,1953082592,,,,0,1,2,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00084,1953082592,,,,1,2,0,2,0,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00085,1953082592,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00086,1953082592,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00087,1953082592,,,,0,0,2,1,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00088,1536969719,,,,1,2,0,2,1,1,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00089,1536969719,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00090,1536969719,,,,0,0,3,3,0,3,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00091,1536969719,,,,1,1,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00092,1536969719,,,,1,1,2,0,1,1,3,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00093,1536969719,,,,1,1,1,2,1,1,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00094,1536969719,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00095,1536969719,,,,1,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00096,294054092,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00097,294054092,,,,1,1,2,3,0,0,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00098,294054092,,,,1,2,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Mexico,,,ME00-00099,294054092,,,,1,0,1,2,2,0,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00000,495881911,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00001,495881911,,,,0,2,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00002,495881911,,,,1,1,2,2,0,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00003,495881911,,,,1,2,1,2,0,0,2,3,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00004,495881911,,,,1,2,0,3,1,2,0,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00005,495881911,,,,1,2,2,2,2,1,2,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00006,495881911,,,,1,2,1,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00007,495881911,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00008,797033716,,,,1,2,0,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00009,797033716,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00010,797033716,,,,1,2,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00011,797033716,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00012,797033716,,,,1,2,1,2,0,2,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00013,797033716,,,,1,1,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00014,797033716,,,,1,2,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00015,797033716,,,,1,1,1,0,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00016,52163860,,,,1,1,2,1,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00017,52163860,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00018,52163860,,,,1,2,1,0,2,0,1,1,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00019,52163860,,,,1,2,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00020,52163860,,,,1,0,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00021,52163860,,,,1,2,0,3,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00022,52163860,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00023,52163860,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00024,1919784960,,,,1,1,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00025,1919784960,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00026,1919784960,,,,0,0,0,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00027,1919784960,,,,1,2,2,1,1,2,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00028,1919784960,,,,2,2,0,0,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00029,1919784960,,,,1,2,0,2,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00030,1919784960,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00031,1919784960,,,,1,2,1,2,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00032,1589799013,,,,2,1,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00033,1589799013,,,,1,1,0,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00034,1589799013,,,,2,2,1,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00035,1589799013,,,,1,2,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00036,1589799013,,,,1,2,3,2,2,1,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00037,1589799013,,,,1,1,0,1,2,0,0,0,2
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00038,1589799013,,,,1,2,2,3,1,1,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00039,1589799013,,,,1,2,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00040,1801741187,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00041,1801741187,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00042,1801741187,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00043,1801741187,,,,1,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00044,1801741187,,,,1,1,3,2,2,2,1,3,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00045,1801741187,,,,1,1,2,2,2,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00046,1801741187,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00047,1801741187,,,,1,2,1,1,0,1,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00048,1601639219,,,,1,2,1,1,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00049,1601639219,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00050,1601639219,,,,1,2,2,1,1,3,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00051,1601639219,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00052,1601639219,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00053,1601639219,,,,0,1,1,0,0,0,1,2,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00054,1601639219,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00055,1601639219,,,,1,1,2,2,2,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00056,920263685,,,,1,2,1,2,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00057,920263685,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00058,920263685,,,,1,0,0,2,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00059,920263685,,,,2,3,1,3,0,0,2,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00060,920263685,,,,1,2,1,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00061,920263685,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00062,920263685,,,,1,3,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00063,920263685,,,,1,1,0,1,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00064,1868549026,,,,1,1,1,2,1,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00065,1868549026,,,,1,2,3,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00066,1868549026,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00067,1868549026,,,,1,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00068,1868549026,,,,1,0,1,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00069,1868549026,,,,1,1,2,3,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00070,1868549026,,,,1,2,2,3,2,3,3,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00071,1868549026,,,,1,2,1,2,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00072,1883372817,,,,1,2,0,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00073,1883372817,,,,1,2,3,2,1,2,3,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00074,1883372817,,,,1,2,2,2,3,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00075,1883372817,,,,2,3,2,3,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00076,1883372817,,,,0,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00077,1883372817,,,,1,0,2,3,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00078,1883372817,,,,1,2,0,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00079,1883372817,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00080,725066601,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00081,725066601,,,,1,2,1,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00082,725066601,,,,1,2,3,3,3,2,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00083,725066601,,,,1,0,2,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00084,725066601,,,,1,2,2,2,1,0,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00085,725066601,,,,2,1,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00086,725066601,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00087,725066601,,,,1,2,1,3,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00088,1237156388,,,,1,2,2,3,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00089,1237156388,,,,1,0,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00090,1237156388,,,,1,2,2,2,1,1,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00091,1237156388,,,,1,2,2,3,2,1,3,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00092,1237156388,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00093,1237156388,,,,1,1,0,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00094,1237156388,,,,1,2,0,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00095,1237156388,,,,1,2,0,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00096,878428522,,,,1,2,0,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00097,878428522,,,,1,2,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00098,878428522,,,,1,2,3,3,3,2,3,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Mexico,,,ME00-00099,878428522,,,,1,0,2,2,1,1,1,1,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00000,1643349395,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00001,1643349395,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00002,1643349395,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00003,1643349395,,,,1,1,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00004,1643349395,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00005,1643349395,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00006,1643349395,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00007,1643349395,,,,1,2,1,2,1,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00008,807703906,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00009,807703906,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00010,807703906,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00011,807703906,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00012,807703906,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00013,807703906,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00014,807703906,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00015,807703906,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00016,1136636778,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00017,1136636778,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00018,1136636778,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00019,1136636778,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00020,1136636778,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00021,1136636778,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00022,1136636778,,,,1,2,0,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00023,1136636778,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00024,1308111014,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00025,1308111014,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00026,1308111014,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00027,1308111014,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00028,1308111014,,,,1,2,1,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00029,1308111014,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00030,1308111014,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00031,1308111014,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00032,518161687,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00033,518161687,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00034,518161687,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00035,518161687,,,,1,2,1,3,2,1,3,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00036,518161687,,,,1,2,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00037,518161687,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00038,518161687,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00039,518161687,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00040,1130034220,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00041,1130034220,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00042,1130034220,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00043,1130034220,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00044,1130034220,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00045,1130034220,,,,2,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00046,1130034220,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00047,1130034220,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00048,2086353281,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00049,2086353281,,,,1,2,1,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00050,2086353281,,,,1,2,1,2,1,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00051,2086353281,,,,1,2,1,2,1,2,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00052,2086353281,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00053,2086353281,,,,1,2,1,2,0,1,1,0,1
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00054,2086353281,,,,1,2,0,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00055,2086353281,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00056,651067256,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00057,651067256,,,,1,2,1,2,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00058,651067256,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00059,651067256,,,,1,2,2,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00060,651067256,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00061,651067256,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00062,651067256,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00063,651067256,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00064,852806933,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00065,852806933,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00066,852806933,,,,1,2,1,2,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00067,852806933,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00068,852806933,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00069,852806933,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00070,852806933,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00071,852806933,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00072,433466782,,,,1,2,2,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00073,433466782,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00074,433466782,,,,1,2,1,2,1,2,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00075,433466782,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00076,433466782,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00077,433466782,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00078,433466782,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00079,433466782,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00080,1785389816,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00081,1785389816,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00082,1785389816,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00083,1785389816,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00084,1785389816,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00085,1785389816,,,,1,2,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00086,1785389816,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00087,1785389816,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00088,44933309,,,,1,2,1,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00089,44933309,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00090,44933309,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00091,44933309,,,,1,2,1,2,1,2,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00092,44933309,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00093,44933309,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00094,44933309,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00095,44933309,,,,1,2,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00096,1325334146,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00097,1325334146,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00098,1325334146,,,,1,2,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A1F,Bangladesh,,,BA00-00099,1325334146,,,,1,2,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00000,1191239995,,,,1,1,2,2,1,3,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00001,1191239995,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00002,1191239995,,,,1,1,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00003,1191239995,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00004,1191239995,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00005,1191239995,,,,1,1,2,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00006,1191239995,,,,1,1,2,2,2,2,2,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00007,1191239995,,,,1,2,3,3,2,2,3,2,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00008,1479472490,,,,1,1,2,2,3,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00009,1479472490,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00010,1479472490,,,,1,1,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00011,1479472490,,,,1,1,2,2,2,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00012,1479472490,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00013,1479472490,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00014,1479472490,,,,1,1,2,2,2,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00015,1479472490,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00016,1767620077,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00017,1767620077,,,,1,2,3,3,2,3,3,2,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00018,1767620077,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00019,1767620077,,,,1,1,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00020,1767620077,,,,1,1,2,3,2,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00021,1767620077,,,,1,2,2,3,1,1,3,1,2
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00022,1767620077,,,,1,1,2,2,1,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00023,1767620077,,,,1,1,2,2,2,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00024,1440673649,,,,1,2,3,3,2,3,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00025,1440673649,,,,1,2,2,3,1,3,2,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00026,1440673649,,,,1,1,2,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00027,1440673649,,,,1,2,2,2,3,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00028,1440673649,,,,1,2,3,3,2,3,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00029,1440673649,,,,1,1,2,3,2,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00030,1440673649,,,,1,2,3,3,2,3,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00031,1440673649,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00032,1173542759,,,,1,1,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00033,1173542759,,,,1,1,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00034,1173542759,,,,1,2,2,3,1,2,3,1,3
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00035,1173542759,,,,1,2,3,3,2,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00036,1173542759,,,,1,1,2,3,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00037,1173542759,,,,1,2,3,3,2,3,3,2,2
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00038,1173542759,,,,1,1,2,2,1,2,1,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00039,1173542759,,,,1,1,2,2,1,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00040,1975447357,,,,1,1,2,2,1,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00041,1975447357,,,,1,1,2,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00042,1975447357,,,,1,1,2,2,1,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00043,1975447357,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00044,1975447357,,,,1,1,2,2,1,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00045,1975447357,,,,1,1,2,2,2,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00046,1975447357,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00047,1975447357,,,,1,1,2,2,2,1,1,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00048,107956213,,,,1,1,2,2,1,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00049,107956213,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00050,107956213,,,,1,1,2,3,2,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00051,107956213,,,,1,2,3,3,2,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00052,107956213,,,,1,1,2,2,2,2,1,0,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00053,107956213,,,,1,1,2,2,2,2,2,1,2
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00054,107956213,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00055,107956213,,,,1,1,2,3,2,1,2,2,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00056,1297830783,,,,1,1,2,2,2,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00057,1297830783,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00058,1297830783,,,,1,1,1,2,1,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00059,1297830783,,,,1,1,2,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00060,1297830783,,,,1,1,2,2,2,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00061,1297830783,,,,1,1,2,2,2,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00062,1297830783,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00063,1297830783,,,,1,1,2,2,2,1,1,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00064,856752200,,,,1,1,2,2,2,3,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00065,856752200,,,,1,1,2,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00066,856752200,,,,1,1,2,2,1,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00067,856752200,,,,1,1,2,2,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00068,856752200,,,,1,1,2,2,3,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00069,856752200,,,,1,2,3,3,2,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00070,856752200,,,,1,1,1,2,2,2,2,1,2
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00071,856752200,,,,2,1,2,2,1,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00072,96268511,,,,1,1,1,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00073,96268511,,,,1,1,2,2,2,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00074,96268511,,,,1,1,2,2,2,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00075,96268511,,,,1,2,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00076,96268511,,,,1,1,2,2,1,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00077,96268511,,,,1,2,3,3,2,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00078,96268511,,,,1,2,3,3,2,2,3,2,2
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00079,96268511,,,,1,2,3,3,2,3,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00080,920359346,,,,1,1,2,2,1,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00081,920359346,,,,1,2,2,2,2,2,2,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00082,920359346,,,,1,1,2,2,2,2,1,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00083,920359346,,,,1,1,2,2,2,3,2,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00084,920359346,,,,1,2,3,3,2,2,3,3,2
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00085,920359346,,,,1,1,2,2,2,1,2,1,2
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00086,920359346,,,,1,1,2,3,2,3,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00087,920359346,,,,1,2,3,3,2,2,3,2,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00088,104895701,,,,1,1,2,2,2,2,1,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00089,104895701,,,,1,1,2,2,2,1,2,0,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00090,104895701,,,,1,1,2,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00091,104895701,,,,1,1,2,2,2,2,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00092,104895701,,,,1,1,2,2,2,1,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00093,104895701,,,,1,1,2,2,2,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00094,104895701,,,,1,1,2,2,1,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00095,104895701,,,,1,2,3,3,2,2,3,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00096,485996482,,,,1,1,2,2,2,2,2,1,1
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00097,485996482,,,,1,1,2,2,1,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00098,485996482,,,,1,1,1,1,2,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A7b,Bangladesh,,,BA00-00099,485996482,,,,1,2,3,3,2,2,3,2,3
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00000,580274997,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00001,580274997,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00002,580274997,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00003,580274997,,,,0,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00004,580274997,,,,3,0,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00005,580274997,,,,1,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00006,580274997,,,,1,2,0,3,3,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00007,580274997,,,,2,2,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00008,1539207526,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00009,1539207526,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00010,1539207526,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00011,1539207526,,,,0,0,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00012,1539207526,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00013,1539207526,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00014,1539207526,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00015,1539207526,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00016,1370641998,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00017,1370641998,,,,1,1,0,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00018,1370641998,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00019,1370641998,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00020,1370641998,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00021,1370641998,,,,0,0,0,3,1,0,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00022,1370641998,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00023,1370641998,,,,1,0,0,0,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00024,1245078667,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00025,1245078667,,,,0,0,1,1,1,2,0,2,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00026,1245078667,,,,1,2,1,2,0,0,2,3,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00027,1245078667,,,,1,1,1,3,3,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00028,1245078667,,,,0,3,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00029,1245078667,,,,3,1,1,2,1,1,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00030,1245078667,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00031,1245078667,,,,0,2,1,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00032,1097625746,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00033,1097625746,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00034,1097625746,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00035,1097625746,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00036,1097625746,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00037,1097625746,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00038,1097625746,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00039,1097625746,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00040,182737421,,,,0,3,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00041,182737421,,,,3,0,3,2,3,0,3,1,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00042,182737421,,,,0,0,2,1,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00043,182737421,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00044,182737421,,,,1,0,2,3,3,3,2,1,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00045,182737421,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00046,182737421,,,,1,0,1,1,3,1,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00047,182737421,,,,1,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00048,523387165,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00049,523387165,,,,0,1,1,2,1,3,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00050,523387165,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00051,523387165,,,,0,0,2,1,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00052,523387165,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00053,523387165,,,,1,1,1,1,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00054,523387165,,,,1,0,0,1,0,2,3,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00055,523387165,,,,2,1,3,3,1,3,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00056,269232667,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00057,269232667,,,,3,0,0,2,0,1,1,3,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00058,269232667,,,,1,1,1,1,2,3,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00059,269232667,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00060,269232667,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00061,269232667,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00062,269232667,,,,0,0,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00063,269232667,,,,1,2,0,2,1,0,0,0,3
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00064,27993593,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00065,27993593,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00066,27993593,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00067,27993593,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00068,27993593,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00069,27993593,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00070,27993593,,,,1,1,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00071,27993593,,,,1,1,1,3,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00072,956958475,,,,2,1,0,0,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00073,956958475,,,,0,0,0,2,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00074,956958475,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00075,956958475,,,,0,1,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00076,956958475,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00077,956958475,,,,1,2,1,1,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00078,956958475,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00079,956958475,,,,1,1,1,3,0,0,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00080,1874878211,,,,1,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00081,1874878211,,,,1,1,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00082,1874878211,,,,0,0,0,3,1,1,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00083,1874878211,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00084,1874878211,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00085,1874878211,,,,1,3,2,3,2,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00086,1874878211,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00087,1874878211,,,,1,0,3,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00088,1281730765,,,,0,1,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00089,1281730765,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00090,1281730765,,,,1,1,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00091,1281730765,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00092,1281730765,,,,1,0,1,1,1,0,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00093,1281730765,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00094,1281730765,,,,0,1,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00095,1281730765,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00096,1289035379,,,,0,1,3,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00097,1289035379,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00098,1289035379,,,,0,0,1,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.05,Bangladesh,,,BA00-00099,1289035379,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00000,676195102,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00001,676195102,,,,0,0,0,1,0,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00002,676195102,,,,2,2,0,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00003,676195102,,,,1,1,0,0,1,1,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00004,676195102,,,,1,0,2,2,1,0,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00005,676195102,,,,0,1,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00006,676195102,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00007,676195102,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00008,485931424,,,,2,1,2,1,0,1,3,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00009,485931424,,,,1,1,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00010,485931424,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00011,485931424,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00012,485931424,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00013,485931424,,,,1,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00014,485931424,,,,0,0,2,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00015,485931424,,,,0,0,1,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00016,1049785925,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00017,1049785925,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00018,1049785925,,,,1,1,0,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00019,1049785925,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00020,1049785925,,,,1,0,1,1,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00021,1049785925,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00022,1049785925,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00023,1049785925,,,,1,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00024,1088792317,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00025,1088792317,,,,1,0,1,2,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00026,1088792317,,,,0,0,1,0,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00027,1088792317,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00028,1088792317,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00029,1088792317,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00030,1088792317,,,,2,1,0,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00031,1088792317,,,,1,1,0,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00032,1580602,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00033,1580602,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00034,1580602,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00035,1580602,,,,0,0,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00036,1580602,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00037,1580602,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00038,1580602,,,,0,0,1,3,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00039,1580602,,,,1,2,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00040,1761160762,,,,2,1,1,2,3,0,2,1,2
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00041,1761160762,,,,0,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00042,1761160762,,,,0,1,0,1,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00043,1761160762,,,,0,1,1,2,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00044,1761160762,,,,1,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00045,1761160762,,,,1,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00046,1761160762,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00047,1761160762,,,,1,0,1,2,2,1,2,2,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00048,1265587415,,,,1,1,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00049,1265587415,,,,1,0,3,2,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00050,1265587415,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00051,1265587415,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00052,1265587415,,,,1,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00053,1265587415,,,,0,2,1,2,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00054,1265587415,,,,0,0,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00055,1265587415,,,,1,0,1,0,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00056,1988759079,,,,1,0,0,1,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00057,1988759079,,,,1,1,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00058,1988759079,,,,0,0,1,2,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00059,1988759079,,,,2,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00060,1988759079,,,,1,0,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00061,1988759079,,,,0,0,0,1,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00062,1988759079,,,,1,1,0,1,0,1,0,3,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00063,1988759079,,,,2,3,1,2,3,2,2,1,2
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00064,392350840,,,,1,1,2,2,1,0,2,3,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00065,392350840,,,,1,1,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00066,392350840,,,,1,1,2,1,2,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00067,392350840,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00068,392350840,,,,1,1,0,2,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00069,392350840,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00070,392350840,,,,1,1,2,0,0,0,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00071,392350840,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00072,1211838168,,,,1,0,3,1,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00073,1211838168,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00074,1211838168,,,,0,0,0,1,1,1,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00075,1211838168,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00076,1211838168,,,,1,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00077,1211838168,,,,2,2,3,3,3,3,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00078,1211838168,,,,1,0,1,1,2,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00079,1211838168,,,,1,1,2,1,1,2,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00080,1928704751,,,,1,1,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00081,1928704751,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00082,1928704751,,,,1,2,3,2,1,3,2,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00083,1928704751,,,,1,0,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00084,1928704751,,,,1,1,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00085,1928704751,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00086,1928704751,,,,0,0,1,1,1,0,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00087,1928704751,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00088,1271159818,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00089,1271159818,,,,1,1,0,1,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00090,1271159818,,,,0,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00091,1271159818,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00092,1271159818,,,,1,0,0,0,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00093,1271159818,,,,1,2,2,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00094,1271159818,,,,1,1,0,3,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00095,1271159818,,,,1,1,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00096,159387135,,,,1,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00097,159387135,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00098,159387135,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.1,Bangladesh,,,BA00-00099,159387135,,,,0,0,1,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00000,658492822,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00001,658492822,,,,2,1,0,2,1,3,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00002,658492822,,,,0,1,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00003,658492822,,,,1,0,2,2,3,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00004,658492822,,,,0,0,1,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00005,658492822,,,,1,1,1,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00006,658492822,,,,1,1,0,3,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00007,658492822,,,,1,1,1,1,2,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00008,1327801889,,,,2,1,1,2,0,2,1,0,3
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00009,1327801889,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00010,1327801889,,,,1,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00011,1327801889,,,,1,0,0,1,1,0,0,1,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00012,1327801889,,,,1,2,1,1,1,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00013,1327801889,,,,1,2,1,3,0,0,2,0,3
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00014,1327801889,,,,1,2,1,3,2,1,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00015,1327801889,,,,1,0,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00016,643291083,,,,1,2,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00017,643291083,,,,0,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00018,643291083,,,,0,0,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00019,643291083,,,,0,1,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00020,643291083,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00021,643291083,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00022,643291083,,,,0,1,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00023,643291083,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00024,888259987,,,,1,2,1,2,1,2,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00025,888259987,,,,0,0,0,1,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00026,888259987,,,,0,1,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00027,888259987,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00028,888259987,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00029,888259987,,,,0,1,0,0,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00030,888259987,,,,1,1,1,0,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00031,888259987,,,,2,3,1,3,0,1,1,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00032,1847877814,,,,1,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00033,1847877814,,,,1,2,2,1,1,1,2,0,1
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00034,1847877814,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00035,1847877814,,,,0,0,0,1,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00036,1847877814,,,,1,1,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00037,1847877814,,,,0,0,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00038,1847877814,,,,1,1,0,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00039,1847877814,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00040,319886336,,,,1,2,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00041,319886336,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00042,319886336,,,,1,0,1,2,0,0,0,3,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00043,319886336,,,,1,2,3,3,1,1,2,3,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00044,319886336,,,,1,1,3,1,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00045,319886336,,,,1,2,2,1,1,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00046,319886336,,,,0,0,1,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00047,319886336,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00048,1702029475,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00049,1702029475,,,,1,2,2,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00050,1702029475,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00051,1702029475,,,,1,2,1,3,2,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00052,1702029475,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00053,1702029475,,,,2,1,1,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00054,1702029475,,,,1,2,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00055,1702029475,,,,1,1,1,2,1,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00056,1311563128,,,,1,0,2,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00057,1311563128,,,,1,1,2,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00058,1311563128,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00059,1311563128,,,,1,2,1,2,0,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00060,1311563128,,,,1,1,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00061,1311563128,,,,1,0,1,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00062,1311563128,,,,1,2,1,2,0,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00063,1311563128,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00064,64300664,,,,1,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00065,64300664,,,,1,1,0,1,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00066,64300664,,,,1,1,3,2,1,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00067,64300664,,,,1,1,0,2,0,1,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00068,64300664,,,,1,2,2,1,3,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00069,64300664,,,,1,2,1,2,2,2,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00070,64300664,,,,1,1,1,2,2,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00071,64300664,,,,0,0,0,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00072,1146898318,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00073,1146898318,,,,1,1,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00074,1146898318,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00075,1146898318,,,,0,0,1,2,1,0,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00076,1146898318,,,,1,1,0,1,0,0,3,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00077,1146898318,,,,1,1,1,2,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00078,1146898318,,,,1,1,2,2,2,1,1,0,2
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00079,1146898318,,,,1,1,0,1,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00080,59096605,,,,1,2,1,2,1,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00081,59096605,,,,1,2,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00082,59096605,,,,0,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00083,59096605,,,,1,2,1,2,2,1,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00084,59096605,,,,1,2,1,2,1,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00085,59096605,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00086,59096605,,,,1,2,1,2,1,1,2,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00087,59096605,,,,1,2,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00088,424090543,,,,0,1,0,0,0,0,1,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00089,424090543,,,,2,3,1,3,1,1,2,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00090,424090543,,,,1,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00091,424090543,,,,1,2,1,2,0,1,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00092,424090543,,,,2,0,2,1,1,1,3,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00093,424090543,,,,1,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00094,424090543,,,,0,1,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00095,424090543,,,,1,0,1,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00096,1985964658,,,,1,2,0,1,0,0,0,1,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00097,1985964658,,,,0,0,0,1,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00098,1985964658,,,,0,0,1,0,0,0,0,0,0
+Qwen2.5-7B-Instruct (forced),A8 a=0.25,Bangladesh,,,BA00-00099,1985964658,,,,0,2,1,3,0,0,2,0,0

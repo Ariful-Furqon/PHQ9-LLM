@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 type: software
-title: "Comparing large language models, donor samples, and small local samples as sources of questionnaire data using the PHQ-9: Analysis code and the phqaudit toolkit"
+title: "Comparing large language models, donor samples, and small local samples as sources of questionnaire data using the PHQ-9: Analysis code"
 authors:
   - given-names: "Muhammad Ariful"
     family-names: "Furqon"

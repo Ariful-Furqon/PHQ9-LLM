@@ -224,3 +224,7 @@ The analysis is implemented in `scripts/sources/22_confirmatory.py` and `phqaudi
 ### Deviations
 
 Any change after the first run on the target samples is listed in the paper with its date and reason.
+
+---
+
+**Note added after the analysis.** The code folder `phqaudit` named in this plan was later renamed to `phqsources`, and code that this study did not use was removed. Nothing else in this plan was changed; the git history holds the original version.
