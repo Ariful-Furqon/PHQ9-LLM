@@ -1,4 +1,4 @@
-# Comparing large language models, donor samples, and small local samples as sources of questionnaire data using the PHQ-9
+# Comparing open-weight large language models, donor samples, and small local samples as sources of questionnaire data using the PHQ-9
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25172939.svg)](https://doi.org/10.5281/zenodo.25172939)
 
