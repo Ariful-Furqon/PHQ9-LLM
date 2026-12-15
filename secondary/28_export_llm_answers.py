@@ -14,7 +14,8 @@ RUNS = {"study1_persona_direct_country": ("decisive", "*"), "study1_local_respon
         "study1_qwen32b": ("pilot_big32b", "*"), "study1_full_sampling": ("pilot_full_sampling", "*"),
         "study1_repair_united_states": ("pilot", "*_forced"), "study1_repair_other_samples": ("transfer", "*_forced"), "study1_repair_weight": ("alpha_select", "*_forced"),
         "study2": ("confirmatory", "*"), "study2_qwen32b": ("big32b", "*"), "study2_qwen7b_4bit": ("quant7b", "*"), "study2_full_sampling": ("full_sampling", "*"),
-        "gad7": ("gad7", "*"), "gad7_full_sampling": ("gad7_full_sampling", "*")}
+        "gad7": ("gad7", "*"), "gad7_full_sampling": ("gad7_full_sampling", "*"),
+        "study1_equal_information": ("pilot_equal_information", "*"), "study2_equal_information": ("equal_information", "*")}
 WORDS = {"Not at all": 0, "Several days": 1, "More than half the days": 2, "Nearly every day": 3}
 COLUMNS = ["model", "condition", "sample", "draw", "n_local", "respondent", "seed", "temperature", "top_p", "top_k"]
 

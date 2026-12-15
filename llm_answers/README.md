@@ -12,6 +12,7 @@ One row per answer. The files are written by `secondary/28_export_llm_answers.py
 | `gad7.csv` | GAD-7, persona only |
 | `*_full_sampling.csv` | The same runs without top-p and top-k limits |
 | `*_qwen32b.csv`, `study2_qwen7b_4bit.csv` | Larger model, and compressed weights |
+| `*_equal_information.csv` | With 10 or 50 local respondents and the donor information in the prompt (`donors`) |
 
 ## Columns
 
